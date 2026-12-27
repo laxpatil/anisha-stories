@@ -6,6 +6,9 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <title>Anisha's Storybooks — Presentation & Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700;800&display=swap" rel="stylesheet" />
   <script src="catalog.js"></script>
   <style>
     :root {
@@ -16,8 +19,8 @@
       --gold: #ffd178;
       --cream: #fff6e3;
       --muted: #a9b2d6;
-      --font-book: "Arial Rounded MT Bold", "Nunito", "SF Pro Rounded", ui-rounded, system-ui, -apple-system, sans-serif;
-      --font-ui: "SF Pro Text", "Inter", system-ui, -apple-system, sans-serif;
+      --font-book: "Arial Rounded MT Bold", "Nunito", "SF Pro Rounded", "Noto Sans Devanagari", "Kohinoor Devanagari", "Devanagari Sangam MN", ui-rounded, system-ui, -apple-system, sans-serif;
+      --font-ui: "SF Pro Text", "Inter", "Noto Sans Devanagari", "Kohinoor Devanagari", "Devanagari Sangam MN", system-ui, -apple-system, sans-serif;
     }
 
     * { box-sizing: border-box; }
@@ -1775,6 +1778,7 @@
       const item = isCover ? state.story.cover : state.story.pages[state.cursor - 1];
       const text = isCover ? `${item.title}. ${item.subtitle}` : `${item.title}. ${item.text}`;
       const utter = new SpeechSynthesisUtterance(text);
+      if (/[\u0900-\u097F]/.test(text)) utter.lang = "mr-IN";
       utter.rate = 0.92;
       utter.pitch = 1.04;
       utter.onend = () => setSpeakActive(false);

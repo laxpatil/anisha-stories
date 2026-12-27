@@ -1,0 +1,138 @@
+{
+  "slug": "anisha_marathi_chandoba",
+  "title": "अनिशा आणि गोड चांदोबा",
+  "child_name": "अनिशा",
+  "age_group": "2-3",
+  "layout": "keepsake",
+  "status": "published",
+  "art_style": "Warm 3D Pixar-style children's picture book illustration featuring Anisha (2-year-old Indian toddler girl with dark wavy hair in two cute high wavy pigtails with pink hair ties and a small pastel blue hair clip, bright warm light-wheatish golden-peach Indian complexion, tiny gold stud earrings, soft natural cheeks with only a gentle touch of warmth, bright dark-brown eyes), warm sunlit storybook lighting, full-bleed edge-to-edge scene, no text, no words, no speech bubbles, no borders.",
+  "characters": [
+    {
+      "name": "Anisha",
+      "description": "Adorable 2-year-old Indian toddler girl with dark wavy hair in two high wavy pigtails with pink ties and a small pastel blue clip, bright warm light-wheatish golden-peach complexion, tiny gold stud earrings, soft natural cheeks with a gentle touch of warmth, bright dark-brown eyes, wearing a soft dusty-rose floral dress or cozy pink starry pajamas."
+    },
+    {
+      "name": "Aai",
+      "description": "Warm smiling Indian mother with dark wavy hair, gentle loving eyes, wearing a cozy pastel cardigan."
+    },
+    {
+      "name": "Baba",
+      "description": "Warm smiling Indian father with short dark hair, glasses, gentle smile, wearing a soft blue sweater."
+    },
+    {
+      "name": "Aaji & Ajoba",
+      "description": "Kind smiling older Indian grandmother (warm smile, pastel saree with soft shawl) and grandfather (silver-gray hair, gentle smile, warm beige sweater)."
+    }
+  ],
+  "cover": {
+    "kicker": "मराठी गोष्ट • अनिशासाठी",
+    "title": "अनिशा आणि गोड चांदोबा",
+    "subtitle": "चिमणी, ससा, टप-टप पाऊस आणि चांदोबामामाची गोड गोष्ट!",
+    "footer_note": "१० गोड पानांची मराठी गोष्ट — सोप्या प्रश्नांसह!",
+    "image": "images/cover.png",
+    "image_prompt": "3D Pixar-style toddler girl Anisha (twin high wavy pigtails with pink ties, dusty-rose floral dress) sitting happily in a flower-filled twilight garden looking up in joyful wonder and waving at a big gentle glowing golden crescent moon and twinkling stars in a lavender-plum sky. Full-bleed edge-to-edge art, no text.",
+    "theme": "keepsake_plum"
+  },
+  "pages": [
+    {
+      "number": 1,
+      "badge": "पान १ • सुप्रभात!",
+      "title": "सुप्रभात, आई आणि बाबा!",
+      "text": "सकाळ झाली! खिडकीतून गोड ऊन आलं.\nअनिशा हसत म्हणते — “सुप्रभात, आई! सुप्रभात, बाबा!”",
+      "read_together": "सकाळी उठल्यावर तुम्ही कोणाला ‘सुप्रभात’ म्हणता? आई-बाबांना गोड मिठी मारा!",
+      "image": "images/page_01.png",
+      "image_prompt": "THREE separate people in a sunlit cozy morning bedroom: smiling Indian mother (Aai) and father (Baba) leaning warmly together as toddler Anisha (twin high wavy pigtails with pink ties, cozy pink starry pajamas) throws both arms wide open with a joyful morning smile. Full-bleed 3D Pixar scene, no text.",
+      "theme": "keepsake_wine"
+    },
+    {
+      "number": 2,
+      "badge": "पान २ • नमस्कार!",
+      "title": "नमस्कार, आजी-आजोबा!",
+      "text": "अंगणात आजी आणि आजोबा हसत उभे आहेत.\nअनिशा दोन्ही छोटे हात जोडून म्हणते — “नमस्कार!”",
+      "read_together": "अनिशा काय करत आहे? दोन्ही हात जोडून ‘नमस्कार!’ म्हणा बरं!",
+      "image": "images/page_02.png",
+      "image_prompt": "THREE separate people in a sunny flower courtyard: kind smiling older Indian grandmother (Aaji in pastel saree) and grandfather (Ajoba in warm beige sweater) smiling warmly as toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress) politely folds both tiny hands together saying Namaskar. Full-bleed scene, no text.",
+      "theme": "keepsake_amber"
+    },
+    {
+      "number": 3,
+      "badge": "पान ३ • चिव-चिव!",
+      "title": "दोन गोड चिमण्या",
+      "text": "चिव-चिव! फुलांच्या झाडावर चिमण्या गाणं गातात.\nअनिशा बोटाने मोजते — एक, दोन चिमण्या!",
+      "read_together": "झाडावर किती चिमण्या आहेत? बोटाने दाखवा — १, २! चिमणी कशी करते?",
+      "image": "images/page_03.png",
+      "image_prompt": "3D Pixar-style toddler girl Anisha (twin high wavy pigtails with pink ties, rose floral dress) smiling up in delight in a sunny garden, pointing gently with one tiny finger at TWO cute round brown-and-cream little sparrows perched together on a blooming green branch. Full-bleed scene, no text.",
+      "theme": "keepsake_teal"
+    },
+    {
+      "number": 4,
+      "badge": "पान ४ • टुण-टुण ससा!",
+      "title": "मऊ-मऊ ससा",
+      "text": "टुण-टुण! गवतावर आला एक पांढरा ससा.\nअनिशा हळूच त्याला लाल गाजर देते!",
+      "read_together": "सशाच्या हातात कोणती भाजी आहे? सशासारखी टुण-टुण उडी मारून दाखवा!",
+      "image": "images/page_04.png",
+      "image_prompt": "3D Pixar-style toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress) crouching gently on sunny green grass smiling sweetly as she offers a bright orange-red carrot to an adorable fluffy white bunny rabbit with pink ears. Full-bleed scene, no text.",
+      "theme": "keepsake_pine"
+    },
+    {
+      "number": 5,
+      "badge": "पान ५ • भू-भू खेळ!",
+      "title": "पिल्लू आणि लाल चेंडू",
+      "text": "भू-भू! गोंडस पिल्लू शेपटी हलवत पळत आलं.\nअनिशा पिल्लाकडे गोल लाल चेंडू घरंगळते!",
+      "read_together": "चेंडूचा रंग कोणता आहे? पिल्लू कसा आवाज करतं? भू-भू!",
+      "image": "images/page_05.png",
+      "image_prompt": "3D Pixar-style toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress) sitting on soft sunny garden grass giggling warmly as she rolls a shiny bright red bouncy ball toward an adorable fluffy golden-brown puppy wagging its tail. Full-bleed scene, no text.",
+      "theme": "keepsake_berry"
+    },
+    {
+      "number": 6,
+      "badge": "पान ६ • टिप-टिप पाऊस!",
+      "title": "टिप-टिप पाऊस आणि इंद्रधनुष्य",
+      "text": "टिप-टिप! आकाशातून गोड पाऊस पडतोय.\nवर आकाशात सात रंगांचं सुंदर इंद्रधनुष्य खुललं!",
+      "read_together": "पाऊस कसा पडतो? बोटांनी ‘टिप-टिप’ करा आणि इंद्रधनुष्याचे रंग दाखवा!",
+      "image": "images/page_06.png",
+      "image_prompt": "3D Pixar-style toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress, holding a cute pastel yellow little umbrella) standing happily on a sunlit garden path smiling up at gentle sparkling raindrops and a big bright colorful rainbow arching across the sky. Full-bleed scene, no text.",
+      "theme": "keepsake_sapphire"
+    },
+    {
+      "number": 7,
+      "badge": "पान ७ • भुर्रर्र!",
+      "title": "रंगीबेरंगी फुलपाखरू",
+      "text": "भुर्रर्र! गुलाबी फुलावर बसलं एक पिवळं फुलपाखरू.\nअनिशा आनंदाने टाळ्या वाजवून हसते!",
+      "read_together": "फुलपाखराचा रंग कोणता आहे? चला, फुलपाखरासाठी टाळ्या वाजवा!",
+      "image": "images/page_07.png",
+      "image_prompt": "3D Pixar-style toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress) in a lush sunny flower garden clapping both tiny hands with bright joyful eyes as a glowing bright yellow butterfly rests gently on a blooming pink flower right in front of her. Full-bleed scene, no text.",
+      "theme": "keepsake_rosewood"
+    },
+    {
+      "number": 8,
+      "badge": "पान ८ • गोड आंबा!",
+      "title": "आईचा गोड आंबा",
+      "text": "आईने ताटलीत पिवळा गोड आंबा दिला.\nअनिशा गोड हसून म्हणते — “धन्यवाद, आई!”",
+      "read_together": "ताटलीत कोणतं गोड फळ आहे? ‘धन्यवाद!’ असं गोड म्हणा बरं!",
+      "image": "images/page_08.png",
+      "image_prompt": "TWO separate people in a bright sunlit kitchen: smiling Indian mother (Aai) kindly holding out a cute plate with sweet golden-yellow mango slices to joyful toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress) who smiles happily reaching politely. Full-bleed scene, no text.",
+      "theme": "keepsake_chestnut"
+    },
+    {
+      "number": 9,
+      "badge": "पान ९ • खेळणी आवरू!",
+      "title": "शाबास, अनिशा!",
+      "text": "खेळून झाल्यावर अनिशा खेळणी टोपलीत ठेवते.\nबाबा म्हणतात — “शाबास, माझी शहाणी अनिशा!”",
+      "read_together": "अनिशा खेळणी कुठे ठेवत आहे? टोपलीकडे बोट दाखवा!",
+      "image": "images/page_09.png",
+      "image_prompt": "TWO separate people in a cozy sunlit playroom: smiling Indian father (Baba, short dark hair, glasses, blue sweater) watching proudly as toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress) happily places a cute brown plush teddy bear and colorful wooden blocks into a woven toy basket. Full-bleed scene, no text.",
+      "theme": "keepsake_navy"
+    },
+    {
+      "number": 10,
+      "badge": "पान १० • शुभ रात्री!",
+      "title": "चांदोबामामा, शुभ रात्री!",
+      "text": "आकाशात चमचमणारा गोड चांदोबा आला!\nअनिशा चांदोबाला हात हलवते — “शुभ रात्री, चांदोबा!”",
+      "read_together": "खिडकीबाहेर काय चमकत आहे? चांदोबाला ‘शुभ रात्री!’ म्हणून छान झोपा!",
+      "image": "images/page_10.png",
+      "image_prompt": "3D Pixar-style toddler Anisha (twin high wavy pigtails with pink ties, cozy pink starry pajamas) tucked comfortably under a soft pastel star quilt beside her bedroom window, smiling warmly and waving goodnight with one tiny hand at a big glowing smiling golden crescent moon and twinkling stars outside. Full-bleed scene, no text.",
+      "theme": "keepsake_indigo"
+    }
+  ]
+}
