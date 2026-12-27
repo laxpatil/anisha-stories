@@ -868,20 +868,7 @@
       .brand { font-size: 0.96rem; flex: 1; min-width: 0; }
       #brandTitle { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
       .toolbar-group { gap: 6px; }
-      .toolbar-group:nth-child(2) { width: 100%; order: 3; }
-      .pill-tabs {
-        width: 100%;
-        display: flex;
-        justify-content: space-between;
-      }
-      .pill-tabs button {
-        flex: 1;
-        text-align: center;
-        white-space: nowrap;
-        padding: 7px 6px;
-        font-size: 0.82rem;
-      }
-      .pill-tabs button[data-mode="spread"],
+      #modeTabsGroup,
       #toggleSidebarBtn,
       #studioTabBtn { display: none; }
 
@@ -891,7 +878,7 @@
       /* Mobile Presentation fits cleanly on screen with zero vertical scroll */
       .presentation-wrap {
         width: 100%;
-        height: calc(100dvh - 116px);
+        height: calc(100dvh - 72px);
         gap: 8px;
         justify-content: space-between;
       }
@@ -1369,10 +1356,8 @@
       <span id="brandTitle">Anisha's Storybooks</span>
     </div>
 
-    <div class="toolbar-group">
+    <div class="toolbar-group" id="modeTabsGroup">
       <div class="pill-tabs" id="modeTabs">
-        <button data-mode="home" id="homeTabBtn">Shelf</button>
-        <button data-mode="slides" class="active">Read Book</button>
         <button data-mode="studio" id="studioTabBtn">Edit & Prompts</button>
       </div>
     </div>
@@ -2269,7 +2254,7 @@
         state.activeStoryId = boot.storyId;
         state.sidebarHidden = true;
         document.getElementById("workspace").classList.add("hide-sidebar");
-        document.getElementById("homeTabBtn").style.display = "none";
+        document.getElementById("modeTabsGroup").style.display = "none";
         document.getElementById("toggleSidebarBtn").style.display = "none";
         document.getElementById("studioTabBtn").style.display = "none";
         document.getElementById("buildPdfBtn").style.display = "none";
@@ -2281,6 +2266,7 @@
         state.catalogMap = Object.fromEntries(state.stories.map(s => [s.id, s]));
         document.getElementById("newStoryBtn").style.display = "none";
         document.getElementById("buildPdfBtn").style.display = "none";
+        document.getElementById("modeTabsGroup").style.display = "none";
         document.getElementById("studioTabBtn").style.display = "none";
         renderSidebar();
         if (hashRoute && hashRoute.story && state.catalogMap[hashRoute.story]) {
