@@ -1372,10 +1372,7 @@
     <div class="toolbar-group">
       <div class="pill-tabs" id="modeTabs">
         <button data-mode="home" id="homeTabBtn">Shelf</button>
-        <button data-mode="slides" class="active">Presentation</button>
-        <button data-mode="single">Book Page</button>
-        <button data-mode="spread">2-Page Spread</button>
-        <button data-mode="grid">All Slides</button>
+        <button data-mode="slides" class="active">Read Book</button>
         <button data-mode="studio" id="studioTabBtn">Edit & Prompts</button>
       </div>
     </div>
@@ -1863,8 +1860,7 @@
             <h3>${escapeHtml(item.title)}</h3>
             <p>${escapeHtml(subtitle)}</p>
             <div class="hub-actions">
-              <button class="btn primary play-btn">Play Presentation</button>
-              <button class="btn read-btn">Read Book</button>
+              <button class="btn primary play-btn">Read Book</button>
               ${item.pdf_url ? `<a class="btn" href="${item.pdf_url}" target="_blank" rel="noopener">PDF</a>` : ""}
             </div>
           </div>
@@ -1872,10 +1868,6 @@
         card.querySelector(".play-btn").onclick = async () => {
           await selectStory(item.id);
           setMode("slides");
-        };
-        card.querySelector(".read-btn").onclick = async () => {
-          await selectStory(item.id);
-          setMode("single");
         };
         grid.appendChild(card);
       }
@@ -2289,7 +2281,7 @@
         state.catalogMap = Object.fromEntries(state.stories.map(s => [s.id, s]));
         document.getElementById("newStoryBtn").style.display = "none";
         document.getElementById("buildPdfBtn").style.display = "none";
-        document.getElementById("studioTabBtn").textContent = "Prompts";
+        document.getElementById("studioTabBtn").style.display = "none";
         renderSidebar();
         if (hashRoute && hashRoute.story && state.catalogMap[hashRoute.story]) {
           state.mode = hashRoute.mode || "slides";
