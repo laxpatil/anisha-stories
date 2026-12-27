@@ -1,0 +1,188 @@
+{
+  "slug": "anisha_sweet_manners",
+  "title": "Anisha's Sweet Manners",
+  "child_name": "Anisha",
+  "age_group": "2-3",
+  "layout": "keepsake",
+  "status": "published",
+  "art_style": "Warm 3D Pixar-style children's picture book illustration featuring Anisha (2-year-old Indian toddler girl with dark wavy hair in two cute high wavy pigtails with pink hair ties and a small pastel hair clip, warm medium-brown complexion, tiny gold stud earrings, rosy cheeks, bright dark-brown eyes), warm sunlit storybook lighting, full-bleed edge-to-edge scene, no text, no words, no speech bubbles, no borders.",
+  "characters": [
+    {
+      "name": "Anisha",
+      "description": "Adorable 2-year-old Indian toddler girl with dark wavy hair in two high wavy pigtails with pink ties and a small pastel hair clip, tiny gold stud earrings, rosy cheeks, bright dark-brown eyes, wearing a soft dusty-rose floral dress or cozy pink starry pajamas."
+    },
+    {
+      "name": "Mumma",
+      "description": "Warm smiling Indian mother with dark wavy hair, gentle loving eyes, wearing a cozy pastel cardigan."
+    },
+    {
+      "name": "Baba",
+      "description": "Warm smiling Indian father with short dark hair, glasses, gentle smile, wearing a soft blue sweater."
+    },
+    {
+      "name": "Grandpa & Grandma",
+      "description": "Kind smiling older Indian grandfather (silver-gray hair, gentle smile, warm beige sweater) and grandmother (warm smile, soft pastel shawl)."
+    }
+  ],
+  "cover": {
+    "kicker": "MANNERS & GREETINGS • FOR ANISHA",
+    "title": "Anisha's Sweet Manners",
+    "subtitle": "Hello, Namaste, Please, Thank You, Sorry, and Happy Waves!",
+    "footer_note": "15 playful pages to practice kind words, greetings, and simple answers.",
+    "image": "images/cover.png",
+    "image_prompt": "3D Pixar-style toddler girl Anisha (twin high wavy pigtails with pink ties, rose floral dress) smiling joyfully in a sunny garden doorway waving hello with one tiny hand while warm golden sparkles float gently around her. Full-bleed art, no text.",
+    "theme": "keepsake_plum"
+  },
+  "pages": [
+    {
+      "number": 1,
+      "badge": "PAGE 1 • GOOD MORNING!",
+      "title": "Good Morning, Mumma & Baba!",
+      "text": "Sunbeams shine! Anisha smiles big at Mumma and Baba.\n“Good morning, Mumma! Good morning, Baba!”",
+      "read_together": "Who do you greet first in the morning? Say \"Good morning, Mumma and Baba!\"",
+      "image": "images/page_01.png",
+      "image_prompt": "THREE distinct people in a sunny morning living room: smiling Indian Mumma and Baba standing warmly together while toddler Anisha (twin high wavy pigtails with pink ties, pink starry pajamas) smiles joyfully greeting them with both arms open. Full-bleed 3D Pixar scene, no text.",
+      "theme": "keepsake_wine"
+    },
+    {
+      "number": 2,
+      "badge": "PAGE 2 • NAMASTE!",
+      "title": "Namaste, Grandpa & Grandma!",
+      "text": "Look! Grandpa and Grandma are smiling on the porch.\nAnisha folds both tiny hands — “Namaste!”",
+      "read_together": "What gesture is Anisha doing? Fold your hands and say \"Namaste!\"",
+      "image": "images/page_02.png",
+      "image_prompt": "THREE separate people on a sunny front porch: loving older Indian Grandpa and Grandma smiling warmly as toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress) politely folds both tiny hands together in a sweet Namaste greeting. Full-bleed scene, no text.",
+      "theme": "keepsake_amber"
+    },
+    {
+      "number": 3,
+      "badge": "PAGE 3 • HELLO!",
+      "title": "Saying Hello!",
+      "text": "Wave, wave! Anisha meets her friendly neighbor.\n“Hello!” says Anisha with a big bright smile.",
+      "read_together": "What do you do when you meet someone? Wave and say \"Hello!\"",
+      "image": "images/page_03.png",
+      "image_prompt": "TWO separate people on a sunny neighborhood sidewalk with blooming flowers: a friendly smiling older neighbor holding a small watering can waving hello, and toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress) waving back with a bright happy smile. Full-bleed scene, no text.",
+      "theme": "keepsake_teal"
+    },
+    {
+      "number": 4,
+      "badge": "PAGE 4 • HOW ARE YOU?",
+      "title": "“How Are You?”",
+      "text": "Teacher asks, “Hello, Anisha! How are you?”\n“I am fine, thank you! How are you?” smiles Anisha.",
+      "read_together": "If someone asks \"How are you?\", what do you reply? \"I am fine, thank you! How are you?\"",
+      "image": "images/page_04.png",
+      "image_prompt": "TWO separate people at a cheerful colorful daycare classroom doorway: a warm smiling daycare teacher crouching kindly to greet Anisha, and toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress) smiling politely as they talk together. Full-bleed scene, no text.",
+      "theme": "keepsake_navy"
+    },
+    {
+      "number": 5,
+      "badge": "PAGE 5 • SIMPLE QUESTIONS",
+      "title": "“What Is Your Name?”",
+      "text": "A new park friend asks, “Hi! What is your name?”\n“My name is Anisha! What is your name?”",
+      "read_together": "If a friend asks \"What is your name?\", what do you answer?",
+      "image": "images/page_05.png",
+      "image_prompt": "TWO separate toddlers meeting happily in a sunny park: toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress) smiling warmly as she talks with a friendly little toddler boy wearing a yellow t-shirt on green grass. Full-bleed scene, no text.",
+      "theme": "keepsake_berry"
+    },
+    {
+      "number": 6,
+      "badge": "PAGE 6 • MAGIC WORD",
+      "title": "Saying “Please!”",
+      "text": "Anisha wants a shiny red apple from the bowl.\n“Apple, please, Mumma!” asks Anisha sweetly.",
+      "read_together": "What magic word do you say when asking for something? \"Please!\"",
+      "image": "images/page_06.png",
+      "image_prompt": "TWO separate people in a sunlit kitchen: smiling Indian Mumma standing by a wooden counter with a bowl of shiny red apples, and toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress) looking up politely with both hands reaching gently. Full-bleed scene, no text.",
+      "theme": "keepsake_pine"
+    },
+    {
+      "number": 7,
+      "badge": "PAGE 7 • THANK YOU!",
+      "title": "Saying “Thank You!”",
+      "text": "Baba helps tie Anisha’s cute pink shoe.\n“Thank you, Baba!” smiles Anisha happily.",
+      "read_together": "Who helped tie Anisha's shoe? When someone helps, what do you say? \"Thank you!\"",
+      "image": "images/page_07.png",
+      "image_prompt": "TWO separate people in a cozy entryway: smiling Indian Baba (short dark hair, glasses, blue sweater) kneeling down kindly tying a cute pink shoe for toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress) who smiles down warmly at him. Full-bleed scene, no text.",
+      "theme": "keepsake_chestnut"
+    },
+    {
+      "number": 8,
+      "badge": "PAGE 8 • YOU ARE WELCOME!",
+      "title": "“You Are Welcome!”",
+      "text": "Anisha hands a bright crayon to her friend.\nHer friend says “Thank you!” — “You are welcome!”",
+      "read_together": "When a friend says \"Thank you!\", what do you reply? \"You are welcome!\"",
+      "image": "images/page_08.png",
+      "image_prompt": "TWO separate toddlers sitting at a sunny daycare craft table with drawing paper and colorful crayons: toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress) smiling kindly as she hands a bright blue crayon to a happy little friend. Full-bleed scene, no text.",
+      "theme": "keepsake_rosewood"
+    },
+    {
+      "number": 9,
+      "badge": "PAGE 9 • TAKING TURNS",
+      "title": "Your Turn, My Turn!",
+      "text": "Wait, wait! Two friends want the yellow slide.\n“Your turn, then my turn!” smiles Anisha.",
+      "read_together": "What color is the slide? Practice saying \"Your turn, my turn!\"",
+      "image": "images/page_09.png",
+      "image_prompt": "TWO separate toddlers in a sunny playground beside a bright yellow slide: toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress) smiling patiently waving for a happy little friend to go down the slide first. Full-bleed scene, no text.",
+      "theme": "keepsake_sapphire"
+    },
+    {
+      "number": 10,
+      "badge": "PAGE 10 • EXCUSE ME",
+      "title": "Saying “Excuse Me”",
+      "text": "Anisha needs to walk past friends in the hallway.\n“Excuse me, please!” she says softly.",
+      "read_together": "What polite words do you say when walking past someone? \"Excuse me!\"",
+      "image": "images/page_10.png",
+      "image_prompt": "Three toddlers in a bright daycare hallway: toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress) walking carefully and politely past two toddler friends who are playing with toy cars, smiling gently. Full-bleed scene, no text.",
+      "theme": "keepsake_plum"
+    },
+    {
+      "number": 11,
+      "badge": "PAGE 11 • SAYING SORRY",
+      "title": "“I Am Sorry!”",
+      "text": "Bump! Anisha bumps her friend’s block tower.\n“I am sorry! Let’s fix it together!”",
+      "read_together": "If you bump someone by mistake, what do you say? \"I am sorry!\"",
+      "image": "images/page_11.png",
+      "image_prompt": "TWO separate toddlers on a cozy playroom rug beside tumbled colorful wooden blocks: toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress) looking gently caring and offering a helping hand to stack the blocks back with her friend. Full-bleed scene, no text.",
+      "theme": "keepsake_wine"
+    },
+    {
+      "number": 12,
+      "badge": "PAGE 12 • KIND EARS",
+      "title": "Listening Quietly",
+      "text": "Teacher is reading a fun story to the class.\nAnisha sits calmly and listens with kind ears!",
+      "read_together": "Point to your ears! How do we listen when someone talks? Quietly!",
+      "image": "images/page_12.png",
+      "image_prompt": "Inside a sunny colorful daycare circle-time rug: a smiling teacher holding an open picture book reading aloud while toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress) sits neatly cross-legged listening attentively with happy eyes. Full-bleed scene, no text.",
+      "theme": "keepsake_teal"
+    },
+    {
+      "number": 13,
+      "badge": "PAGE 13 • TABLE MANNERS",
+      "title": "Thank You for Food!",
+      "text": "Warm dinner is ready with Mumma and Baba.\n“Thank you for yummy food!” smiles Anisha.",
+      "read_together": "What yummy food is on Anisha's plate? Say \"Thank you for yummy food!\"",
+      "image": "images/page_13.png",
+      "image_prompt": "THREE separate people at a warm cozy family dinner table: smiling Indian Mumma and Baba sitting beside toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress) who sits happily in her booster seat in front of a colorful plate of rice, veggies, and strawberries. Full-bleed scene, no text.",
+      "theme": "keepsake_amber"
+    },
+    {
+      "number": 14,
+      "badge": "PAGE 14 • BYE-BYE WAVE",
+      "title": "“Bye-Bye! See You Soon!”",
+      "text": "Time to go home! Anisha waves to her teacher and friends.\n“Bye-bye! See you soon!”",
+      "read_together": "Show your big happy wave and say \"Bye-bye! See you soon!\"",
+      "image": "images/page_14.png",
+      "image_prompt": "At a warm golden sunset doorway of daycare: toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress, small lavender backpack) turning back with a joyful wave goodbye to her smiling teacher and toddler friend waving from the door. Full-bleed scene, no text.",
+      "theme": "keepsake_pine"
+    },
+    {
+      "number": 15,
+      "badge": "PAGE 15 • SWEET DREAMS",
+      "title": "Goodnight, Polite Anisha!",
+      "text": "Mumma and Baba tuck Anisha under her starry quilt.\n“Goodnight, Mumma! Goodnight, Baba! I love you!”",
+      "read_together": "Blow a sleepy kiss and say \"Goodnight! I love you!\"",
+      "image": "images/page_15.png",
+      "image_prompt": "THREE separate people in a cozy moonlit bedroom: smiling Indian Mumma and Baba leaning tenderly beside a bed tucking in toddler Anisha (twin high wavy pigtails with pink ties, pink starry pajamas) under a soft star quilt while a glowing crescent moon shines outside. Full-bleed scene, no text.",
+      "theme": "keepsake_indigo"
+    }
+  ]
+}

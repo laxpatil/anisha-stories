@@ -1,0 +1,90 @@
+{
+  "slug": "anisha_moonlit_ocean",
+  "title": "Anisha and the Moonlit Ocean",
+  "child_name": "Anisha",
+  "age_group": "2-3",
+  "layout": "keepsake",
+  "status": "published",
+  "art_style": "Warm 3D Pixar-style toddler picture book illustration featuring Anisha (toddler girl with dark wavy shoulder-length hair, pink ribbon bow clip, tiny gold stud earrings, rosy cheeks, big brown eyes), gentle bioluminescent ocean glow, soft moonbeams filtering through turquoise water, adorable friendly sea creatures, no text or watermarks.",
+  "characters": [
+    {
+      "name": "Anisha",
+      "description": "Adorable 2-year-old toddler girl with dark wavy shoulder-length hair, pink ribbon bow clip, tiny gold stud earrings, rosy cheeks, big warm brown eyes, and a shimmering sea-foam pastel bedtime cloak over pink starry pajamas."
+    },
+    {
+      "name": "Ollie",
+      "description": "Adorable coral-peach plush octopus with big bright eyes and a happy smile."
+    }
+  ],
+  "cover": {
+    "kicker": "OCEAN LULLABY • FOR ANISHA",
+    "title": "Anisha and the Moonlit Ocean",
+    "subtitle": "Glowing jellyfish, a smiling turtle, and a sleepy whale lullaby.",
+    "footer_note": "2–3 short lines on every page for cozy bedtime reading.",
+    "image": "images/cover.png",
+    "image_prompt": "3D Pixar-style Anisha in a shimmering sea-foam bedtime cloak holding her cute coral-peach plush octopus Ollie, floating peacefully beneath silver moonbeams in a glowing turquoise lagoon surrounded by luminous pink and gold jellyfish.",
+    "theme": "keepsake_teal"
+  },
+  "pages": [
+    {
+      "number": 1,
+      "badge": "PAGE 1 • GLOWING SHELL",
+      "title": "The Glowing Shell",
+      "text": "Shhh, whoosh! Anisha’s pink seashell lamp begins to glow.\nSparkly blue bubbles carry Anisha and Ollie into the quiet sea!",
+      "read_together": "Whisper \"Shhh, whoosh!\" like ocean waves.",
+      "image": "images/page_01.png",
+      "image_prompt": "3D Pixar-style Anisha smiling in wonder on her bed holding Ollie the cute coral-peach plush octopus as golden-pink light and shimmering bubbles rise from her seashell nightlight.",
+      "theme": "keepsake_berry"
+    },
+    {
+      "number": 2,
+      "badge": "PAGE 2 • JELLYFISH LANTERNS",
+      "title": "Jellyfish Lanterns",
+      "text": "Look up! Glowing pink, blue, and gold jellyfish float like lanterns.\nOne, two, three, four shiny bells light the water!",
+      "read_together": "Point and count the jellyfish: \"1, 2, 3, 4!\"",
+      "image": "images/page_02.png",
+      "image_prompt": "3D Pixar-style Anisha and Ollie the coral-peach octopus gazing up in wonder at four luminous pink, cyan, purple, and gold jellyfish drifting like glowing lanterns under underwater moonbeams.",
+      "theme": "keepsake_navy"
+    },
+    {
+      "number": 3,
+      "badge": "PAGE 3 • CAPTAIN TURTLE",
+      "title": "Captain Sea Turtle",
+      "text": "Swish, glide! Kind green Captain Turtle blows three pearl bubbles.\nPop, pop, pop go the shiny bubbles!",
+      "read_together": "Tap the bubbles and say \"POP, POP, POP!\"",
+      "image": "images/page_03.png",
+      "image_prompt": "3D Pixar-style Anisha and Ollie smiling beside a friendly emerald sea turtle near glowing coral reefs and three rising iridescent pearl bubbles.",
+      "theme": "keepsake_pine"
+    },
+    {
+      "number": 4,
+      "badge": "PAGE 4 • CORAL DANCE",
+      "title": "Coral Dance",
+      "text": "Wiggle, wiggle! Bright coral sways in the sea.\nOllie wiggles all eight cozy arms!",
+      "read_together": "Wiggle your fingers like Ollie's octopus arms!",
+      "image": "images/page_04.png",
+      "image_prompt": "3D Pixar-style Anisha and Ollie dancing happily in a dreamy bioluminescent coral garden surrounded by colorful glowing sea fans and tiny bubbles.",
+      "theme": "keepsake_rosewood"
+    },
+    {
+      "number": 5,
+      "badge": "PAGE 5 • BABY WHALE",
+      "title": "Baby Whale’s Song",
+      "text": "Hummm, hummm... A gentle blue baby whale sings a soft lullaby.\nGolden sparkles float up toward the silver moon.",
+      "read_together": "Hum a soft, sleepy whale note: \"Hummm...\"",
+      "image": "images/page_05.png",
+      "image_prompt": "3D Pixar-style smiling blue baby whale swimming gracefully beneath shimmering silver moonbeams above the lagoon while Anisha and Ollie watch peacefully.",
+      "theme": "keepsake_sapphire"
+    },
+    {
+      "number": 6,
+      "badge": "PAGE 6 • NIGHT-NIGHT",
+      "title": "Night-Night, Ocean",
+      "text": "A soft silver wave tucks Anisha and Ollie back in bed.\nGoodnight, Ocean. Sweet dreams, little Anisha!",
+      "read_together": "Whisper \"Night-night, Ocean!\" and blow a sleepy kiss.",
+      "image": "images/page_06.png",
+      "image_prompt": "3D Pixar-style Anisha fast asleep smiling in her cozy bed hugging Ollie the coral-peach plush octopus while the pearly seashell nightlight glows softly beneath a moonlit window.",
+      "theme": "keepsake_indigo"
+    }
+  ]
+}

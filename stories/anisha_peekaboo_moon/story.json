@@ -1,0 +1,100 @@
+{
+  "slug": "anisha_peekaboo_moon",
+  "title": "Anisha's Peek-a-Boo Moon",
+  "child_name": "Anisha",
+  "age_group": "2-3",
+  "layout": "keepsake",
+  "status": "published",
+  "art_style": "Warm 3D Pixar-style toddler picture book illustration featuring Anisha (toddler girl with dark wavy shoulder-length hair, pink ribbon bow clip, tiny gold stud earrings, rosy cheeks, big brown eyes), big friendly close-up animals and smiling characters, soft moonlight glow, no text or watermarks.",
+  "characters": [
+    {
+      "name": "Anisha",
+      "description": "Adorable 2-year-old toddler girl with dark wavy shoulder-length hair, pink ribbon bow clip, tiny gold stud earrings, rosy cheeks, big warm brown eyes, and cozy lavender starry pajamas."
+    },
+    {
+      "name": "Bobo",
+      "description": "Soft golden-brown fluffy teddy bear with a sky-blue ribbon bow."
+    }
+  ],
+  "cover": {
+    "kicker": "PEEK-A-BOO BEDTIME • FOR ANISHA",
+    "title": "Anisha's Peek-a-Boo Moon",
+    "subtitle": "A peek-a-boo bedtime book for little Anisha.",
+    "footer_note": "Point, say animal sounds, and wave night-night to the Moon!",
+    "image": "images/cover.png",
+    "image_prompt": "3D Pixar-style toddler Anisha in cozy lavender starry pajamas holding her fluffy golden-brown teddy bear Bobo, giggling and waving up at a big smiling full moon peeking behind a soft purple cloud.",
+    "theme": "keepsake_plum"
+  },
+  "pages": [
+    {
+      "number": 1,
+      "badge": "PAGE 1 • PEEK-A-BOO MOON",
+      "title": "Where Is Moon?",
+      "text": "Tap, tap! Moon is hiding behind a soft cloud.\nPeek-a-boo, Moon!",
+      "read_together": "Cover your eyes and say \"Peek-a-boo, Moon!\"",
+      "image": "images/page_01.png",
+      "image_prompt": "3D Pixar-style Anisha peeking playfully with her hands beside a big glowing smiling full Moon peeking out from behind a fluffy cloud in a starry sky.",
+      "theme": "keepsake_navy"
+    },
+    {
+      "number": 2,
+      "badge": "PAGE 2 • YELLOW DUCK",
+      "title": "Quack, Quack, Duck!",
+      "text": "Quack, quack! A fuzzy yellow duck splashes in the pond.\nBye-bye, Duck!",
+      "read_together": "Point to the yellow duck and say \"Quack, quack!\"",
+      "image": "images/page_02.png",
+      "image_prompt": "3D Pixar-style Anisha kneeling by a moonlit pond smiling at an adorable fluffy yellow duck splashing gently in blue water ripples.",
+      "theme": "keepsake_teal"
+    },
+    {
+      "number": 3,
+      "badge": "PAGE 3 • BOUNCY PUPPY",
+      "title": "Woof, Woof, Puppy!",
+      "text": "Woof, woof! A happy brown puppy wags his tail.\nPat, pat, Puppy!",
+      "read_together": "Say \"Woof, woof!\" and pat your hand gently.",
+      "image": "images/page_03.png",
+      "image_prompt": "3D Pixar-style Anisha smiling while petting a cute chubby golden-brown puppy with floppy ears and wagging tail under warm stars.",
+      "theme": "keepsake_rosewood"
+    },
+    {
+      "number": 4,
+      "badge": "PAGE 4 • SLEEPY COW",
+      "title": "Mooo! Spotted Cow",
+      "text": "Mooo! A gentle spotted cow chews sweet green grass.\nNight-night, Cow!",
+      "read_together": "Say a big gentle \"Mooo!\" and wave night-night.",
+      "image": "images/page_04.png",
+      "image_prompt": "3D Pixar-style Anisha waving at a cute friendly round black-and-white spotted cow resting on a soft green moonlit hill.",
+      "theme": "keepsake_pine"
+    },
+    {
+      "number": 5,
+      "badge": "PAGE 5 • FLUFFY SHEEP",
+      "title": "1, 2, 3 Fluffy Sheep",
+      "text": "Baa, baa! One, two, three fluffy sheep say yawn!\nSo soft and cozy!",
+      "read_together": "Count 3 fluffy sheep: \"1, 2, 3 — Baa, baa!\"",
+      "image": "images/page_05.png",
+      "image_prompt": "3D Pixar-style Anisha counting three adorable round fluffy white sheep resting on soft moonlit hills beneath three bright golden stars.",
+      "theme": "keepsake_berry"
+    },
+    {
+      "number": 6,
+      "badge": "PAGE 6 • HUG BOBO BEAR",
+      "title": "Peek-a-Boo, Anisha!",
+      "text": "Peek-a-boo! Anisha hugs Bobo Bear tight.\nOne, two, three big sleepy kisses!",
+      "read_together": "Give a big cozy hug and 3 kisses!",
+      "image": "images/page_06.png",
+      "image_prompt": "Close-up of 3D Pixar-style Anisha giggling happily hugging her fluffy golden-brown teddy bear Bobo beneath glowing golden stars.",
+      "theme": "keepsake_amber"
+    },
+    {
+      "number": 7,
+      "badge": "PAGE 7 • NIGHT-NIGHT",
+      "title": "Night-Night, Moon",
+      "text": "Shhh... Moon closes his eyes.\nNight-night, Bobo. Night-night, Anisha!",
+      "read_together": "Whisper \"Night-night, Moon!\" and blow a kiss.",
+      "image": "images/page_07.png",
+      "image_prompt": "3D Pixar-style Anisha fast asleep in lavender starry pajamas hugging Bobo Bear under a starry quilt while a big gentle sleeping Moon glows outside her window.",
+      "theme": "keepsake_indigo"
+    }
+  ]
+}

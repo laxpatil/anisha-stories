@@ -1,0 +1,86 @@
+{
+  "slug": "anisha_park_adventure",
+  "title": "Anisha's Sunny Park Playdate",
+  "child_name": "Anisha",
+  "age_group": "2-3",
+  "layout": "keepsake",
+  "status": "published",
+  "art_style": "Warm 3D Pixar-style children's picture book illustration featuring Anisha (toddler girl with dark wavy shoulder-length hair, pink ribbon bow clip, tiny gold stud earrings, rosy cheeks, big brown eyes) in sunny park lighting, soft cinematic textures, no text or watermarks.",
+  "characters": [
+    {
+      "name": "Anisha",
+      "description": "Adorable 2-year-old toddler girl with dark wavy shoulder-length hair, pink bow hair clip, tiny gold stud earrings, rosy cheeks, big warm brown eyes, and a cheerful floral sundress."
+    }
+  ],
+  "cover": {
+    "kicker": "ANISHA'S PLAYTIME STORYBOOK",
+    "title": "Anisha's Sunny Park Playdate",
+    "subtitle": "Big slides, high swings, a bouncy puppy, and sweet fruit snacks.",
+    "footer_note": "Made with 2–3 short lines per page for 26-month-old Anisha.",
+    "image": "images/cover.png",
+    "image_prompt": "3D Pixar-style Anisha giggling in a sunny green park wearing her floral pink dress and bow clip, holding a bright red ball beside colorful playground swings.",
+    "theme": "keepsake_pine"
+  },
+  "pages": [
+    {
+      "number": 1,
+      "badge": "PAGE 1 • YELLOW SLIDE",
+      "title": "Wheee! Down the Slide!",
+      "text": "Climb, climb, climb up the shiny steps!\nWhoosh — WHEEE! Down the bright yellow slide goes Anisha.",
+      "read_together": "Throw your hands up and shout \"WHEEE!\"",
+      "image": "images/page_01.png",
+      "image_prompt": "3D Pixar-style Anisha laughing with arms raised sliding down a sunny bright yellow playground slide onto soft green grass.",
+      "theme": "keepsake_amber"
+    },
+    {
+      "number": 2,
+      "badge": "PAGE 2 • HIGH SWING",
+      "title": "Swing Up to the Sky!",
+      "text": "Push, push! Up goes Anisha on the cozy pink swing.\nTouch the puffy white clouds — higher, higher!",
+      "read_together": "Kick your feet gently and say \"Up, up, up!\"",
+      "image": "images/page_02.png",
+      "image_prompt": "3D Pixar-style Anisha swinging joyfully high in a toddler swing beneath golden sunshine and fluffy white clouds.",
+      "theme": "keepsake_navy"
+    },
+    {
+      "number": 3,
+      "badge": "PAGE 3 • BOUNCY BALL",
+      "title": "Bounce, Bounce, Catch!",
+      "text": "Boing, boing! Anisha rolls her big red ball.\nOne, two, three hops — she catches it tight!",
+      "read_together": "Bounce your hands up and down: \"Boing, boing!\"",
+      "image": "images/page_03.png",
+      "image_prompt": "3D Pixar-style Anisha kneeling on sunny park grass reaching happily to catch a shiny bright red bouncy ball.",
+      "theme": "keepsake_wine"
+    },
+    {
+      "number": 4,
+      "badge": "PAGE 4 • PUPPY FRIEND",
+      "title": "Woof, Woof, Puppy!",
+      "text": "Wag, wag! A fluffy golden puppy trots over to say hi.\nAnisha gives a gentle pat — “Soft puppy!”",
+      "read_together": "Say \"Woof, woof!\" and give a gentle pat.",
+      "image": "images/page_04.png",
+      "image_prompt": "3D Pixar-style Anisha smiling sweetly while gently patting a fluffy golden-brown puppy sitting on park grass.",
+      "theme": "keepsake_chestnut"
+    },
+    {
+      "number": 5,
+      "badge": "PAGE 5 • YUMMY SNACK",
+      "title": "Sweet Watermelon Time!",
+      "text": "Crunch, crunch, yum! Time for cold pink watermelon and water.\n“Thank you!” smiles Anisha on the picnic blanket.",
+      "read_together": "Rub your tummy and say \"Yum, yum! Thank you!\"",
+      "image": "images/page_05.png",
+      "image_prompt": "3D Pixar-style Anisha sitting on a colorful picnic blanket happily holding a slice of bright pink watermelon beside her water bottle.",
+      "theme": "keepsake_berry"
+    },
+    {
+      "number": 6,
+      "badge": "PAGE 6 • COZY HOME",
+      "title": "Bye-Bye, Sunny Park!",
+      "text": "Yawn! Time to wave bye-bye to the trees and flowers.\nHome for warm cuddles and sweet sleepy dreams!",
+      "read_together": "Wave bye-bye to the park and give a big hug!",
+      "image": "images/page_06.png",
+      "image_prompt": "3D Pixar-style Anisha waving goodbye in warm golden sunset light with flowers and park trees behind her.",
+      "theme": "keepsake_indigo"
+    }
+  ]
+}

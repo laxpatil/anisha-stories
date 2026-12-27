@@ -1,0 +1,114 @@
+{
+  "slug": "anisha_and_the_starlight_train",
+  "title": "Anisha and the Starlight Train",
+  "child_name": "Anisha",
+  "age_group": "2-3",
+  "layout": "keepsake",
+  "status": "published",
+  "art_style": "Warm 3D Pixar-style children's picture book illustration featuring Anisha (toddler girl with dark wavy shoulder-length hair, pink ribbon bow clip, tiny gold stud earrings, rosy cheeks, big brown eyes), Pip the cream-white bunny, and Conductor Owl, soft glowing moonlight and golden lantern lighting, no text or watermarks.",
+  "characters": [
+    {
+      "name": "Anisha",
+      "description": "Adorable 2-year-old toddler girl with dark wavy shoulder-length hair, pink ribbon bow clip, tiny gold stud earrings, rosy cheeks, big warm brown eyes, and cozy lavender starlight pajamas."
+    },
+    {
+      "name": "Pip",
+      "description": "Tiny fluffy cream-white plush bunny with floppy ears and a blue ribbon bow."
+    },
+    {
+      "name": "Conductor Owl",
+      "description": "Friendly round amber-feathered owl wearing a tiny navy conductor cap and brass pocket watch."
+    }
+  ],
+  "cover": {
+    "kicker": "STARLIGHT EXPRESS • FOR ANISHA",
+    "title": "Anisha and the Starlight Train",
+    "subtitle": "A dreamy midnight ride for little Anisha.",
+    "footer_note": "Choo-choo! All aboard the golden Starlight Train!",
+    "image": "images/cover.png",
+    "image_prompt": "3D Pixar-style Anisha in lavender star-patterned pajamas hugging her tiny white bunny Pip, smiling up at a glowing golden steam train curving through a starry night sky past a bright full moon.",
+    "theme": "keepsake_plum"
+  },
+  "pages": [
+    {
+      "number": 1,
+      "badge": "PAGE 1 • CHOO-CHOO!",
+      "title": "A Golden Whistle",
+      "text": "Choo-choo! A shiny golden train floats right outside Anisha’s window!",
+      "read_together": "Say \"Choo-choo!\" like the golden train!",
+      "image": "images/page_01.png",
+      "image_prompt": "3D Pixar-style Anisha peeking happily out of her cozy bedroom window holding Pip the cream-white bunny as a glowing golden steam train chugs gently across the starry sky outside.",
+      "theme": "keepsake_navy"
+    },
+    {
+      "number": 2,
+      "badge": "PAGE 2 • ALL ABOARD!",
+      "title": "All Aboard!",
+      "text": "“Hoo-hoo!” says Conductor Owl. Hop on, Anisha and Pip!",
+      "read_together": "Say \"Hoo-hoo!\" and wave to Conductor Owl!",
+      "image": "images/page_02.png",
+      "image_prompt": "Friendly 3D Pixar-style Conductor Owl in a navy conductor cap welcoming smiling Anisha and her white bunny Pip aboard a warm lantern-lit golden train step.",
+      "theme": "keepsake_plum"
+    },
+    {
+      "number": 3,
+      "badge": "PAGE 3 • PINK CLOUDS",
+      "title": "Clouds Like Cotton",
+      "text": "Puff, puff, sparkle! The train chugs over soft pink clouds.",
+      "read_together": "Say \"Puff, puff, sparkle!\" as the train chugs.",
+      "image": "images/page_03.png",
+      "image_prompt": "A glowing golden Starlight Train gliding along a shimmering track over fluffy pink pastel clouds with stars sparkling around the warm glowing windows where Anisha and Pip peek out.",
+      "theme": "keepsake_berry"
+    },
+    {
+      "number": 4,
+      "badge": "PAGE 4 • SLEEPY SHEEP",
+      "title": "The Sleepy Sheep",
+      "text": "Baa, baa! Fluffy white sheep wave hello from green hills.",
+      "read_together": "Say \"Baa, baa!\" and wave to the fluffy sheep!",
+      "image": "images/page_04.png",
+      "image_prompt": "3D Pixar-style Anisha and Pip waving from the golden train window at cute fluffy white cloud sheep resting on glowing moonlit green hills.",
+      "theme": "keepsake_pine"
+    },
+    {
+      "number": 5,
+      "badge": "PAGE 5 • LANTERN STATION",
+      "title": "The Lantern Station",
+      "text": "Ding-ding! Warm golden lanterns glow at Starlight Station.",
+      "read_together": "Ring a pretend bell: \"Ding-ding!\"",
+      "image": "images/page_05.png",
+      "image_prompt": "A magical floating sky train station lit by glowing golden paper lanterns drifting like fireflies while the golden Starlight Train rests on the platform.",
+      "theme": "keepsake_teal"
+    },
+    {
+      "number": 6,
+      "badge": "PAGE 6 • WARM COCOA",
+      "title": "Warm Cocoa Wishes",
+      "text": "Sip, sip, yum! Warm milk and cuddles with Conductor Owl.",
+      "read_together": "Pretend to sip warm milk: \"Sip, sip, yum!\"",
+      "image": "images/page_06.png",
+      "image_prompt": "Inside a cozy velvet train car, 3D Pixar-style Anisha and Pip sipping warm milk topped with star marshmallows while Conductor Owl smiles nearby.",
+      "theme": "keepsake_rosewood"
+    },
+    {
+      "number": 7,
+      "badge": "PAGE 7 • SAILING HOME",
+      "title": "Sailing Home",
+      "text": "Whoosh! The smiling moon shines all the way home.",
+      "read_together": "Wave up at the big smiling moon!",
+      "image": "images/page_07.png",
+      "image_prompt": "The golden Starlight Train curving gently down a sparkling moonbeam track under a big smiling full moon toward a cozy glowing cottage at night.",
+      "theme": "keepsake_sapphire"
+    },
+    {
+      "number": 8,
+      "badge": "PAGE 8 • NIGHT-NIGHT",
+      "title": "Goodnight, Anisha",
+      "text": "Shhh... Anisha hugs Pip tight. Night-night, Starlight Train!",
+      "read_together": "Whisper \"Night-night!\" and hug your teddy tight.",
+      "image": "images/page_08.png",
+      "image_prompt": "3D Pixar-style Anisha fast asleep smiling peacefully in her warm bed hugging Pip the plush white bunny, while the tiny golden Starlight Train fades into the starry moonlit window.",
+      "theme": "keepsake_indigo"
+    }
+  ]
+}

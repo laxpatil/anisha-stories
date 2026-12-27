@@ -1,0 +1,110 @@
+{
+  "slug": "anisha_firefly_garden",
+  "title": "Anisha and the Whispering Firefly Garden",
+  "child_name": "Anisha",
+  "age_group": "2-3",
+  "layout": "keepsake",
+  "status": "published",
+  "art_style": "Warm 3D Pixar-style children's picture book illustration featuring Anisha (toddler girl with dark wavy shoulder-length hair, pink ribbon bow clip, tiny gold stud earrings, rosy cheeks, big brown eyes) and Lumi (cute chubby emerald-mint baby firefly dragon with glowing golden tail tip), lush enchanted garden lighting, no text or watermarks.",
+  "characters": [
+    {
+      "name": "Anisha",
+      "description": "Adorable 2-year-old toddler girl with dark wavy shoulder-length hair, pink ribbon bow clip, tiny gold stud earrings, rosy cheeks, big warm brown eyes, and cozy teal velvet garden cloak over pink starry pajamas."
+    },
+    {
+      "name": "Lumi",
+      "description": "Chubby little emerald-mint baby firefly dragon with translucent golden wings, tiny gold horns, and a warm glowing lantern-like tail tip."
+    }
+  ],
+  "cover": {
+    "kicker": "FIREFLY GARDEN • FOR ANISHA",
+    "title": "Anisha and the Whispering Firefly Garden",
+    "subtitle": "A glowing midnight adventure for little Anisha.",
+    "footer_note": "Follow little Lumi into a garden of twinkling lights!",
+    "image": "images/cover.png",
+    "image_prompt": "3D Pixar-style Anisha in a cozy teal cloak smiling beside Lumi the cute chubby emerald baby firefly dragon beneath giant luminous crystal flowers and drifting golden fireflies under a bright full moon.",
+    "theme": "keepsake_pine"
+  },
+  "pages": [
+    {
+      "number": 1,
+      "badge": "PAGE 1 • GOLDEN CHIME",
+      "title": "A Golden Chime",
+      "text": "Tinkle, tinkle! Golden fireflies dance outside Anisha’s window.",
+      "read_together": "Wiggle your fingers like twinkling fireflies!",
+      "image": "images/page_01.png",
+      "image_prompt": "3D Pixar-style Anisha looking happily out her bedroom window at swirling golden fireflies floating beneath a glowing crescent moon and forest trees.",
+      "theme": "keepsake_navy"
+    },
+    {
+      "number": 2,
+      "badge": "PAGE 2 • MEET LUMI",
+      "title": "Meet Little Lumi",
+      "text": "Tap, tap! A tiny green dragon lands on the sill.\n“Hi, I am Lumi!”",
+      "read_together": "Wave hello to Lumi the little green dragon!",
+      "image": "images/page_02.png",
+      "image_prompt": "3D Pixar-style cute chubby emerald baby firefly dragon Lumi with translucent golden wings perched on Anisha's moonlit windowsill glowing warmly while Anisha smiles in delight.",
+      "theme": "keepsake_teal"
+    },
+    {
+      "number": 3,
+      "badge": "PAGE 3 • IVY ARCHWAY",
+      "title": "The Ivy Archway",
+      "text": "Tip-toe! Lumi leads Anisha under a twinkling ivy archway.",
+      "read_together": "Tip-toe softly with your fingers: \"Tip-toe, tip-toe!\"",
+      "image": "images/page_03.png",
+      "image_prompt": "3D Pixar-style Anisha and little emerald dragon Lumi walking hand-in-wing through a magical arched ivy gateway draped in glowing golden fairy lights into a misty starry garden.",
+      "theme": "keepsake_pine"
+    },
+    {
+      "number": 4,
+      "badge": "PAGE 4 • GLOWING BLOOMS",
+      "title": "Glowing Blooms",
+      "text": "Ooh! Big pink and purple flowers hum a gentle bedtime song.",
+      "read_together": "Point to the glowing pink and purple flowers!",
+      "image": "images/page_04.png",
+      "image_prompt": "3D Pixar-style Anisha standing in awe among giant glowing pink, lavender, and golden blossoms as Lumi the emerald dragon hovers happily beside a luminous petal.",
+      "theme": "keepsake_plum"
+    },
+    {
+      "number": 5,
+      "badge": "PAGE 5 • STEPPING STONES",
+      "title": "Stepping Stones",
+      "text": "Hop, hop, hop! Anisha skips across shiny stones over the brook.",
+      "read_together": "Say \"Hop, hop, hop!\" as Anisha crosses the brook.",
+      "image": "images/page_05.png",
+      "image_prompt": "3D Pixar-style Anisha hopping playfully across glowing stepping stones over a calm reflective midnight stream lit by floating fireflies and Lumi.",
+      "theme": "keepsake_sapphire"
+    },
+    {
+      "number": 6,
+      "badge": "PAGE 6 • DEWDROP LANTERNS",
+      "title": "Dewdrop Lanterns",
+      "text": "Puff! Lumi lights one, two, three warm golden lanterns.",
+      "read_together": "Count 3 glowing lanterns: \"1, 2, 3!\"",
+      "image": "images/page_06.png",
+      "image_prompt": "3D Pixar-style Lumi the baby dragon puffing gentle golden sparkles to light three hanging glass dewdrop lanterns glowing over mossy hills as Anisha claps joyfully.",
+      "theme": "keepsake_berry"
+    },
+    {
+      "number": 7,
+      "badge": "PAGE 7 • SLEEPY PETALS",
+      "title": "Petals Tuck In",
+      "text": "Yawn! Sleepy flowers close tight under the smiling moon.",
+      "read_together": "Do a big sleepy yawn and wave goodnight!",
+      "image": "images/page_07.png",
+      "image_prompt": "Sleepy glowing lavender and golden flowers gently closing beneath a smiling full moon while 3D Pixar-style Anisha waves goodnight to the quiet garden with Lumi.",
+      "theme": "keepsake_rosewood"
+    },
+    {
+      "number": 8,
+      "badge": "PAGE 8 • NIGHT-NIGHT",
+      "title": "Goodnight, Garden",
+      "text": "Shhh... Lumi glows softly by Anisha’s pillow. Night-night!",
+      "read_together": "Whisper \"Night-night, Lumi!\" and close your eyes.",
+      "image": "images/page_08.png",
+      "image_prompt": "3D Pixar-style Anisha peacefully asleep in her cozy bed while Lumi the cute little emerald dragon curls up glowing softly like a gentle firefly nightlight beside her pillow.",
+      "theme": "keepsake_indigo"
+    }
+  ]
+}

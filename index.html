@@ -1,0 +1,2436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>Anisha's Storybooks — Presentation & Studio</title>
+  <script src="catalog.js"></script>
+  <style>
+    :root {
+      --bg-night: #0d1022;
+      --bg-panel: #171d3a;
+      --bg-panel-soft: #22294d;
+      --border-soft: rgba(255, 224, 160, 0.16);
+      --gold: #ffd178;
+      --cream: #fff6e3;
+      --muted: #a9b2d6;
+      --font-book: "Arial Rounded MT Bold", "Nunito", "SF Pro Rounded", ui-rounded, system-ui, -apple-system, sans-serif;
+      --font-ui: "SF Pro Text", "Inter", system-ui, -apple-system, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: radial-gradient(circle at top center, #1b2248 0%, var(--bg-night) 70%);
+      color: var(--cream);
+      font-family: var(--font-ui);
+      display: flex;
+      flex-direction: column;
+      overflow-x: hidden;
+    }
+
+    /* Top Presentation Chrome */
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 18px;
+      background: rgba(13, 16, 34, 0.86);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border-soft);
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-book);
+      font-size: 1.12rem;
+      color: var(--gold);
+      letter-spacing: 0.2px;
+    }
+
+    .brand-star {
+      width: 26px;
+      height: 26px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(255, 209, 120, 0.16);
+      border: 1px solid rgba(255, 209, 120, 0.4);
+      border-radius: 8px;
+    }
+
+    .toolbar-group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .pill-tabs {
+      display: inline-flex;
+      background: var(--bg-panel);
+      padding: 3px;
+      border-radius: 12px;
+      border: 1px solid var(--border-soft);
+    }
+
+    .pill-tabs button {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      padding: 6px 12px;
+      border-radius: 9px;
+      cursor: pointer;
+      font-size: 0.84rem;
+      font-weight: 600;
+      transition: 0.18s ease;
+    }
+
+    .pill-tabs button.active {
+      background: var(--gold);
+      color: #1c1836;
+    }
+
+    .btn {
+      border: 1px solid var(--border-soft);
+      background: var(--bg-panel-soft);
+      color: var(--cream);
+      padding: 7px 12px;
+      border-radius: 10px;
+      font-size: 0.83rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+      transition: transform 0.12s ease, background 0.15s ease;
+    }
+
+    .btn:hover:not(:disabled) { background: #2d3666; transform: translateY(-1px); }
+    .btn:disabled { opacity: 0.42; cursor: default; }
+    .btn.primary { background: var(--gold); color: #1b1735; border-color: transparent; }
+    .btn.primary:hover:not(:disabled) { background: #ffdc96; }
+    .btn.active-speak { background: #76e3b6; color: #122d27; border-color: transparent; }
+
+    /* Main Workspace */
+    .workspace {
+      display: grid;
+      grid-template-columns: 270px 1fr;
+      flex: 1;
+      min-height: 0;
+    }
+
+    .workspace.hide-sidebar {
+      grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+      background: rgba(20, 25, 50, 0.78);
+      border-right: 1px solid var(--border-soft);
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      overflow-y: auto;
+    }
+
+    .workspace.hide-sidebar .sidebar { display: none; }
+
+    .sidebar-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .sidebar-header h2 {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    .story-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .story-card {
+      display: flex;
+      gap: 11px;
+      padding: 10px;
+      border-radius: 14px;
+      background: var(--bg-panel);
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: 0.16s ease;
+      text-align: left;
+      width: 100%;
+      color: var(--cream);
+    }
+
+    .story-card:hover { border-color: rgba(255, 209, 120, 0.35); background: var(--bg-panel-soft); }
+    .story-card.active { border-color: var(--gold); background: rgba(255, 209, 120, 0.12); }
+
+    .story-thumb {
+      width: 46px;
+      height: 60px;
+      border-radius: 8px;
+      object-fit: cover;
+      background: linear-gradient(180deg, #30245e, #784d9e);
+      flex-shrink: 0;
+      border: 2px solid rgba(255, 209, 120, 0.55);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+    }
+
+    .story-meta {
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 3px;
+    }
+
+    .story-meta .title {
+      font-weight: 700;
+      font-size: 0.88rem;
+      line-height: 1.25;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+    }
+
+    .story-meta .sub {
+      font-size: 0.75rem;
+      color: var(--muted);
+    }
+
+    /* Stage */
+    .stage {
+      padding: 16px 22px 24px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      overflow-y: auto;
+      min-height: 0;
+      position: relative;
+    }
+
+    /* Widescreen 16:9 Presentation Slide */
+    .presentation-wrap {
+      width: min(94vw, 1140px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .slide-deck-frame {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      max-height: calc(100vh - 165px);
+      border-radius: 22px;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 28px 75px rgba(0, 0, 0, 0.62), 0 0 0 1px rgba(255, 255, 255, 0.1);
+      animation: slideEnter 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+      user-select: none;
+    }
+
+    @keyframes slideEnter {
+      from { opacity: 0; transform: translateY(10px) scale(0.985); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.35; transform: scale(0.9); }
+      50% { opacity: 1; transform: scale(1.15); }
+    }
+
+    .slide-star {
+      animation: twinkle 3.6s ease-in-out infinite;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+
+    .slide-content {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      height: 100%;
+      padding: 4.2% 5%;
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 4%;
+      align-items: center;
+    }
+
+    .slide-content.cover-slide {
+      grid-template-columns: 0.96fr 1.04fr;
+    }
+
+    .slide-art-frame {
+      width: 100%;
+      height: 100%;
+      max-height: 100%;
+      border-radius: 22px;
+      padding: 5px;
+      box-shadow: 0 18px 42px rgba(0, 0, 0, 0.36);
+      overflow: hidden;
+      display: flex;
+    }
+
+    .slide-art-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 25%;
+      border-radius: 17px;
+      display: block;
+    }
+
+    .slide-text-col {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 18px;
+      height: 100%;
+    }
+
+    .slide-kicker {
+      font-family: var(--font-book);
+      font-size: clamp(0.75rem, 1.1vw, 0.92rem);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      opacity: 0.88;
+    }
+
+    .slide-title {
+      margin: 0;
+      font-family: var(--font-book);
+      font-weight: 800;
+      font-size: clamp(1.5rem, 3.1vw, 2.55rem);
+      line-height: 1.14;
+      text-shadow: 0 3px 14px rgba(0, 0, 0, 0.24);
+    }
+
+    .slide-story-card {
+      border-radius: 22px;
+      padding: clamp(16px, 2.4vw, 26px);
+      font-family: var(--font-book);
+      font-weight: 700;
+      font-size: clamp(0.95rem, 1.55vw, 1.32rem);
+      line-height: 1.42;
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.22);
+      white-space: pre-line;
+    }
+
+    .read-together-box {
+      border-radius: 14px;
+      padding: 12px 16px;
+      border-left: 4px solid #c8a656;
+      background: rgba(246, 241, 228, 0.92);
+      color: #6e5a2f;
+      font-size: clamp(0.84rem, 1.18vw, 0.98rem);
+      font-weight: 600;
+      line-height: 1.4;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+    }
+
+    .book-page.parchment-page {
+      border: 2px solid #d6c49a;
+      font-family: Georgia, "Times New Roman", serif;
+    }
+
+    .book-page.parchment-page .story-box {
+      font-family: var(--font-ui);
+      font-weight: 500;
+      text-align: left;
+      white-space: pre-line;
+      font-size: clamp(0.72rem, 1.25vw, 0.88rem);
+      line-height: 1.4;
+      padding: 12px 14px;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    /* Seamless Gradient-Fade Keepsake Layout (Anisha's Happy Day style) */
+    .keepsake-slide {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+    }
+
+    .keepsake-hairline {
+      position: absolute;
+      inset: 12px;
+      border-radius: 16px;
+      border: 1px solid rgba(255, 228, 175, 0.34);
+      pointer-events: none;
+      z-index: 4;
+    }
+
+    .keepsake-top-bar {
+      position: absolute;
+      top: 22px;
+      left: 24px;
+      right: 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 5;
+      pointer-events: none;
+    }
+
+    .keepsake-pill {
+      background: rgba(15, 12, 28, 0.58);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 228, 175, 0.38);
+      color: #fff6e0;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 999px;
+    }
+
+    .keepsake-num {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: rgba(15, 12, 28, 0.58);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 228, 175, 0.38);
+      color: #fff6e0;
+      font-size: 0.78rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .keepsake-art-bg {
+      width: 100%;
+      height: 100%;
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      align-items: stretch;
+    }
+
+    .keepsake-art-pane {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .keepsake-art-pane img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 22%;
+      display: block;
+      -webkit-mask-image: linear-gradient(90deg, #000 76%, transparent 100%);
+      mask-image: linear-gradient(90deg, #000 76%, transparent 100%);
+    }
+
+    .keepsake-copy-pane {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 44px 36px 28px 16px;
+      gap: 14px;
+      z-index: 3;
+    }
+
+    .keepsake-divider {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      width: 58%;
+      color: var(--gold);
+      font-size: 0.75rem;
+      opacity: 0.9;
+    }
+
+    .keepsake-divider::before,
+    .keepsake-divider::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: rgba(255, 228, 175, 0.38);
+    }
+
+    .keepsake-headline {
+      margin: 0;
+      font-family: var(--font-book);
+      font-weight: 800;
+      font-size: clamp(1.4rem, 2.7vw, 2.25rem);
+      line-height: 1.15;
+      text-shadow: 0 3px 14px rgba(0, 0, 0, 0.45);
+    }
+
+    .keepsake-lines {
+      margin: 0;
+      color: #fff7eb;
+      font-size: clamp(1.02rem, 1.55vw, 1.28rem);
+      line-height: 1.48;
+      font-weight: 600;
+      white-space: pre-line;
+      text-shadow: 0 1px 6px rgba(0, 0, 0, 0.35);
+    }
+
+    .keepsake-book-page {
+      padding: 0 !important;
+    }
+
+    .keepsake-book-art {
+      position: relative;
+      width: 100%;
+      height: 61%;
+      overflow: hidden;
+    }
+
+    .keepsake-book-art img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 20%;
+      display: block;
+      -webkit-mask-image: linear-gradient(180deg, #000 72%, transparent 100%);
+      mask-image: linear-gradient(180deg, #000 72%, transparent 100%);
+    }
+
+    .keepsake-book-copy {
+      position: relative;
+      z-index: 3;
+      height: 39%;
+      padding: 4px 20px 14px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 6px;
+      margin-top: -12px;
+    }
+
+    @media (max-width: 900px) {
+      .keepsake-art-bg {
+        grid-template-columns: 1fr;
+        grid-template-rows: minmax(0, 1.3fr) auto;
+      }
+      .keepsake-art-pane img {
+        -webkit-mask-image: linear-gradient(180deg, #000 74%, transparent 100%);
+        mask-image: linear-gradient(180deg, #000 74%, transparent 100%);
+      }
+      .keepsake-copy-pane {
+        padding: 4px 18px 20px;
+        margin-top: -18px;
+        gap: 8px;
+      }
+      .keepsake-headline { font-size: clamp(1.22rem, 4.8vw, 1.5rem); }
+      .keepsake-lines { font-size: clamp(0.98rem, 4vw, 1.16rem); line-height: 1.4; }
+    }
+
+    /* Slide Navigation Arrows & Dots */
+    .slide-nav-overlay {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 5;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      background: rgba(13, 16, 34, 0.45);
+      backdrop-filter: blur(8px);
+      color: #fff;
+      font-size: 1.15rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      transition: opacity 0.2s ease, background 0.15s ease;
+    }
+
+    .slide-deck-frame:hover .slide-nav-overlay { opacity: 1; }
+    .slide-nav-overlay:hover:not(:disabled) { background: rgba(13, 16, 34, 0.8); }
+    .slide-nav-overlay:disabled { display: none; }
+    .slide-nav-overlay.prev { left: 14px; }
+    .slide-nav-overlay.next { right: 14px; }
+
+    .slide-footer-bar {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .slide-dots {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      flex-wrap: wrap;
+      justify-content: center;
+      flex: 1;
+    }
+
+    .dot-btn {
+      width: 10px;
+      height: 10px;
+      border-radius: 999px;
+      border: none;
+      background: rgba(255, 255, 255, 0.24);
+      cursor: pointer;
+      padding: 0;
+      transition: width 0.2s ease, background 0.2s ease;
+    }
+
+    .dot-btn.active {
+      width: 28px;
+      background: var(--gold);
+    }
+
+    .slide-progress-track {
+      width: 100%;
+      height: 4px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .slide-progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--gold), #ffe8b0);
+      transition: width 0.28s ease;
+    }
+
+    .reader-controls {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      width: 100%;
+      max-width: 980px;
+    }
+
+    .page-indicator {
+      font-family: var(--font-book);
+      font-size: 0.92rem;
+      color: var(--gold);
+      min-width: 140px;
+      text-align: center;
+    }
+
+    /* Classic Book Page & 2-Page Spread */
+    .book-viewport {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 6px;
+      position: relative;
+    }
+
+    .book-viewport.spread {
+      max-width: 1040px;
+      gap: 0;
+    }
+
+    .book-viewport.spread .book-page {
+      width: min(46vw, 480px);
+    }
+
+    .book-viewport.spread .book-page.left-page {
+      border-top-right-radius: 6px;
+      border-bottom-right-radius: 6px;
+      box-shadow: inset -18px 0 28px rgba(0, 0, 0, 0.25), 0 22px 50px rgba(0, 0, 0, 0.55);
+    }
+
+    .book-viewport.spread .book-page.right-page {
+      border-top-left-radius: 6px;
+      border-bottom-left-radius: 6px;
+      box-shadow: inset 18px 0 28px rgba(0, 0, 0, 0.25), 0 22px 50px rgba(0, 0, 0, 0.55);
+    }
+
+    .book-page {
+      width: min(86vw, 480px);
+      aspect-ratio: 612 / 792;
+      border-radius: 18px;
+      position: relative;
+      overflow: hidden;
+      padding: 4.5% 4.5% 3.5%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 255, 255, 0.08);
+      user-select: none;
+      animation: slideEnter 0.34s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .starfield {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0.9;
+      width: 100%;
+      height: 100%;
+    }
+
+    .page-heading {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      font-family: var(--font-book);
+      font-weight: 800;
+      line-height: 1.15;
+      margin: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.22);
+    }
+
+    .page-heading.cover-title { font-size: clamp(1.2rem, 2.5vw, 1.75rem); min-height: 12%; }
+    .page-heading.chapter-title { font-size: clamp(1.08rem, 2.2vw, 1.5rem); min-height: 7.5%; }
+
+    .art-frame {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      aspect-ratio: 542 / 440;
+      border-radius: 18px;
+      padding: 4px;
+      box-shadow: 0 12px 26px rgba(0, 0, 0, 0.28);
+      overflow: hidden;
+    }
+
+    .art-frame.cover-frame { aspect-ratio: 542 / 465; }
+
+    .art-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 14px;
+      display: block;
+    }
+
+    .art-placeholder {
+      width: 100%;
+      height: 100%;
+      border-radius: 14px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 18px;
+      gap: 8px;
+      color: rgba(255, 248, 230, 0.92);
+      background: radial-gradient(circle at 75% 24%, rgba(255, 224, 140, 0.28), transparent 28%),
+                  linear-gradient(180deg, rgba(18, 22, 54, 0.72), rgba(32, 42, 88, 0.85));
+    }
+
+    .art-placeholder .badge {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(255, 209, 120, 0.18);
+      border: 1px solid rgba(255, 209, 120, 0.45);
+      color: var(--gold);
+    }
+
+    .art-placeholder p {
+      margin: 0;
+      font-size: 0.82rem;
+      line-height: 1.4;
+      max-width: 90%;
+      opacity: 0.88;
+    }
+
+    .story-box {
+      position: relative;
+      z-index: 2;
+      border-radius: 18px;
+      padding: 14px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      font-family: var(--font-book);
+      font-weight: 700;
+      line-height: 1.35;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.16);
+    }
+
+    .story-box.cover-sub { min-height: 14%; font-size: clamp(0.9rem, 1.7vw, 1.2rem); }
+    .story-box.body-text { min-height: 22.5%; font-size: clamp(0.86rem, 1.65vw, 1.16rem); }
+
+    .page-num {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      font-family: var(--font-book);
+      font-size: 0.75rem;
+      color: rgba(255, 248, 230, 0.92);
+      height: 14px;
+    }
+
+    /* All Slides Grid */
+    .pages-grid {
+      width: 100%;
+      max-width: 1240px;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+      gap: 20px;
+      align-self: stretch;
+    }
+
+    .grid-item { cursor: pointer; transition: transform 0.16s ease; }
+    .grid-item:hover { transform: translateY(-4px); }
+    .grid-item .book-page { width: 100%; border-radius: 14px; padding: 12px; animation: none; }
+    .grid-item .page-heading.cover-title,
+    .grid-item .page-heading.chapter-title { font-size: 0.82rem; }
+    .grid-item .story-box.cover-sub,
+    .grid-item .story-box.body-text { font-size: 0.65rem; padding: 8px 10px; border-radius: 10px; }
+    .grid-item .art-frame { border-radius: 11px; padding: 2px; }
+    .grid-item .art-frame img,
+    .grid-item .art-placeholder { border-radius: 9px; }
+    .grid-item .page-num { font-size: 0.62rem; }
+
+    /* Studio Editor Layout */
+    .studio-layout {
+      width: 100%;
+      max-width: 1160px;
+      display: grid;
+      grid-template-columns: minmax(300px, 430px) 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    @media (max-width: 900px) {
+      .workspace { grid-template-columns: 1fr; }
+      .sidebar { max-height: 220px; border-right: none; border-bottom: 1px solid var(--border-soft); }
+      .studio-layout { grid-template-columns: 1fr; }
+      .slide-deck-frame { aspect-ratio: auto; max-height: none; min-height: 68dvh; }
+      .slide-content, .slide-content.cover-slide {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto 1fr;
+        padding: 16px;
+        gap: 14px;
+      }
+      .slide-art-frame { aspect-ratio: 6 / 5; max-height: 44dvh; }
+      .slide-text-col { gap: 10px; height: auto; }
+      .slide-title { font-size: 1.4rem; }
+      .slide-story-card { font-size: 0.98rem; padding: 14px 16px; }
+    }
+
+    .mobile-counter {
+      display: none;
+      font-family: var(--font-book);
+      font-size: 0.92rem;
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    @media (max-width: 720px) {
+      .topbar { padding: 8px 10px; gap: 6px; }
+      .brand { font-size: 0.96rem; flex: 1; min-width: 0; }
+      #brandTitle { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+      .toolbar-group { gap: 6px; }
+      .toolbar-group:nth-child(2) { width: 100%; order: 3; }
+      .pill-tabs {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+      }
+      .pill-tabs button {
+        flex: 1;
+        text-align: center;
+        white-space: nowrap;
+        padding: 7px 6px;
+        font-size: 0.82rem;
+      }
+      .pill-tabs button[data-mode="spread"],
+      #toggleSidebarBtn,
+      #studioTabBtn { display: none; }
+
+      .btn { padding: 7px 10px; font-size: 0.82rem; }
+      .stage { padding: 8px 10px 10px; gap: 8px; justify-content: flex-start; }
+
+      /* Mobile Presentation fits cleanly on screen with zero vertical scroll */
+      .presentation-wrap {
+        width: 100%;
+        height: calc(100dvh - 116px);
+        gap: 8px;
+        justify-content: space-between;
+      }
+      .slide-deck-frame {
+        flex: 1;
+        min-height: 0;
+        aspect-ratio: auto;
+        max-height: none;
+        border-radius: 18px;
+      }
+      .slide-content, .slide-content.cover-slide {
+        grid-template-columns: 1fr;
+        grid-template-rows: minmax(0, 1fr) auto;
+        padding: 12px;
+        gap: 10px;
+      }
+      .slide-art-frame {
+        height: 100%;
+        min-height: 0;
+        max-height: none;
+        aspect-ratio: auto;
+        border-radius: 16px;
+        padding: 4px;
+      }
+      .slide-art-frame img { border-radius: 12px; }
+      .slide-text-col { gap: 6px; height: auto; }
+      .slide-kicker { font-size: 0.72rem; }
+      .slide-title { font-size: clamp(1.2rem, 5vw, 1.5rem); }
+      .slide-story-card {
+        font-size: clamp(1.02rem, 4.2vw, 1.24rem);
+        padding: 11px 14px;
+        line-height: 1.36;
+        border-radius: 16px;
+      }
+      .read-together-box {
+        font-size: 0.86rem;
+        padding: 8px 12px;
+        border-radius: 12px;
+      }
+
+      .slide-dots { display: none; }
+      .mobile-counter { display: inline-block; }
+      .slide-footer-bar .btn {
+        min-height: 44px;
+        padding: 10px 16px;
+        font-size: 0.92rem;
+      }
+
+      /* Mobile Book Page fits cleanly on screen */
+      .book-page {
+        width: min(94vw, calc((100dvh - 172px) * 612 / 792));
+        border-radius: 14px;
+        padding: 12px;
+      }
+      .page-heading.cover-title,
+      .page-heading.chapter-title { font-size: clamp(1.05rem, 4.2vw, 1.3rem); }
+      .story-box.cover-sub,
+      .story-box.body-text { font-size: clamp(0.92rem, 3.6vw, 1.1rem); padding: 10px 12px; }
+      .reader-controls .btn { min-height: 42px; padding: 8px 14px; }
+
+      /* Mobile Shelf Hub */
+      .hub-hero { padding: 18px; border-radius: 16px; }
+      .hub-hero input { width: 100% !important; }
+      .hub-grid { grid-template-columns: 1fr; gap: 16px; }
+      .hub-actions .btn { flex: 1; justify-content: center; min-height: 44px; }
+    }
+
+    /* True Cross-Platform & iOS Immersive Fullscreen */
+    .fs-floating-hud {
+      display: none;
+      position: fixed;
+      top: max(10px, env(safe-area-inset-top));
+      right: max(12px, env(safe-area-inset-right));
+      z-index: 90;
+      gap: 8px;
+      align-items: center;
+    }
+
+    body.immersive-fs {
+      height: 100dvh;
+      overflow: hidden;
+    }
+
+    body.immersive-fs .topbar,
+    body.immersive-fs .sidebar {
+      display: none !important;
+    }
+
+    body.immersive-fs .workspace {
+      grid-template-columns: 1fr !important;
+      height: 100dvh;
+    }
+
+    body.immersive-fs .fs-floating-hud {
+      display: flex;
+    }
+
+    body.immersive-fs .fs-floating-hud .btn {
+      background: rgba(13, 16, 34, 0.72);
+      backdrop-filter: blur(12px);
+      border-color: rgba(255, 209, 120, 0.35);
+      padding: 8px 12px;
+    }
+
+    body.immersive-fs .stage {
+      height: 100dvh;
+      padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+      gap: 0;
+      justify-content: stretch;
+      overflow: hidden;
+    }
+
+    body.immersive-fs .presentation-wrap {
+      width: 100%;
+      height: 100%;
+      max-width: none;
+      gap: 0;
+      position: relative;
+    }
+
+    body.immersive-fs .slide-deck-frame {
+      flex: 1;
+      width: 100%;
+      height: 100%;
+      max-height: none;
+      aspect-ratio: auto;
+      border-radius: 0;
+      box-shadow: none;
+    }
+
+    body.immersive-fs .slide-content {
+      padding: max(48px, env(safe-area-inset-top) + 38px) 5% max(68px, env(safe-area-inset-bottom) + 56px);
+    }
+
+    body.immersive-fs .slide-progress-track {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 85;
+      border-radius: 0;
+    }
+
+    body.immersive-fs .slide-footer-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: max(10px, env(safe-area-inset-bottom) + 6px);
+      z-index: 85;
+      padding: 0 14px;
+      pointer-events: none;
+    }
+
+    body.immersive-fs .slide-footer-bar > * {
+      pointer-events: auto;
+    }
+
+    body.immersive-fs .slide-footer-bar .btn {
+      background: rgba(13, 16, 34, 0.68);
+      backdrop-filter: blur(10px);
+      color: var(--cream);
+      border-color: rgba(255, 255, 255, 0.25);
+    }
+
+    body.immersive-fs .slide-footer-bar .btn.primary {
+      background: var(--gold);
+      color: #1b1735;
+      border-color: transparent;
+    }
+
+    body.immersive-fs .book-viewport {
+      flex: 1;
+      height: 100%;
+      padding: max(46px, env(safe-area-inset-top) + 34px) 10px 14px;
+    }
+
+    body.immersive-fs .book-page {
+      width: auto;
+      height: min(86dvh, 92vw * 792 / 612);
+      max-height: 100%;
+      max-width: 96vw;
+    }
+
+    body.immersive-fs .reader-controls {
+      position: fixed;
+      bottom: max(10px, env(safe-area-inset-bottom) + 6px);
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 85;
+      background: rgba(13, 16, 34, 0.68);
+      backdrop-filter: blur(10px);
+      padding: 6px 12px;
+      border-radius: 999px;
+      width: auto;
+    }
+
+    @media (max-width: 720px) {
+      body.immersive-fs .slide-content,
+      body.immersive-fs .slide-content.cover-slide {
+        grid-template-columns: 1fr;
+        grid-template-rows: minmax(0, 1.05fr) auto;
+        padding: max(54px, env(safe-area-inset-top) + 46px) 16px max(72px, env(safe-area-inset-bottom) + 64px);
+        gap: 12px;
+      }
+      body.immersive-fs .slide-art-frame {
+        height: 100%;
+        max-height: 46dvh;
+        aspect-ratio: auto;
+      }
+      body.immersive-fs .slide-text-col {
+        justify-content: flex-start;
+        gap: 8px;
+      }
+      body.immersive-fs .slide-title { font-size: 1.35rem; }
+      body.immersive-fs .slide-story-card {
+        font-size: 0.98rem;
+        padding: 13px 15px;
+        line-height: 1.38;
+      }
+      body.immersive-fs .slide-dots { display: none; }
+    }
+
+    .editor-card {
+      background: var(--bg-panel);
+      border: 1px solid var(--border-soft);
+      border-radius: 18px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .editor-card h3 {
+      margin: 0;
+      font-family: var(--font-book);
+      color: var(--gold);
+      font-size: 1.08rem;
+    }
+
+    label.field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 0.82rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    input[type="text"], textarea {
+      background: #121730;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: var(--cream);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-family: inherit;
+      font-size: 0.9rem;
+      width: 100%;
+    }
+
+    textarea { resize: vertical; min-height: 82px; line-height: 1.45; }
+
+    .theme-swatches {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+    }
+
+    .swatch-btn {
+      border: 2px solid transparent;
+      border-radius: 10px;
+      height: 36px;
+      cursor: pointer;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      padding: 3px;
+      font-size: 0.65rem;
+      font-weight: 700;
+      color: #fff;
+      text-shadow: 0 1px 3px rgba(0, 0, 0, 0.7);
+    }
+
+    .swatch-btn.selected { border-color: #fff; box-shadow: 0 0 0 2px var(--gold); }
+
+    .prompt-box {
+      background: #101428;
+      border: 1px dashed rgba(255, 209, 120, 0.35);
+      border-radius: 12px;
+      padding: 12px;
+      font-size: 0.82rem;
+      line-height: 1.45;
+      color: #d9e0ff;
+      white-space: pre-wrap;
+    }
+
+    .page-strip { display: flex; gap: 6px; flex-wrap: wrap; }
+
+    .page-chip {
+      border: 1px solid var(--border-soft);
+      background: var(--bg-panel-soft);
+      color: var(--cream);
+      border-radius: 9px;
+      padding: 6px 10px;
+      font-size: 0.8rem;
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    .page-chip.active { background: var(--gold); color: #1b1735; border-color: transparent; }
+
+    dialog {
+      background: var(--bg-panel);
+      color: var(--cream);
+      border: 1px solid rgba(255, 209, 120, 0.35);
+      border-radius: 18px;
+      padding: 22px;
+      width: min(92vw, 440px);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.7);
+    }
+
+    dialog::backdrop { background: rgba(6, 8, 18, 0.72); backdrop-filter: blur(4px); }
+
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #1f274c;
+      border: 1px solid var(--gold);
+      color: var(--cream);
+      padding: 10px 16px;
+      border-radius: 12px;
+      font-size: 0.88rem;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease;
+      z-index: 60;
+    }
+
+    .toast.show { opacity: 1; }
+
+    /* Multi-Story Library Home Hub (GitHub Pages Navigation) */
+    .hub-container {
+      width: 100%;
+      max-width: 1180px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      padding: 8px 0 32px;
+      align-self: stretch;
+      margin: 0 auto;
+    }
+
+    .hub-hero {
+      background: linear-gradient(135deg, rgba(48, 36, 94, 0.85), rgba(35, 58, 114, 0.8));
+      border: 1px solid rgba(255, 209, 120, 0.28);
+      border-radius: 22px;
+      padding: 28px 30px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+    }
+
+    .hub-hero h1 {
+      margin: 0 0 8px;
+      font-family: var(--font-book);
+      color: var(--gold);
+      font-size: clamp(1.5rem, 3vw, 2.2rem);
+    }
+
+    .hub-hero p {
+      margin: 0;
+      color: #d6ddf8;
+      font-size: 0.96rem;
+      max-width: 620px;
+      line-height: 1.5;
+    }
+
+    .hub-filters {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .hub-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 22px;
+    }
+
+    .hub-card {
+      background: var(--bg-panel);
+      border: 1px solid var(--border-soft);
+      border-radius: 20px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.36);
+    }
+
+    .hub-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(255, 209, 120, 0.55);
+      box-shadow: 0 22px 48px rgba(0, 0, 0, 0.5);
+    }
+
+    .hub-cover {
+      width: 100%;
+      aspect-ratio: 16 / 11;
+      object-fit: cover;
+      display: block;
+      background: linear-gradient(155deg, #30245e, #784d9e);
+    }
+
+    .hub-card-body {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex: 1;
+    }
+
+    .hub-badges {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .hub-badge {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: rgba(255, 209, 120, 0.14);
+      border: 1px solid rgba(255, 209, 120, 0.32);
+      color: var(--gold);
+    }
+
+    .hub-card-body h3 {
+      margin: 0;
+      font-family: var(--font-book);
+      font-size: 1.18rem;
+      color: var(--cream);
+      line-height: 1.25;
+    }
+
+    .hub-card-body p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.86rem;
+      line-height: 1.45;
+      flex: 1;
+    }
+
+    .hub-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 6px;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand" id="brandHomeBtn" style="cursor:pointer;" title="Go to Story Library">
+      <span class="brand-star">✦</span>
+      <span id="brandTitle">Anisha's Storybooks</span>
+    </div>
+
+    <div class="toolbar-group">
+      <div class="pill-tabs" id="modeTabs">
+        <button data-mode="home" id="homeTabBtn">Shelf</button>
+        <button data-mode="slides" class="active">Presentation</button>
+        <button data-mode="single">Book Page</button>
+        <button data-mode="spread">2-Page Spread</button>
+        <button data-mode="grid">All Slides</button>
+        <button data-mode="studio" id="studioTabBtn">Edit & Prompts</button>
+      </div>
+    </div>
+
+    <div class="toolbar-group">
+      <button class="btn" id="toggleSidebarBtn" title="Show/hide story shelf">Library</button>
+      <button class="btn" id="readAloudBtn" title="Read current slide aloud">Read Aloud</button>
+      <button class="btn" id="fullscreenBtn" title="Fullscreen presentation">Fullscreen</button>
+      <button class="btn primary" id="buildPdfBtn">Build PDF</button>
+      <a class="btn" id="downloadPdfLink" style="display:none" target="_blank" rel="noopener">Open PDF</a>
+    </div>
+  </header>
+
+  <div class="fs-floating-hud" id="fsFloatingHud">
+    <button class="btn" id="fsReadAloudBtn" title="Read aloud">🔊 Read</button>
+    <button class="btn primary" id="fsExitBtn" title="Exit fullscreen">✕ Exit</button>
+  </div>
+
+  <div class="workspace hide-sidebar" id="workspace">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <h2>Story Library</h2>
+        <button class="btn primary" id="newStoryBtn" style="padding:5px 10px;font-size:0.78rem;">+ New Story</button>
+      </div>
+      <div class="story-list" id="storyList"></div>
+    </aside>
+
+    <main class="stage" id="stage"></main>
+  </div>
+
+  <dialog id="newStoryDialog">
+    <form method="dialog" id="newStoryForm" style="display:flex;flex-direction:column;gap:14px;">
+      <h3 style="margin:0;color:var(--gold);font-family:var(--font-book);">Create New Bedtime Story</h3>
+      <label class="field">
+        Story Title
+        <input type="text" id="newTitleInput" placeholder="e.g. Anisha and the Starlight Train" required />
+      </label>
+      <label class="field">
+        Child's Name
+        <input type="text" id="newChildInput" value="Anisha" required />
+      </label>
+      <label class="field">
+        Number of Story Pages
+        <input type="text" id="newPagesInput" value="11" required />
+      </label>
+      <div style="display:flex;justify-content:flex-end;gap:8px;margin-top:6px;">
+        <button class="btn" type="button" id="cancelNewStoryBtn">Cancel</button>
+        <button class="btn primary" type="submit">Create Story</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    const state = {
+      isStaticSingle: Boolean(window.__STATIC_STORY__),
+      isSiteCatalog: Boolean(window.__SITE_CATALOG__),
+      themes: [],
+      stories: [],
+      catalogMap: {},
+      activeStoryId: null,
+      story: null,
+      pdfUrl: null,
+      mode: "slides", // home | slides | single | spread | grid | studio
+      cursor: 0, // 0 = cover, 1..N = story pages
+      sidebarHidden: true,
+      speaking: false,
+      touchStartX: null,
+      hubFilter: "all",
+      hubSearch: "",
+    };
+
+    function isStaticReadOnly() {
+      return state.isStaticSingle || state.isSiteCatalog;
+    }
+
+    function syncUrlHash() {
+      if (state.isStaticSingle) return;
+      if (state.mode === "home") {
+        if (window.location.hash !== "#home") history.replaceState(null, "", "#home");
+        return;
+      }
+      if (!state.activeStoryId) return;
+      const params = new URLSearchParams({
+        story: state.activeStoryId,
+        mode: state.mode,
+        page: String(state.cursor),
+      });
+      const nextHash = "#" + params.toString();
+      if (window.location.hash !== nextHash) history.replaceState(null, "", nextHash);
+    }
+
+    function parseUrlHash() {
+      const raw = (window.location.hash || "").replace(/^#/, "");
+      if (!raw || raw === "home") return null;
+      const params = new URLSearchParams(raw);
+      return {
+        story: params.get("story"),
+        mode: params.get("mode") || "slides",
+        page: parseInt(params.get("page") || "0", 10) || 0,
+      };
+    }
+
+    const PAGE_CYCLE = [
+      "midnight_navy", "berry_magic", "lagoon_aqua", "sunset_coral",
+      "emerald_mint", "royal_violet", "twilight_teal", "dusty_berry",
+      "starlight_blue", "plum_blossom", "sleepy_indigo"
+    ];
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(el._timer);
+      el._timer = setTimeout(() => el.classList.remove("show"), 2600);
+    }
+
+    function themeForIndex(themeSpec, pageIdx) {
+      if (themeSpec && typeof themeSpec === "object") return themeSpec;
+      const key = themeSpec || PAGE_CYCLE[pageIdx % PAGE_CYCLE.length];
+      return state.themes.find(t => t.name === key) || state.themes[0] || {
+        name: "starlight_purple",
+        grad_top: "#30245e",
+        grad_bottom: "#784d9e",
+        accent: "#ffcf78",
+        card_bg: "#ffcf78",
+        card_text: "#30245e",
+      };
+    }
+
+    function escapeHtml(str) {
+      return String(str ?? "")
+        .replaceAll("&", "&amp;")
+        .replaceAll("<", "&lt;")
+        .replaceAll(">", "&gt;")
+        .replaceAll('"', "&quot;");
+    }
+
+    function makeStarsSVG(seed, viewW = 612, viewH = 792) {
+      let s = (seed * 9301 + 49297) % 233280;
+      const rand = () => { s = (s * 9301 + 49297) % 233280; return s / 233280; };
+      let shapes = "";
+      for (let i = 0; i < 26; i++) {
+        const x = (rand() * 94 + 3).toFixed(1);
+        const y = (rand() * 94 + 3).toFixed(1);
+        const r = (rand() * 1.6 + 0.8).toFixed(1);
+        const delay = (rand() * 3.2).toFixed(2);
+        shapes += `<circle class="slide-star" style="animation-delay:${delay}s" cx="${x}%" cy="${y}%" r="${r}" fill="#fff6d6" />`;
+      }
+      for (let i = 0; i < 10; i++) {
+        const x = (rand() * 92 + 4).toFixed(1);
+        const y = (rand() * 92 + 4).toFixed(1);
+        const delay = (rand() * 3.5).toFixed(2);
+        shapes += `<text class="slide-star" style="animation-delay:${delay}s" x="${x}%" y="${y}%" fill="#ffe29a" font-size="${Math.round(8 + rand() * 7)}">✦</text>`;
+      }
+      return `<svg class="starfield" viewBox="0 0 ${viewW} ${viewH}" preserveAspectRatio="none">${shapes}</svg>`;
+    }
+
+    function totalSlots() {
+      return state.story ? 1 + state.story.pages.length : 0;
+    }
+
+    function attachSwipe(el, onPrev, onNext) {
+      el.ontouchstart = (e) => { state.touchStartX = e.touches[0].clientX; };
+      el.ontouchend = (e) => {
+        if (state.touchStartX === null) return;
+        const dx = e.changedTouches[0].clientX - state.touchStartX;
+        state.touchStartX = null;
+        if (dx < -40) onNext();
+        if (dx > 40) onPrev();
+      };
+    }
+
+    function renderPresentationSlide(slotIdx) {
+      const s = state.story;
+      const isCover = slotIdx === 0;
+      const pageData = isCover ? s.cover : s.pages[slotIdx - 1];
+      const isParchment = s.layout === "warm_parchment";
+      const isKeepsake = s.layout === "keepsake";
+      const theme = themeForIndex(
+        pageData.theme || (isParchment ? "warm_parchment" : null),
+        isCover ? 0 : slotIdx - 1
+      );
+      const title = isCover ? s.cover.title : pageData.title;
+      const body = isCover ? s.cover.subtitle : pageData.text;
+      const imgUrl = pageData.image_url;
+      const promptHint = pageData.image_prompt || "";
+      const readTogether = !isCover ? (pageData.read_together || "") : (s.cover.footer_note || "");
+      const badgeText = isCover
+        ? (s.cover.kicker || `${s.child_name}'s Storybook`)
+        : (pageData.badge || `Page ${pageData.number} of ${s.pages.length}`);
+      const maxSlot = totalSlots() - 1;
+
+      const wrap = document.createElement("div");
+      wrap.className = "presentation-wrap";
+
+      const slide = document.createElement("div");
+      slide.className = "slide-deck-frame";
+      slide.style.background = isKeepsake
+        ? `linear-gradient(180deg, ${theme.grad_top} 0%, ${theme.grad_bottom} 100%)`
+        : `linear-gradient(155deg, ${theme.grad_top} 0%, ${theme.grad_bottom} 100%)`;
+
+      attachSwipe(
+        slide,
+        () => { if (state.cursor > 0) { state.cursor--; renderStage(); } },
+        () => { if (state.cursor < maxSlot) { state.cursor++; renderStage(); } }
+      );
+
+      if (isKeepsake) {
+        slide.innerHTML = `
+          <div class="keepsake-slide">
+            <div class="keepsake-hairline"></div>
+            <div class="keepsake-top-bar">
+              <span class="keepsake-pill">${escapeHtml(badgeText)}</span>
+              ${isCover ? "" : `<span class="keepsake-num">${pageData.number}</span>`}
+            </div>
+            <button class="slide-nav-overlay prev" ${state.cursor === 0 ? "disabled" : ""} aria-label="Previous slide">←</button>
+            <button class="slide-nav-overlay next" ${state.cursor >= maxSlot ? "disabled" : ""} aria-label="Next slide">→</button>
+            <div class="keepsake-art-bg">
+              <div class="keepsake-art-pane">
+                ${
+                  imgUrl
+                    ? `<img src="${imgUrl}" alt="${escapeHtml(title)}" />`
+                    : `<div class="art-placeholder"><span class="badge">${escapeHtml(badgeText)}</span><p>${escapeHtml(promptHint)}</p></div>`
+                }
+              </div>
+              <div class="keepsake-copy-pane">
+                <div class="keepsake-divider">★</div>
+                <h1 class="keepsake-headline" style="color:${theme.accent}">${escapeHtml(title)}</h1>
+                <p class="keepsake-lines">${escapeHtml(body)}</p>
+                ${
+                  readTogether
+                    ? `<div class="read-together-box" style="background:rgba(255,255,255,0.1);color:${theme.accent};border-left-color:${theme.accent};font-size:0.86rem;">✦ ${isCover ? escapeHtml(readTogether) : `Read together: ${escapeHtml(readTogether)}`}</div>`
+                    : ""
+                }
+              </div>
+            </div>
+          </div>
+        `;
+      } else {
+        slide.innerHTML = `
+          ${isParchment ? "" : makeStarsSVG(slotIdx + 31, 1280, 720)}
+          <button class="slide-nav-overlay prev" ${state.cursor === 0 ? "disabled" : ""} aria-label="Previous slide">←</button>
+          <button class="slide-nav-overlay next" ${state.cursor >= maxSlot ? "disabled" : ""} aria-label="Next slide">→</button>
+          <div class="slide-content ${isCover ? "cover-slide" : ""}">
+            <div class="slide-art-frame" style="background:${isParchment ? "#d6c49a" : theme.accent}">
+              ${
+                imgUrl
+                  ? `<img src="${imgUrl}" alt="${escapeHtml(title)}" />`
+                  : `<div class="art-placeholder">
+                       <span class="badge">${isCover ? "Cover Art" : `Page ${pageData.number} Art`}</span>
+                       <p>${escapeHtml(promptHint || "Upload an illustration in Edit & Prompts mode.")}</p>
+                     </div>`
+              }
+            </div>
+            <div class="slide-text-col">
+              <div class="slide-kicker" style="color:${isParchment ? "#6e5a2f" : theme.accent}">
+                ${isCover ? escapeHtml(s.cover.kicker || `${s.child_name}'s Bedtime Story`) : `Page ${pageData.number} of ${s.pages.length}`}
+              </div>
+              <h1 class="slide-title" style="color:${theme.accent};${isParchment ? 'font-family:Georgia,serif;text-shadow:none;' : ''}">${escapeHtml(title)}</h1>
+              <div class="slide-story-card" style="background:${isParchment ? "#ffffff" : theme.card_bg};color:${theme.card_text};${isParchment ? 'font-family:var(--font-ui);font-weight:500;font-size:clamp(0.9rem,1.25vw,1.08rem);border:1px solid #e5d8b8;' : ''}">
+                ${escapeHtml(body)}
+              </div>
+              ${
+                readTogether
+                  ? `<div class="read-together-box" style="${isParchment ? "" : `background:${theme.grad_top};color:${theme.accent};border-left-color:${theme.accent};`}">${isCover ? escapeHtml(readTogether) : `✦ Read together: ${escapeHtml(readTogether)}`}</div>`
+                  : ""
+              }
+            </div>
+          </div>
+        `;
+      }
+
+      slide.querySelector(".prev").onclick = () => {
+        if (state.cursor > 0) { state.cursor--; renderStage(); }
+      };
+      slide.querySelector(".next").onclick = () => {
+        if (state.cursor < maxSlot) { state.cursor++; renderStage(); }
+      };
+
+      const progress = document.createElement("div");
+      progress.className = "slide-progress-track";
+      const pct = maxSlot > 0 ? ((state.cursor + 1) / (maxSlot + 1)) * 100 : 100;
+      progress.innerHTML = `<div class="slide-progress-fill" style="width:${pct.toFixed(1)}%"></div>`;
+
+      const footer = document.createElement("div");
+      footer.className = "slide-footer-bar";
+
+      const prevBtn = document.createElement("button");
+      prevBtn.className = "btn";
+      prevBtn.textContent = "← Previous";
+      prevBtn.disabled = state.cursor === 0;
+      prevBtn.onclick = () => { state.cursor--; renderStage(); };
+
+      const dots = document.createElement("div");
+      dots.className = "slide-dots";
+      for (let i = 0; i < totalSlots(); i++) {
+        const dot = document.createElement("button");
+        dot.className = `dot-btn ${i === state.cursor ? "active" : ""}`;
+        dot.title = i === 0 ? "Cover" : `Page ${i}`;
+        dot.onclick = () => { state.cursor = i; renderStage(); };
+        dots.appendChild(dot);
+      }
+
+      const nextBtn = document.createElement("button");
+      nextBtn.className = "btn primary";
+      nextBtn.textContent = state.cursor >= maxSlot ? "The End ✦" : "Next →";
+      nextBtn.disabled = state.cursor >= maxSlot;
+      nextBtn.onclick = () => { state.cursor++; renderStage(); };
+
+      const counter = document.createElement("span");
+      counter.className = "mobile-counter";
+      counter.textContent = state.cursor === 0 ? `Cover • ${totalSlots()}` : `${state.cursor} / ${maxSlot}`;
+
+      footer.append(prevBtn, dots, counter, nextBtn);
+      wrap.append(slide, progress, footer);
+      return wrap;
+    }
+
+    function renderBookPageElement(slotIdx, extraClass = "") {
+      const s = state.story;
+      const isCover = slotIdx === 0;
+      const isParchment = s.layout === "warm_parchment";
+      const isKeepsake = s.layout === "keepsake";
+      const pageData = isCover ? s.cover : s.pages[slotIdx - 1];
+      const theme = themeForIndex(
+        pageData.theme || (isParchment ? "warm_parchment" : null),
+        isCover ? 0 : slotIdx - 1
+      );
+
+      const pageEl = document.createElement("div");
+      pageEl.className = `book-page ${isParchment ? "parchment-page" : ""} ${isKeepsake ? "keepsake-book-page" : ""} ${extraClass}`.trim();
+      pageEl.style.background = `linear-gradient(180deg, ${theme.grad_top} 0%, ${theme.grad_bottom} 100%)`;
+
+      const title = isCover ? s.cover.title : pageData.title;
+      const body = isCover ? s.cover.subtitle : pageData.text;
+      const imgUrl = pageData.image_url;
+      const promptHint = pageData.image_prompt || "";
+      const readTogether = !isCover ? (pageData.read_together || "") : (s.cover.footer_note || "");
+
+      if (isKeepsake) {
+        const badgeText = isCover
+          ? (s.cover.kicker || `${s.child_name}'s Storybook`)
+          : (pageData.badge || `Page ${pageData.number}`);
+        pageEl.innerHTML = `
+          <div class="keepsake-hairline" style="inset:8px;"></div>
+          <div class="keepsake-top-bar" style="top:16px;left:16px;right:16px;">
+            <span class="keepsake-pill" style="font-size:0.62rem;padding:4px 9px;">${escapeHtml(badgeText)}</span>
+            ${isCover ? "" : `<span class="keepsake-num" style="width:22px;height:22px;font-size:0.66rem;">${pageData.number}</span>`}
+          </div>
+          <div class="keepsake-book-art">
+            ${
+              imgUrl
+                ? `<img src="${imgUrl}" alt="${escapeHtml(title)}" loading="lazy" />`
+                : `<div class="art-placeholder"><span class="badge">${escapeHtml(badgeText)}</span></div>`
+            }
+          </div>
+          <div class="keepsake-book-copy">
+            <div class="keepsake-divider" style="width:45%;font-size:0.65rem;">★</div>
+            <h2 class="keepsake-headline" style="color:${theme.accent};font-size:clamp(1rem,2.4vw,1.35rem);">${escapeHtml(title)}</h2>
+            <p class="keepsake-lines" style="font-size:clamp(0.76rem,1.45vw,0.94rem);line-height:1.36;">${escapeHtml(body)}</p>
+            ${
+              readTogether
+                ? `<div class="read-together-box" style="background:rgba(255,255,255,0.1);color:${theme.accent};border-left-color:${theme.accent};font-size:0.68rem;padding:5px 9px;width:100%;text-align:left;">✦ ${isCover ? escapeHtml(readTogether) : `Ask together: ${escapeHtml(readTogether)}`}</div>`
+                : ""
+            }
+          </div>
+        `;
+        return pageEl;
+      }
+
+      pageEl.innerHTML = `
+        ${isParchment ? "" : makeStarsSVG(slotIdx + 17)}
+        <h2 class="page-heading ${isCover ? "cover-title" : "chapter-title"}" style="color:${theme.accent}">${escapeHtml(title)}</h2>
+        <div class="art-frame ${isCover ? "cover-frame" : ""}" style="background:${isParchment ? "#d6c49a" : theme.accent}">
+          ${
+            imgUrl
+              ? `<img src="${imgUrl}" alt="${escapeHtml(title)}" loading="lazy" />`
+              : `<div class="art-placeholder">
+                   <span class="badge">${isCover ? "Cover Art" : `Page ${pageData.number} Art`}</span>
+                   <p>${escapeHtml(promptHint || "Upload an illustration in Edit & Prompts mode.")}</p>
+                 </div>`
+          }
+        </div>
+        <div class="story-box ${isCover ? "cover-sub" : "body-text"}" style="background:${isParchment ? "#ffffff" : theme.card_bg};color:${theme.card_text};${readTogether && !isParchment ? "flex-direction:column;gap:8px;" : ""}">
+          <span>${escapeHtml(body)}</span>
+          ${
+            readTogether
+              ? isParchment
+                ? `<span style="font-size:0.85em;color:#6e5a2f;border-left:3px solid #c8a656;padding-left:8px;">✦ Read together: ${escapeHtml(readTogether)}</span>`
+                : `<span style="font-size:0.74em;background:${theme.grad_top};color:${theme.accent};padding:4px 12px;border-radius:999px;">✦ Read together: ${escapeHtml(readTogether)}</span>`
+              : ""
+          }
+        </div>
+        <div class="page-num" style="${isParchment ? "color:#6e5a2f;" : ""}">${isCover ? "" : pageData.number}</div>
+      `;
+      return pageEl;
+    }
+
+    function setSpeakActive(active) {
+      state.speaking = active;
+      document.getElementById("readAloudBtn").classList.toggle("active-speak", active);
+      document.getElementById("fsReadAloudBtn").classList.toggle("active-speak", active);
+    }
+
+    function speakCurrentPage() {
+      if (!("speechSynthesis" in window) || !state.story) return;
+      if (state.speaking) {
+        window.speechSynthesis.cancel();
+        setSpeakActive(false);
+        return;
+      }
+      const isCover = state.cursor === 0;
+      const item = isCover ? state.story.cover : state.story.pages[state.cursor - 1];
+      const text = isCover ? `${item.title}. ${item.subtitle}` : `${item.title}. ${item.text}`;
+      const utter = new SpeechSynthesisUtterance(text);
+      utter.rate = 0.92;
+      utter.pitch = 1.04;
+      utter.onend = () => setSpeakActive(false);
+      setSpeakActive(true);
+      window.speechSynthesis.cancel();
+      window.speechSynthesis.speak(utter);
+    }
+
+    function renderHomeHub(stage) {
+      document.getElementById("brandTitle").textContent = "Anisha's Storybooks";
+      const hub = document.createElement("div");
+      hub.className = "hub-container";
+
+      const hero = document.createElement("div");
+      hero.className = "hub-hero";
+      hero.innerHTML = `
+        <div>
+          <h1>✦ Anisha's Bedtime Storybooks</h1>
+          <p>Pick any story below to launch the interactive 16:9 presentation, flip through book pages, listen with Read Aloud, or download the full-color printable PDF.</p>
+        </div>
+        <div style="display:flex;gap:10px;align-items:center;">
+          <input type="text" id="hubSearchInput" placeholder="Search stories..." value="${escapeHtml(state.hubSearch)}" style="width:220px;" />
+        </div>
+      `;
+      hub.appendChild(hero);
+
+      const filters = document.createElement("div");
+      filters.className = "hub-filters";
+      filters.innerHTML = `
+        <div class="pill-tabs" id="hubFilterPills">
+          <button data-filter="all" class="${state.hubFilter === "all" ? "active" : ""}">All Stories (${state.stories.length})</button>
+          <button data-filter="keepsake" class="${state.hubFilter === "keepsake" ? "active" : ""}">Keepsake Fade</button>
+          <button data-filter="starry_night" class="${state.hubFilter === "starry_night" ? "active" : ""}">Starry Night</button>
+          <button data-filter="warm_parchment" class="${state.hubFilter === "warm_parchment" ? "active" : ""}">Warm Parchment</button>
+        </div>
+      `;
+      hub.appendChild(filters);
+
+      const grid = document.createElement("div");
+      grid.className = "hub-grid";
+
+      const query = state.hubSearch.trim().toLowerCase();
+      const filtered = state.stories.filter(item => {
+        const layout = item.layout || (item.story && item.story.layout) || "starry_night";
+        if (state.hubFilter !== "all" && layout !== state.hubFilter) return false;
+        if (query && !item.title.toLowerCase().includes(query) && !(item.child_name || "").toLowerCase().includes(query)) {
+          return false;
+        }
+        return true;
+      });
+
+      for (const item of filtered) {
+        const layout = item.layout || (item.story && item.story.layout) || "starry_night";
+        const subtitle = item.story?.cover?.subtitle || `A bedtime adventure for ${item.child_name}.`;
+        const card = document.createElement("div");
+        card.className = "hub-card";
+        card.innerHTML = `
+          ${
+            item.cover_url
+              ? `<img class="hub-cover" src="${item.cover_url}" alt="${escapeHtml(item.title)}" loading="lazy" />`
+              : `<div class="hub-cover"></div>`
+          }
+          <div class="hub-card-body">
+            <div class="hub-badges">
+              <span class="hub-badge">${layout === "keepsake" ? "3D Keepsake" : layout === "warm_parchment" ? "Warm Parchment" : "Starry Night"}</span>
+              <span class="hub-badge">${item.page_count} Pages</span>
+            </div>
+            <h3>${escapeHtml(item.title)}</h3>
+            <p>${escapeHtml(subtitle)}</p>
+            <div class="hub-actions">
+              <button class="btn primary play-btn">Play Presentation</button>
+              <button class="btn read-btn">Read Book</button>
+              ${item.pdf_url ? `<a class="btn" href="${item.pdf_url}" target="_blank" rel="noopener">PDF</a>` : ""}
+            </div>
+          </div>
+        `;
+        card.querySelector(".play-btn").onclick = async () => {
+          await selectStory(item.id);
+          setMode("slides");
+        };
+        card.querySelector(".read-btn").onclick = async () => {
+          await selectStory(item.id);
+          setMode("single");
+        };
+        grid.appendChild(card);
+      }
+
+      hub.appendChild(grid);
+      stage.appendChild(hub);
+
+      hub.querySelector("#hubSearchInput").oninput = (e) => {
+        state.hubSearch = e.target.value;
+        renderStage();
+        const nextInput = document.getElementById("hubSearchInput");
+        if (nextInput) {
+          nextInput.focus();
+          nextInput.setSelectionRange(nextInput.value.length, nextInput.value.length);
+        }
+      };
+
+      hub.querySelectorAll("#hubFilterPills button").forEach(btn => {
+        btn.onclick = () => {
+          state.hubFilter = btn.dataset.filter;
+          renderStage();
+        };
+      });
+    }
+
+    function renderStage() {
+      const stage = document.getElementById("stage");
+      stage.innerHTML = "";
+      if (state.mode === "home") {
+        syncUrlHash();
+        renderHomeHub(stage);
+        return;
+      }
+      if (!state.story) {
+        renderHomeHub(stage);
+        return;
+      }
+
+      document.getElementById("brandTitle").textContent = state.story.title;
+      const maxSlot = totalSlots() - 1;
+      state.cursor = Math.max(0, Math.min(state.cursor, maxSlot));
+      syncUrlHash();
+
+      if (state.mode === "slides") {
+        stage.appendChild(renderPresentationSlide(state.cursor));
+        return;
+      }
+
+      if (state.mode === "single" || state.mode === "spread") {
+        const controls = document.createElement("div");
+        controls.className = "reader-controls";
+        const prevBtn = document.createElement("button");
+        prevBtn.className = "btn";
+        prevBtn.textContent = "← Previous";
+        prevBtn.disabled = state.cursor === 0;
+        prevBtn.onclick = () => {
+          const step = state.mode === "spread" && state.cursor > 1 ? 2 : 1;
+          state.cursor = Math.max(0, state.cursor - step);
+          renderStage();
+        };
+
+        const indicator = document.createElement("div");
+        indicator.className = "page-indicator";
+        if (state.cursor === 0) {
+          indicator.textContent = `Cover • 1 of ${totalSlots()}`;
+        } else if (state.mode === "spread" && state.cursor + 1 <= maxSlot) {
+          indicator.textContent = `Pages ${state.cursor}–${state.cursor + 1} of ${maxSlot}`;
+        } else {
+          indicator.textContent = `Page ${state.cursor} of ${maxSlot}`;
+        }
+
+        const nextBtn = document.createElement("button");
+        nextBtn.className = "btn";
+        nextBtn.textContent = "Next →";
+        nextBtn.disabled = state.mode === "spread"
+          ? (state.cursor === 0 ? maxSlot < 1 : state.cursor + 2 > maxSlot)
+          : state.cursor >= maxSlot;
+        nextBtn.onclick = () => {
+          if (state.mode === "spread") {
+            state.cursor = state.cursor === 0 ? 1 : Math.min(maxSlot, state.cursor + 2);
+          } else {
+            state.cursor = Math.min(maxSlot, state.cursor + 1);
+          }
+          renderStage();
+        };
+
+        controls.append(prevBtn, indicator, nextBtn);
+        stage.appendChild(controls);
+
+        const viewport = document.createElement("div");
+        viewport.className = state.mode === "spread" && state.cursor > 0 ? "book-viewport spread" : "book-viewport";
+        attachSwipe(viewport, () => prevBtn.click(), () => nextBtn.click());
+        if (state.mode === "spread" && state.cursor > 0) {
+          const leftIdx = state.cursor % 2 === 1 ? state.cursor : state.cursor - 1;
+          viewport.appendChild(renderBookPageElement(leftIdx, "left-page"));
+          if (leftIdx + 1 <= maxSlot) {
+            viewport.appendChild(renderBookPageElement(leftIdx + 1, "right-page"));
+          }
+        } else {
+          viewport.appendChild(renderBookPageElement(state.cursor));
+        }
+        stage.appendChild(viewport);
+        return;
+      }
+
+      if (state.mode === "grid") {
+        const grid = document.createElement("div");
+        grid.className = "pages-grid";
+        for (let i = 0; i < totalSlots(); i++) {
+          const wrap = document.createElement("div");
+          wrap.className = "grid-item";
+          wrap.onclick = () => {
+            state.cursor = i;
+            setMode("slides");
+          };
+          wrap.appendChild(renderBookPageElement(i));
+          grid.appendChild(wrap);
+        }
+        stage.appendChild(grid);
+        return;
+      }
+
+      if (state.mode === "studio") {
+        renderStudioMode(stage);
+      }
+    }
+
+    function renderStudioMode(stage) {
+      const s = state.story;
+      const isCover = state.cursor === 0;
+      const item = isCover ? s.cover : s.pages[state.cursor - 1];
+
+      const layout = document.createElement("div");
+      layout.className = "studio-layout";
+
+      const previewCol = document.createElement("div");
+      previewCol.style.display = "flex";
+      previewCol.style.flexDirection = "column";
+      previewCol.style.alignItems = "center";
+      previewCol.style.gap = "12px";
+
+      const pageEl = renderBookPageElement(state.cursor);
+      pageEl.style.width = "100%";
+      previewCol.appendChild(pageEl);
+
+      const formCard = document.createElement("div");
+      formCard.className = "editor-card";
+
+      const strip = document.createElement("div");
+      strip.className = "page-strip";
+      for (let i = 0; i < totalSlots(); i++) {
+        const chip = document.createElement("button");
+        chip.className = `page-chip ${i === state.cursor ? "active" : ""}`;
+        chip.textContent = i === 0 ? "Cover" : `P${i}`;
+        chip.onclick = () => { state.cursor = i; renderStage(); };
+        strip.appendChild(chip);
+      }
+      formCard.appendChild(strip);
+
+      const h3 = document.createElement("h3");
+      h3.textContent = isCover ? "Edit Cover Page" : `Edit Page ${item.number}`;
+      formCard.appendChild(h3);
+
+      const readOnly = isStaticReadOnly();
+      const titleField = document.createElement("label");
+      titleField.className = "field";
+      titleField.textContent = isCover ? "Book Title" : "Page Heading";
+      const titleInput = document.createElement("input");
+      titleInput.type = "text";
+      titleInput.value = item.title;
+      titleInput.readOnly = readOnly;
+      titleInput.oninput = (e) => {
+        item.title = e.target.value;
+        if (isCover) s.title = e.target.value;
+        previewCol.replaceChild(renderBookPageElement(state.cursor), previewCol.firstChild);
+      };
+      titleField.appendChild(titleInput);
+      formCard.appendChild(titleField);
+
+      const bodyField = document.createElement("label");
+      bodyField.className = "field";
+      bodyField.textContent = isCover ? "Cover Subtitle" : "Story Text (2–4 short bedtime sentences)";
+      const bodyInput = document.createElement("textarea");
+      bodyInput.value = isCover ? item.subtitle : item.text;
+      bodyInput.readOnly = readOnly;
+      bodyInput.oninput = (e) => {
+        if (isCover) item.subtitle = e.target.value;
+        else item.text = e.target.value;
+        previewCol.replaceChild(renderBookPageElement(state.cursor), previewCol.firstChild);
+      };
+      bodyField.appendChild(bodyInput);
+      formCard.appendChild(bodyField);
+
+      if (!readOnly) {
+        const themeLabel = document.createElement("div");
+        themeLabel.className = "field";
+        themeLabel.textContent = "Page Color Theme";
+        const swatches = document.createElement("div");
+        swatches.className = "theme-swatches";
+        const activeTheme = themeForIndex(item.theme, isCover ? 0 : state.cursor - 1);
+        for (const th of state.themes) {
+          const sw = document.createElement("button");
+          sw.type = "button";
+          sw.className = `swatch-btn ${activeTheme.name === th.name ? "selected" : ""}`;
+          sw.style.background = `linear-gradient(180deg, ${th.grad_top}, ${th.grad_bottom})`;
+          sw.title = th.name;
+          sw.textContent = th.name.split("_")[0];
+          sw.onclick = () => {
+            item.theme = th.name;
+            renderStage();
+          };
+          swatches.appendChild(sw);
+        }
+        themeLabel.appendChild(swatches);
+        formCard.appendChild(themeLabel);
+      }
+
+      const promptField = document.createElement("label");
+      promptField.className = "field";
+      promptField.textContent = "Scene Description (used for Illustration Prompt)";
+      const promptInput = document.createElement("textarea");
+      promptInput.value = item.image_prompt || "";
+      promptInput.readOnly = readOnly;
+      promptInput.oninput = (e) => { item.image_prompt = e.target.value; };
+      promptField.appendChild(promptInput);
+      formCard.appendChild(promptField);
+
+      if (item.full_prompt) {
+        const promptPreview = document.createElement("div");
+        promptPreview.className = "prompt-box";
+        promptPreview.textContent = item.full_prompt;
+        formCard.appendChild(promptPreview);
+      }
+
+      const actionsRow = document.createElement("div");
+      actionsRow.style.display = "flex";
+      actionsRow.style.gap = "10px";
+      actionsRow.style.flexWrap = "wrap";
+
+      if (item.full_prompt) {
+        const copyBtn = document.createElement("button");
+        copyBtn.type = "button";
+        copyBtn.className = "btn";
+        copyBtn.textContent = "Copy Full Prompt";
+        copyBtn.onclick = async () => {
+          await navigator.clipboard.writeText(item.full_prompt);
+          showToast("Copied illustration prompt!");
+        };
+        actionsRow.appendChild(copyBtn);
+      }
+
+      if (!readOnly) {
+        const uploadLabel = document.createElement("label");
+        uploadLabel.className = "btn";
+        uploadLabel.textContent = "Upload Illustration";
+        const fileInput = document.createElement("input");
+        fileInput.type = "file";
+        fileInput.accept = "image/png,image/jpeg,image/webp";
+        fileInput.style.display = "none";
+        fileInput.onchange = async (e) => {
+          const file = e.target.files[0];
+          if (!file) return;
+          const reader = new FileReader();
+          reader.onload = async () => {
+            const res = await fetch("/api/upload-image", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({
+                id: state.activeStoryId,
+                target: item.image,
+                data_url: reader.result,
+              }),
+            });
+            const data = await res.json();
+            if (data.error) return showToast("Upload failed: " + data.error);
+            state.story = data.story;
+            await refreshStoriesList();
+            renderStage();
+            showToast("Saved illustration to " + item.image);
+          };
+          reader.readAsDataURL(file);
+        };
+        uploadLabel.appendChild(fileInput);
+        actionsRow.appendChild(uploadLabel);
+
+        const saveBtn = document.createElement("button");
+        saveBtn.type = "button";
+        saveBtn.className = "btn primary";
+        saveBtn.textContent = "Save Story Changes";
+        saveBtn.onclick = saveCurrentStory;
+        actionsRow.appendChild(saveBtn);
+      }
+
+      formCard.appendChild(actionsRow);
+      layout.append(previewCol, formCard);
+      stage.appendChild(layout);
+    }
+
+    async function saveCurrentStory() {
+      if (isStaticReadOnly()) return;
+      const res = await fetch("/api/story", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ id: state.activeStoryId, story: state.story }),
+      });
+      const data = await res.json();
+      if (data.error) return showToast("Error: " + data.error);
+      state.story = data.story;
+      state.pdfUrl = data.pdf_url;
+      updatePdfLink();
+      await refreshStoriesList();
+      renderStage();
+      showToast("Saved story.json!");
+    }
+
+    function updatePdfLink() {
+      const link = document.getElementById("downloadPdfLink");
+      if (state.pdfUrl) {
+        link.href = state.pdfUrl;
+        link.style.display = "inline-flex";
+      } else {
+        link.style.display = "none";
+      }
+    }
+
+    function renderSidebar() {
+      const list = document.getElementById("storyList");
+      list.innerHTML = "";
+      for (const item of state.stories) {
+        const card = document.createElement("button");
+        card.className = `story-card ${item.id === state.activeStoryId ? "active" : ""}`;
+        card.onclick = () => selectStory(item.id);
+        const countText = item.images_total ? `${item.images_ready}/${item.images_total} art` : `${item.page_count} pages`;
+        card.innerHTML = `
+          ${
+            item.cover_url
+              ? `<img class="story-thumb" src="${item.cover_url}" alt="" />`
+              : `<div class="story-thumb">✦</div>`
+          }
+          <div class="story-meta">
+            <span class="title">${escapeHtml(item.title)}</span>
+            <span class="sub">For ${escapeHtml(item.child_name)} • ${countText}</span>
+          </div>
+        `;
+        list.appendChild(card);
+      }
+    }
+
+    async function selectStory(storyId, initialCursor = 0) {
+      if (state.isSiteCatalog) {
+        const entry = state.catalogMap[storyId];
+        if (!entry) return;
+        state.activeStoryId = entry.id;
+        state.story = entry.story;
+        state.pdfUrl = entry.pdf_url;
+        state.cursor = initialCursor;
+        if (state.mode === "home") state.mode = "slides";
+        renderSidebar();
+        updatePdfLink();
+        renderStage();
+        return;
+      }
+      const res = await fetch(`/api/story?id=${encodeURIComponent(storyId)}`);
+      const data = await res.json();
+      if (data.error) return showToast(data.error);
+      state.activeStoryId = data.id;
+      state.story = data.story;
+      state.pdfUrl = data.pdf_url;
+      state.cursor = initialCursor;
+      if (state.mode === "home") state.mode = "slides";
+      renderSidebar();
+      updatePdfLink();
+      renderStage();
+    }
+
+    async function refreshStoriesList() {
+      if (isStaticReadOnly()) return;
+      const res = await fetch("/api/stories");
+      const data = await res.json();
+      state.stories = data.stories || [];
+      renderSidebar();
+    }
+
+    function setMode(mode) {
+      state.mode = mode;
+      document.querySelectorAll("#modeTabs button").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.mode === mode);
+      });
+      renderStage();
+    }
+
+    async function init() {
+      const hashRoute = parseUrlHash();
+
+      if (state.isStaticSingle) {
+        const boot = window.__STATIC_STORY__;
+        state.themes = boot.themes;
+        state.story = boot.story;
+        state.activeStoryId = boot.storyId;
+        state.sidebarHidden = true;
+        document.getElementById("workspace").classList.add("hide-sidebar");
+        document.getElementById("homeTabBtn").style.display = "none";
+        document.getElementById("toggleSidebarBtn").style.display = "none";
+        document.getElementById("studioTabBtn").style.display = "none";
+        document.getElementById("buildPdfBtn").style.display = "none";
+        renderStage();
+      } else if (state.isSiteCatalog) {
+        const boot = window.__SITE_CATALOG__;
+        state.themes = boot.themes;
+        state.stories = boot.stories || [];
+        state.catalogMap = Object.fromEntries(state.stories.map(s => [s.id, s]));
+        document.getElementById("newStoryBtn").style.display = "none";
+        document.getElementById("buildPdfBtn").style.display = "none";
+        document.getElementById("studioTabBtn").textContent = "Prompts";
+        renderSidebar();
+        if (hashRoute && hashRoute.story && state.catalogMap[hashRoute.story]) {
+          state.mode = hashRoute.mode || "slides";
+          await selectStory(hashRoute.story, hashRoute.page || 0);
+          setMode(state.mode);
+        } else {
+          setMode("home");
+        }
+      } else {
+        const [thRes, stRes] = await Promise.all([fetch("/api/themes"), fetch("/api/stories")]);
+        state.themes = (await thRes.json()).themes;
+        state.stories = (await stRes.json()).stories;
+        renderSidebar();
+        if (hashRoute && hashRoute.story && state.stories.some(s => s.id === hashRoute.story)) {
+          state.mode = hashRoute.mode || "slides";
+          await selectStory(hashRoute.story, hashRoute.page || 0);
+          setMode(state.mode);
+        } else if (state.stories.length > 0) {
+          await selectStory(state.stories[0].id);
+        } else {
+          setMode("home");
+        }
+      }
+
+      document.getElementById("brandHomeBtn").onclick = () => {
+        if (!state.isStaticSingle) setMode("home");
+      };
+
+      document.querySelectorAll("#modeTabs button").forEach(btn => {
+        btn.onclick = () => setMode(btn.dataset.mode);
+      });
+
+      document.getElementById("toggleSidebarBtn").onclick = () => {
+        state.sidebarHidden = !state.sidebarHidden;
+        document.getElementById("workspace").classList.toggle("hide-sidebar", state.sidebarHidden);
+      };
+
+      document.getElementById("readAloudBtn").onclick = speakCurrentPage;
+      document.getElementById("fsReadAloudBtn").onclick = speakCurrentPage;
+
+      async function enterImmersiveFullscreen() {
+        document.body.classList.add("immersive-fs");
+        if (state.mode === "home" || state.mode === "grid" || state.mode === "studio") {
+          if (!state.story && state.stories.length > 0) await selectStory(state.stories[0].id);
+          setMode("slides");
+        }
+        try {
+          if (!document.fullscreenElement && document.documentElement.requestFullscreen) {
+            await document.documentElement.requestFullscreen();
+          }
+        } catch (_err) {
+          // iOS Safari falls back gracefully to CSS 100dvh immersive fullscreen
+        }
+      }
+
+      async function exitImmersiveFullscreen() {
+        document.body.classList.remove("immersive-fs");
+        try {
+          if (document.fullscreenElement && document.exitFullscreen) {
+            await document.exitFullscreen();
+          }
+        } catch (_err) {}
+      }
+
+      document.getElementById("fullscreenBtn").onclick = () => {
+        if (document.body.classList.contains("immersive-fs")) {
+          exitImmersiveFullscreen();
+        } else {
+          enterImmersiveFullscreen();
+        }
+      };
+
+      document.getElementById("fsExitBtn").onclick = exitImmersiveFullscreen;
+
+      document.addEventListener("fullscreenchange", () => {
+        if (!document.fullscreenElement && document.body.classList.contains("immersive-fs")) {
+          // Only keep CSS immersive if user didn't explicitly press Esc to leave native fullscreen
+          document.body.classList.remove("immersive-fs");
+        }
+      });
+
+      document.getElementById("buildPdfBtn").onclick = async () => {
+        if (!state.activeStoryId) return;
+        showToast("Building full-color PDF...");
+        const res = await fetch("/api/build-pdf", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ id: state.activeStoryId, allow_placeholders: true }),
+        });
+        const data = await res.json();
+        if (data.error) return showToast("Build failed: " + data.error);
+        state.pdfUrl = data.pdf_url + `?t=${Date.now()}`;
+        updatePdfLink();
+        showToast("Built " + data.filename + "!");
+      };
+
+      const dlg = document.getElementById("newStoryDialog");
+      document.getElementById("newStoryBtn").onclick = () => dlg.showModal();
+      document.getElementById("cancelNewStoryBtn").onclick = () => dlg.close();
+      document.getElementById("newStoryForm").onsubmit = async (e) => {
+        e.preventDefault();
+        const title = document.getElementById("newTitleInput").value.trim();
+        const child_name = document.getElementById("newChildInput").value.trim();
+        const pages = parseInt(document.getElementById("newPagesInput").value.trim(), 10) || 11;
+        const res = await fetch("/api/stories/new", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ title, child_name, pages }),
+        });
+        const data = await res.json();
+        dlg.close();
+        if (data.error) return showToast(data.error);
+        await refreshStoriesList();
+        await selectStory(data.id);
+        setMode("studio");
+        showToast("Created new story!");
+      };
+
+      window.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && document.body.classList.contains("immersive-fs")) {
+          exitImmersiveFullscreen();
+          return;
+        }
+        if (["INPUT", "TEXTAREA"].includes(document.activeElement.tagName)) return;
+        if (!["slides", "single", "spread"].includes(state.mode)) return;
+        const maxSlot = totalSlots() - 1;
+        if (e.key === "ArrowRight" || e.key === " ") {
+          if (e.key === " ") e.preventDefault();
+          state.cursor = state.mode === "spread"
+            ? (state.cursor === 0 ? Math.min(maxSlot, 1) : Math.min(maxSlot, state.cursor + 2))
+            : Math.min(maxSlot, state.cursor + 1);
+          renderStage();
+        } else if (e.key === "ArrowLeft") {
+          const step = state.mode === "spread" && state.cursor > 1 ? 2 : 1;
+          state.cursor = Math.max(0, state.cursor - step);
+          renderStage();
+        }
+      });
+    }
+
+    init();
+  </script>
+</body>
+</html>

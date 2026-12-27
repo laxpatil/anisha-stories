@@ -1,0 +1,124 @@
+{
+  "slug": "anisha_kind_heart",
+  "title": "Kind Little Anisha",
+  "child_name": "Anisha",
+  "age_group": "2-3",
+  "layout": "keepsake",
+  "status": "published",
+  "art_style": "Warm 3D Pixar-style children's picture book illustration featuring Anisha (2-year-old Indian toddler girl with dark wavy hair in two cute high pigtails with pink hair ties and a small pastel hair clip, warm medium-brown complexion, tiny gold stud earrings, rosy cheeks, bright dark-brown eyes), warm sunlit storybook lighting, full-bleed edge-to-edge scene, no text, no words, no borders.",
+  "characters": [
+    {
+      "name": "Anisha",
+      "description": "Adorable 2-year-old Indian toddler girl with dark wavy hair in two high wavy pigtails with pink ties and a small pastel hair clip, tiny gold stud earrings, rosy cheeks, bright dark-brown eyes, wearing a soft dusty-rose floral dress or cozy pastel starry pajamas."
+    },
+    {
+      "name": "Mama",
+      "description": "Warm smiling Indian mother with dark wavy hair, gentle loving eyes, wearing a cozy pastel cardigan."
+    },
+    {
+      "name": "Dada",
+      "description": "Warm smiling Indian father with short dark hair, glasses, gentle smile, wearing a casual blue sweater."
+    }
+  ],
+  "cover": {
+    "kicker": "KINDNESS & HELPING • FOR ANISHA",
+    "title": "Kind Little Anisha",
+    "subtitle": "Gentle hands, kind words, and happy helping every day!",
+    "footer_note": "9 sweet pages with simple questions to point, answer, and practice kindness.",
+    "image": "images/cover.png",
+    "image_prompt": "3D Pixar-style toddler girl Anisha (twin high wavy pigtails with pink ties, rose floral dress) smiling warmly in a sunny garden cradling a cute plush teddy bear and a soft golden glowing heart floating gently beside her. Full-bleed art, no text.",
+    "theme": "keepsake_plum"
+  },
+  "pages": [
+    {
+      "number": 1,
+      "badge": "PAGE 1 • HELPING HAND",
+      "title": "Picking Up Blocks",
+      "text": "Uh-oh! Bunny’s colorful blocks tumbled onto the rug.\nAnisha bends down to help — one, two, three!",
+      "read_together": "What colors are the blocks? Can you help pick them up?",
+      "image": "images/page_01.png",
+      "image_prompt": "3D Pixar-style toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress) kneeling on a soft playroom rug beside a cute cream-white plush bunny, smiling kindly as she picks up red, blue, and yellow wooden blocks. Full-bleed scene, no text.",
+      "theme": "keepsake_amber"
+    },
+    {
+      "number": 2,
+      "badge": "PAGE 2 • SHARING TOYS",
+      "title": "Sharing Makes Friends Smile",
+      "text": "Puppy wants a turn with the shiny red ball.\n“Here you go!” smiles Anisha, rolling it gently.",
+      "read_together": "What is Anisha rolling to Puppy? Say \"Here you go!\"",
+      "image": "images/page_02.png",
+      "image_prompt": "3D Pixar-style toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress) sitting on sunny green grass smiling warmly as she gently rolls a bright shiny red ball toward an excited fluffy golden-brown puppy. Full-bleed scene, no text.",
+      "theme": "keepsake_berry"
+    },
+    {
+      "number": 3,
+      "badge": "PAGE 3 • TIDYING UP",
+      "title": "Helping Mama Tidy",
+      "text": "Toys are scattered all across the playroom floor.\nAnisha puts her teddy neatly in the basket!",
+      "read_together": "Where does the teddy bear go? Point to the basket!",
+      "image": "images/page_03.png",
+      "image_prompt": "TWO separate people in a cozy sunlit playroom: smiling Indian Mama standing nearby and toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress) happily placing a cute brown teddy bear into a woven toy basket. Full-bleed scene, no text.",
+      "theme": "keepsake_teal"
+    },
+    {
+      "number": 4,
+      "badge": "PAGE 4 • CARING FOR ANIMALS",
+      "title": "Feeding Little Birds",
+      "text": "Tweet, tweet! Two little bluebirds look for a snack.\nAnisha sprinkles yummy seeds gently on the grass.",
+      "read_together": "How many bluebirds do you see? Count \"1, 2 — Tweet, tweet!\"",
+      "image": "images/page_04.png",
+      "image_prompt": "3D Pixar-style toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress) crouching gently in a sunny flower garden sprinkling tiny golden bird seeds onto the grass for two cute cheerful sky-blue songbirds. Full-bleed scene, no text.",
+      "theme": "keepsake_pine"
+    },
+    {
+      "number": 5,
+      "badge": "PAGE 5 • COMFORTING A FRIEND",
+      "title": "A Gentle Hug",
+      "text": "Oops! Little Bear tripped and felt a little sad.\nAnisha gives Bear a warm hug — “All better!”",
+      "read_together": "Who needs a hug? Give yourself or Teddy a big hug!",
+      "image": "images/page_05.png",
+      "image_prompt": "Close-up 3D Pixar-style scene of toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress) sitting on a soft rug giving a warm, gentle comforting hug to a sweet round plush teddy bear. Warm cozy lighting, no text.",
+      "theme": "keepsake_rosewood"
+    },
+    {
+      "number": 6,
+      "badge": "PAGE 6 • CARING FOR NATURE",
+      "title": "Watering Thirsty Flowers",
+      "text": "Look! Pretty pink flowers are thirsty in the sun.\nSplash, splash! Anisha waters them with her little can.",
+      "read_together": "What is Anisha holding? Point to the pink flowers!",
+      "image": "images/page_06.png",
+      "image_prompt": "3D Pixar-style toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress) smiling in a sunny garden using a cute little yellow watering can to gently water blooming pink flowers. Full-bleed scene, no text.",
+      "theme": "keepsake_navy"
+    },
+    {
+      "number": 7,
+      "badge": "PAGE 7 • KIND WORDS",
+      "title": "“Please” & “Thank You”",
+      "text": "Mama passes Anisha a sweet red apple.\n“Thank you, Mama!” says Anisha with a big smile.",
+      "read_together": "What yummy fruit is that? Practice saying \"Thank you!\"",
+      "image": "images/page_07.png",
+      "image_prompt": "TWO separate people in a bright cozy kitchen: smiling Indian Mama bending down kindly handing a shiny bright red apple to joyful toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress). Full-bleed scene, no text.",
+      "theme": "keepsake_chestnut"
+    },
+    {
+      "number": 8,
+      "badge": "PAGE 8 • HELPING DADA",
+      "title": "Helping Carry Groceries",
+      "text": "Dada carries heavy bags home from the store.\nAnisha helps carry a bright yellow banana!",
+      "read_together": "Can you find the yellow banana? Say \"Good job, Anisha!\"",
+      "image": "images/page_08.png",
+      "image_prompt": "TWO separate people walking happily inside a sunlit hallway: smiling Indian father (Dada, short dark hair, glasses, blue sweater) holding a paper grocery bag beside joyful toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress) proudly holding a bright yellow banana with both hands. Full-bleed scene, no text.",
+      "theme": "keepsake_sapphire"
+    },
+    {
+      "number": 9,
+      "badge": "PAGE 9 • KIND HEART",
+      "title": "A Warm, Kind Heart",
+      "text": "Helping and sharing make everyone feel happy inside.\nNight-night, kind little Anisha!",
+      "read_together": "Put your hand on your heart — how does helping feel? Happy!",
+      "image": "images/page_09.png",
+      "image_prompt": "3D Pixar-style toddler Anisha (twin high wavy pigtails with pink ties, cozy pink starry pajamas) tucked peacefully in bed with both tiny hands resting happily over her heart, smiling warmly beneath a glowing crescent moon window. Full-bleed scene, no text.",
+      "theme": "keepsake_indigo"
+    }
+  ]
+}

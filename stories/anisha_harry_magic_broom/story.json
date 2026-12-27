@@ -1,0 +1,94 @@
+{
+  "slug": "anisha_harry_magic_broom",
+  "title": "Anisha & Harry's Magic Balloon Ride",
+  "child_name": "Anisha",
+  "age_group": "2-3",
+  "layout": "keepsake",
+  "status": "published",
+  "art_style": "Warm 3D Pixar-style children's picture book illustration featuring Anisha (toddler girl with dark wavy shoulder-length hair, pink ribbon bow clip, tiny gold stud earrings, rosy cheeks, big brown eyes) and toddler Harry Potter (messy dark hair, round glasses, red-and-gold striped scarf) with snowy owl Hedwig, soft cinematic golden lighting, no text or watermarks.",
+  "characters": [
+    {
+      "name": "Anisha",
+      "description": "Adorable 2-year-old toddler girl with dark wavy shoulder-length hair, pink bow hair clip, tiny gold stud earrings, rosy cheeks, big warm brown eyes, and cozy pink starry sweater."
+    },
+    {
+      "name": "Little Harry",
+      "description": "Cute toddler Harry Potter with messy dark hair, tiny lightning scar, big round black glasses, and red-and-gold striped scarf."
+    },
+    {
+      "name": "Hedwig",
+      "description": "Fluffy round snowy white owl with big golden eyes."
+    }
+  ],
+  "cover": {
+    "kicker": "ANISHA & HARRY • TODDLER STORYBOOK",
+    "title": "Anisha & Harry's Magic Balloon Ride",
+    "subtitle": "Big sparkly bubbles, a friendly owl, and floating moonbeam clouds.",
+    "footer_note": "2–3 short lines per page made for 26-month-old Anisha.",
+    "image": "images/cover.png",
+    "image_prompt": "TWO separate toddlers standing side by side in a pastel sunset sky: on the left is Anisha (girl without glasses, dark wavy hair, pink bow clip, pink starry sweater) and on the right is Little Harry (boy with messy hair, round black glasses, lightning scar, dark gray wizard sweater, red-and-gold scarf) holding a glowing golden balloon together while snowy owl Hedwig flutters beside them. Full-bleed edge-to-edge art with no frame border.",
+    "theme": "keepsake_plum"
+  },
+  "pages": [
+    {
+      "number": 1,
+      "badge": "PAGE 1 • HELLO, HEDWIG!",
+      "title": "Tap, Tap, Who’s There?",
+      "text": "Hoo-hoo! Snowy Hedwig lands softly by Anisha’s door.\nLittle Harry smiles and waves — “Come play, Anisha!”",
+      "read_together": "Wave hello to Hedwig and say \"Hoo-hoo!\"",
+      "image": "images/page_01.png",
+      "image_prompt": "TWO separate toddlers at an open sunny wooden cottage doorway: inside on the left stands Anisha (girl without glasses, dark wavy hair, pink bow clip, pink starry sweater) smiling in surprise, and outside on the right stands Little Harry (boy with messy hair, round black glasses, dark gray sweater, red-and-gold scarf) holding a glowing golden balloon with snowy owl Hedwig perched on his shoulder. Full-bleed edge-to-edge scene with no frame lines.",
+      "theme": "keepsake_wine"
+    },
+    {
+      "number": 2,
+      "badge": "PAGE 2 • SWISH & GLOW!",
+      "title": "One, Two, Three Balloons!",
+      "text": "Swish, sparkle! Harry taps his wand — pop, pop, pop!\nRed, blue, and gold balloons float right up to the sky.",
+      "read_together": "Point and count 3 balloons: \"1, 2, 3 — POP!\"",
+      "image": "images/page_02.png",
+      "image_prompt": "Toddler Harry waving a sparkling wand as three big glowing balloons (red, blue, gold) float up while Anisha claps in delight.",
+      "theme": "keepsake_teal"
+    },
+    {
+      "number": 3,
+      "badge": "PAGE 3 • UP IN THE CLOUDS",
+      "title": "Whoosh! Up, Up, Up!",
+      "text": "Hold on tight! Up into soft pink clouds they float.\nDown below, tiny castle towers twinkle like stars.",
+      "read_together": "Lift your arms up high and say \"Whoosh! Up, up, up!\"",
+      "image": "images/page_03.png",
+      "image_prompt": "Anisha and Little Harry sitting cozily in a soft cloud basket carried by glowing balloons past fluffy pink clouds with Hogwarts towers twinkling below.",
+      "theme": "keepsake_sapphire"
+    },
+    {
+      "number": 4,
+      "badge": "PAGE 4 • FLUFFY RAINBOW",
+      "title": "Peek-a-Boo, Rainbow!",
+      "text": "Look! A bright rainbow peeks out behind a cotton cloud.\nHedwig flies in a happy circle — flap, flap, flap!",
+      "read_together": "Flap your arms like Hedwig: \"Flap, flap, flap!\"",
+      "image": "images/page_04.png",
+      "image_prompt": "TWO separate toddlers standing side by side on a green grassy hill looking up at a big pastel rainbow: on the left is Anisha (girl without glasses, dark wavy hair, pink bow clip, pink starry sweater) pointing happily, and on the right is Little Harry (boy with messy hair, round black glasses, dark gray sweater, red-and-gold scarf) next to snowy owl Hedwig spreading her white wings. Full-bleed edge-to-edge scene with no frame lines.",
+      "theme": "keepsake_berry"
+    },
+    {
+      "number": 5,
+      "badge": "PAGE 5 • FLOAT BACK HOME",
+      "title": "Gentle Landing!",
+      "text": "Down, down, down floats the balloon right onto the grass.\n“Bye-bye, Harry! Bye-bye, Hedwig!” waves Anisha.",
+      "read_together": "Wave bye-bye to Harry and Hedwig!",
+      "image": "images/page_05.png",
+      "image_prompt": "Anisha standing on green garden grass waving goodbye with both hands to smiling Little Harry and Hedwig at dusk.",
+      "theme": "keepsake_pine"
+    },
+    {
+      "number": 6,
+      "badge": "PAGE 6 • SWEET DREAMS",
+      "title": "Night-Night, Magic!",
+      "text": "Anisha snuggles under her cozy starry quilt.\nGoodnight, Moon. Goodnight, magic friends!",
+      "read_together": "Whisper \"Night-night!\" and blow a soft sleepy kiss.",
+      "image": "images/page_06.png",
+      "image_prompt": "3D Pixar-style Anisha sleeping peacefully in pink star pajamas under a pastel quilt with a glowing crescent moon outside her window.",
+      "theme": "keepsake_indigo"
+    }
+  ]
+}

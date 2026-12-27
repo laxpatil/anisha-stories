@@ -1,0 +1,84 @@
+{
+  "slug": "pippa_rainbow_watering_can",
+  "title": "Pippa and the Rainbow Watering Can",
+  "child_name": "Anisha",
+  "age_group": "2-3",
+  "layout": "keepsake",
+  "status": "published",
+  "art_style": "Warm 3D Pixar-style children's picture book illustration of Pippa the fluffy tan bunny wearing yellow overalls, polka-dot shirt, and a bright teal bow holding a red flower-spotted watering can in a sunlit enchanted garden, no text or watermarks.",
+  "characters": [
+    {
+      "name": "Pippa",
+      "description": "Adorable fluffy tan bunny with floppy ears, a bright teal ribbon bow, polka-dot white shirt, yellow overalls, and a red watering can with a white daisy."
+    },
+    {
+      "name": "Bluebird",
+      "description": "Cheerful little sky-blue songbird with big bright eyes."
+    },
+    {
+      "name": "Frog",
+      "description": "Happy bright green pond frog with big friendly eyes."
+    }
+  ],
+  "cover": {
+    "kicker": "PIPPA'S GARDEN ADVENTURE • FOR ANISHA",
+    "title": "Pippa and the Rainbow Watering Can",
+    "subtitle": "A gentle garden adventure for little Anisha.",
+    "footer_note": "Point, hop, and say splash with Pippa the Bunny!",
+    "image": "images/cover.png",
+    "image_prompt": "3D Pixar-style Pippa the fluffy bunny in yellow overalls pouring sparkling rainbow water from her red watering can onto garden flowers while Bluebird and Frog smile nearby.",
+    "theme": "keepsake_plum"
+  },
+  "pages": [
+    {
+      "number": 1,
+      "badge": "PAGE 1 • THIRSTY FLOWER",
+      "title": "A Thirsty Flower",
+      "text": "Pippa found a little pink flower drooping low.\n“Oh no! Are you thirsty?” she asked.",
+      "read_together": "Can you find the pink flower?",
+      "image": "images/page_01.png",
+      "image_prompt": "Pippa looking gently at a drooping pink flower beside her red watering can in a sunny garden.",
+      "theme": "keepsake_berry"
+    },
+    {
+      "number": 2,
+      "badge": "PAGE 2 • EMPTY CAN",
+      "title": "Not One Drop!",
+      "text": "Pippa tipped her red watering can — drip, drip, nothing!\n“I must find some water,” she said.",
+      "read_together": "Pretend to tip your watering can!",
+      "image": "images/page_02.png",
+      "image_prompt": "Surprised Pippa tipping her empty red watering can toward the thirsty pink flower.",
+      "theme": "keepsake_amber"
+    },
+    {
+      "number": 3,
+      "badge": "PAGE 3 • BLUEBIRD'S HELP",
+      "title": "Follow the Bluebird",
+      "text": "“Tweet, tweet! Follow me to the pond!” sang Bluebird.\nPippa hopped along the path — hop, hop, hop!",
+      "read_together": "Can you hop like Pippa? Hop, hop, hop!",
+      "image": "images/page_03.png",
+      "image_prompt": "Happy Pippa hopping down a sunny garden path beside little Bluebird toward a sparkling waterfall pond.",
+      "theme": "keepsake_pine"
+    },
+    {
+      "number": 4,
+      "badge": "PAGE 4 • HELPFUL FROG",
+      "title": "A Helpful Frog",
+      "text": "At the pond, Frog smiled — “Here is some water!”\nSplash! Pippa filled her red can and hurried home.",
+      "read_together": "Say \"Splash!\" with Pippa!",
+      "image": "images/page_04.png",
+      "image_prompt": "Pippa kneeling by the lily-pad pond filling her red watering can as smiling green Frog splashes water in.",
+      "theme": "keepsake_navy"
+    },
+    {
+      "number": 5,
+      "badge": "PAGE 5 • RAINBOW MAGIC",
+      "title": "A Rainbow Surprise!",
+      "text": "Pippa watered her flower — up it popped!\nRainbow drops made the whole garden bloom. “Thank you, friends!”",
+      "read_together": "What colors can you see in the rainbow?",
+      "image": "images/page_05.png",
+      "image_prompt": "Joyful Pippa pouring sparkling rainbow water over blooming garden flowers while Bluebird, butterflies, and Frog celebrate.",
+      "theme": "keepsake_plum"
+    }
+  ]
+}

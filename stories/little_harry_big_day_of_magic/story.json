@@ -1,0 +1,83 @@
+{
+  "slug": "little_harry_big_day_of_magic",
+  "title": "Little Harry's Big Day of Magic",
+  "child_name": "Anisha",
+  "age_group": "2-5",
+  "layout": "warm_parchment",
+  "art_style": "Warm 3D Pixar-style toddler picture book illustration, sunlit pastel skies and cozy candlelit rooms, expressive friendly eyes, painterly details, no text or watermarks.",
+  "characters": [
+    {
+      "name": "Little Harry",
+      "description": "Cute toddler Harry Potter with messy dark brown hair, tiny lightning scar, big round glasses, burgundy striped sweater or wizard robe, and red-and-gold striped scarf."
+    },
+    {
+      "name": "Hedwig",
+      "description": "Friendly round snowy white owl with soft feathered wings and warm golden eyes."
+    }
+  ],
+  "cover": {
+    "kicker": "TODDLER PICTURE STORYBOOK",
+    "title": "Little Harry's Big Day of Magic",
+    "subtitle": "A gentle read-aloud adventure with owls, bubbles, dragons, and cozy bedtime stars",
+    "footer_note": "Made for cozy lap reading together. Turn each page for a big animated picture, a playful story, and a fun read-together prompt on every spread.",
+    "image": "images/cover.png",
+    "image_prompt": "Little Harry flying joyfully on a wooden broomstick past pastel pink clouds and a glowing rainbow with Hedwig flying beside him above Hogwarts castle.",
+    "theme": "warm_parchment"
+  },
+  "pages": [
+    {
+      "number": 1,
+      "title": "Good Morning, Hedwig!",
+      "text": "Warm golden sunshine peeks through the round castle window. Little Harry wakes up in his cozy patchwork quilt and stretches his arms up high - yawn!\nHis little wooden broom and tiny stuffed dragon sit waiting on the rug. Today is going to be a very magical day.\n\"Hoo-hoo!\" sings Hedwig, the snowy white owl. Perched right on the bedpost, she holds a special letter tied with a sky-blue ribbon. Where could it invite them to go?",
+      "read_together": "Wave hello to Hedwig and say \"Hoo-hoo!\" Can you spot the tiny orange dragon on the floor?",
+      "image": "images/page_01.png",
+      "image_prompt": "Morning sunshine pouring through an arched stone window onto Little Harry waking up in a patchwork quilt bed while Hedwig perches on the bedpost holding an envelope with a blue ribbon.",
+      "theme": "warm_parchment"
+    },
+    {
+      "number": 2,
+      "title": "Swish, Sparkle, Pop!",
+      "text": "Harry slips into his warm burgundy wizard robe and wraps his striped scarf around his neck. He picks up his wooden wand and gives it a happy little wiggle.\nSwish, swish, sparkle! Out swirls a bright rainbow ribbon of shiny bubbles and fluttering golden butterflies.\nUp float the picture books, flapping their pages like birds! Even two little teacups on the table smile and giggle at the magic show. Pop, pop, pop go the bubbles!",
+      "read_together": "Clap your hands to pop the rainbow bubbles! How many happy little owls can you find on the shelf?",
+      "image": "images/page_02.png",
+      "image_prompt": "Little Harry sitting on a rug giggling as he waves his wand, creating swirling rainbow bubbles, stars, butterflies, floating books, and smiling teacups.",
+      "theme": "warm_parchment"
+    },
+    {
+      "number": 3,
+      "title": "Whoosh! Up in the Clouds",
+      "text": "Time for a sky ride! Harry hops onto his friendly wooden broomstick and holds on tight. With a gentle bounce, he floats right out into the soft morning air.\nWhoosh! Up, up, up they glide past fluffy pink clouds and a giant glowing rainbow arching across the blue sky.\nHedwig spreads her wide white wings and flies right beside him. Far below, the tall golden towers of Hogwarts castle sparkle beside a quiet blue lake.",
+      "read_together": "Spread your arms wide and fly like Hedwig - whoosh! Point to all the colors in the rainbow.",
+      "image": "images/page_03.png",
+      "image_prompt": "Little Harry flying happily on a wooden broomstick waving beside Hedwig past fluffy pink clouds and a glowing rainbow over Hogwarts castle and a blue lake.",
+      "theme": "warm_parchment"
+    },
+    {
+      "number": 4,
+      "title": "The Tiny Baby Dragon",
+      "text": "Harry lands softly inside a sunny glass greenhouse filled with giant glowing flowers and cute spotted mushrooms. Listen closely - sniff, sniff, squeak!\nHiding among the green leaves is a tiny, chubby emerald-green baby dragon with big sparkling eyes and little golden wings.\nHarry kneels down gently and holds out a shiny red apple. The happy baby dragon wags its tail and puffs warm little golden sparkles into the air.",
+      "read_together": "What color is the baby dragon? Can you pretend to hand him the shiny red apple?",
+      "image": "images/page_04.png",
+      "image_prompt": "Little Harry kneeling in a sunlit glass greenhouse filled with glowing flowers and mushrooms, offering a shiny red apple to an adorable tiny green baby dragon.",
+      "theme": "warm_parchment"
+    },
+    {
+      "number": 5,
+      "title": "Yummy Magic Tea Party",
+      "text": "Back inside the cozy castle room, Harry's best friends have set up a wonderful surprise party! Dozens of warm golden candles float softly near the ceiling.\nLook at the air above the wooden table! Frosted cupcakes with twinkling star sprinkles, sweet bunny chocolates, and warm mugs of frothy hot cocoa are dancing and spinning.\nHarry and his friends laugh and reach up to catch their favorite treats. Clink, sip, yum - everything tastes like warm cinnamon and magic!",
+      "read_together": "Let's count the floating cupcakes together - one, two, three! Which yummy treat would you pick?",
+      "image": "images/page_05.png",
+      "image_prompt": "Harry, Hermione, and Ron laughing at a wooden table beneath floating glowing candles as three frosted cupcakes, bunny chocolates, and hot cocoa mugs float in the air.",
+      "theme": "warm_parchment"
+    },
+    {
+      "number": 6,
+      "title": "Goodnight, Little Wizard",
+      "text": "After a big day of bubbles, flying, dragons, and treats, the sky turns deep sleepy blue. Swirling golden stars and a smiling crescent moon glow softly above Harry's bed.\nHarry folds his round glasses safely onto the nightstand beside a warm glowing candle. He pulls his starry quilt up to his chin and hugs his soft plush owl tight.\nOn the bedpost, Hedwig tucks her feathers in and closes her eyes. Shhh... goodnight, stars. Goodnight, magic. Goodnight, little wizard.",
+      "read_together": "Whisper \"Goodnight, moon!\" and blow a soft, sleepy kiss.",
+      "image": "images/page_06.png",
+      "image_prompt": "Little Harry peacefully asleep under a starry blue quilt hugging a plush owl while Hedwig sleeps on the bedpost beneath swirling golden stars and a smiling crescent moon.",
+      "theme": "warm_parchment"
+    }
+  ]
+}

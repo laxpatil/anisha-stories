@@ -1,0 +1,126 @@
+{
+  "slug": "harry_potter_missing_moon",
+  "title": "Harry Potter and the Missing Moon",
+  "child_name": "Anisha",
+  "age_group": "3-6",
+  "art_style": "Warm 3D Pixar-style children's picture book illustration, soft cinematic moonlight and golden rim lighting, adorable chubby-cheeked characters with big expressive eyes, painterly storybook textures, rich magical colors, no text, no letters, no watermarks.",
+  "characters": [
+    {
+      "name": "Harry",
+      "description": "Cute young toddler-style Harry Potter with messy dark brown hair, tiny red lightning scar on forehead, big round black glasses, burgundy and gold striped scarf, dark Hogwarts robes."
+    },
+    {
+      "name": "Hedwig",
+      "description": "Fluffy round snowy white owl with big golden-amber eyes and soft white-gray wing feathers."
+    },
+    {
+      "name": "Ron",
+      "description": "Cute young red-haired boy with rosy cheeks, big friendly eyes, Gryffindor red-and-gold striped scarf, dark wizard cloak, small backpack."
+    },
+    {
+      "name": "Hermione",
+      "description": "Cute young girl with fluffy wavy brown hair, bright smiling eyes, Gryffindor red-and-gold striped scarf, dark wizard cloak."
+    },
+    {
+      "name": "Cloud Giant",
+      "description": "Gentle giant made of soft puffy blue-white clouds with expressive dark eyes, rosy cheeks, fluffy eyebrows, and kind smile."
+    }
+  ],
+  "cover": {
+    "title": "Harry Potter and the Missing Moon",
+    "subtitle": "A magical bedtime adventure for Anisha.",
+    "image": "images/cover.png",
+    "image_prompt": "Cute young Harry Potter smiling up at a huge glowing full moon with Hedwig perched beside him, Hogwarts castle glowing warmly on a cliff in the starry blue night sky.",
+    "theme": "starlight_purple"
+  },
+  "pages": [
+    {
+      "number": 1,
+      "title": "Where Is the Moon?",
+      "text": "One night, Harry looked out of his window. The moon was gone! “Where did you go, Moon?” he asked.",
+      "image": "images/page_01.png",
+      "image_prompt": "Back view of young Harry resting his chin on a stone arched castle window sill, looking out into a starry dark blue sky with Hogwarts towers glowing in the distance, no moon in the sky.",
+      "theme": "midnight_navy"
+    },
+    {
+      "number": 2,
+      "title": "A Shiny Clue",
+      "text": "Hoo-hoo! Hedwig flew in with a shiny silver feather. It sparkled like moonlight. “Show me the way!” said Harry.",
+      "image": "images/page_02.png",
+      "image_prompt": "Hedwig flying inside a cozy candlelit stone room carrying a glowing silver feather in her beak with a trail of magic stardust, Harry smiling up reaching out with his hand.",
+      "theme": "royal_violet"
+    },
+    {
+      "number": 3,
+      "title": "Three Little Wizards",
+      "text": "Harry called Ron and Hermione. “The moon is missing!” he said. They picked up their wands and followed Hedwig.",
+      "image": "images/page_03.png",
+      "image_prompt": "Young Harry, Ron, and Hermione walking happily together down a torch-lit Hogwarts stone corridor, Harry holding a glowing wand leaving purple-gold sparkles.",
+      "theme": "dusty_berry"
+    },
+    {
+      "number": 4,
+      "title": "Into the Forest",
+      "text": "Swish, sparkle, glow! Their wands lit up the trees. A trail of tiny stars showed them where to go.",
+      "image": "images/page_04.png",
+      "image_prompt": "Harry, Ron, and Hermione walking through a lush blue-green enchanted forest at night with Hedwig flying overhead, following a glowing golden trail of tiny stars.",
+      "theme": "enchanted_forest"
+    },
+    {
+      "number": 5,
+      "title": "Over the Bridge",
+      "text": "They crossed a little bridge. Splash, splash went the water below. Then they heard a big, sad sniffle.",
+      "image": "images/page_05.png",
+      "image_prompt": "Harry, Ron, and Hermione crossing an arched stone bridge over a sparkling blue brook surrounded by glowing flowers in the magical forest, Hedwig flying above.",
+      "theme": "twilight_teal"
+    },
+    {
+      "number": 6,
+      "title": "The Cloud Giant",
+      "text": "A fluffy giant was holding the moon. It was tangled in his silver ribbons. “I cannot get it out!” he cried.",
+      "image": "images/page_06.png",
+      "image_prompt": "A huge sad fluffy cloud giant holding a glowing golden full moon wrapped in crossed silver ribbons, while Harry, Ron, Hermione, and Hedwig watch from the foreground.",
+      "theme": "lavender_dusk"
+    },
+    {
+      "number": 7,
+      "title": "Friends to the Rescue",
+      "text": "“We can help!” said Harry. Ron pulled one ribbon. Hermione pulled another. Harry gently lifted the moon.",
+      "image": "images/page_07.png",
+      "image_prompt": "The cloud giant smiling happily with closed eyes as Hermione and Ron gently pull apart the silver ribbons and Harry reaches up to lift the glowing moon free.",
+      "theme": "plum_blossom"
+    },
+    {
+      "number": 8,
+      "title": "Up, Up, Up!",
+      "text": "Whoosh! The moon floated up into the sky. The giant clapped his big fluffy hands. “Thank you, little wizards!”",
+      "image": "images/page_08.png",
+      "image_prompt": "The glowing full moon floating up into the starry sky with a swirling golden sparkle trail as the happy cloud giant claps and Harry, Hermione, Ron, and Hedwig watch.",
+      "theme": "starlight_blue"
+    },
+    {
+      "number": 9,
+      "title": "Goodbye, Giant!",
+      "text": "The friends waved goodbye. “Goodnight!” called the giant. Hedwig flapped her wings and led them home.",
+      "image": "images/page_09.png",
+      "image_prompt": "Harry, Ron, and Hermione waving goodbye to the smiling waving cloud giant under the bright full moon in the starry sky while Hedwig flies above.",
+      "theme": "ocean_teal"
+    },
+    {
+      "number": 10,
+      "title": "Home Again",
+      "text": "Hogwarts was bright with moonlight again. Harry, Ron and Hermione smiled. They had brought the moon home together.",
+      "image": "images/page_10.png",
+      "image_prompt": "Harry, Ron, and Hermione smiling joyfully with happy closed eyes in front of the glowing Hogwarts castle lit by warm lanterns and moonlight.",
+      "theme": "moonlit_violet"
+    },
+    {
+      "number": 11,
+      "title": "Goodnight, Harry",
+      "text": "Harry snuggled into his warm bed. Hedwig closed her eyes. “Goodnight, Moon. Goodnight, friends.” And Harry fell fast asleep.",
+      "image": "images/page_11.png",
+      "image_prompt": "Young Harry peacefully asleep in a cozy warm bed under a striped blanket with Hedwig curled up sleeping beside him, glowing full moon and Hogwarts visible through the bedroom window.",
+      "theme": "sleepy_indigo"
+    }
+  ]
+}

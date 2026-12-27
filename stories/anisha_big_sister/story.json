@@ -1,0 +1,134 @@
+{
+  "slug": "anisha_big_sister",
+  "title": "Big Sister Anisha!",
+  "child_name": "Anisha",
+  "age_group": "2-3",
+  "layout": "keepsake",
+  "status": "published",
+  "art_style": "Warm 3D Pixar-style children's picture book illustration featuring Anisha (2-year-old Indian toddler girl with dark wavy hair in two cute high pigtails with pink hair ties and a small pastel hair clip, warm medium-brown complexion, tiny gold stud earrings, rosy cheeks, bright dark-brown eyes) and her newborn baby sister (tiny wrapped infant with soft dark wispy hair and rosy cheeks), warm pastel nursery lighting, full-bleed edge-to-edge scene, no text, no words, no borders.",
+  "characters": [
+    {
+      "name": "Anisha",
+      "description": "Adorable 2-year-old Indian toddler girl with dark wavy hair in two high wavy pigtails with pink ties and a small pastel hair clip, tiny gold stud earrings, rosy cheeks, bright dark-brown eyes, wearing a soft dusty-rose floral dress or cozy pastel starry pajamas."
+    },
+    {
+      "name": "Baby Sister",
+      "description": "Tiny newborn baby girl with warm medium-brown skin, rosy cheeks, soft wispy dark hair, wrapped cozily in a pastel mint or soft cream swaddle blanket."
+    },
+    {
+      "name": "Mama",
+      "description": "Warm smiling Indian mother with dark wavy hair, gentle loving eyes, wearing a cozy pastel cardigan."
+    }
+  ],
+  "cover": {
+    "kicker": "ANISHA'S BIG SISTER STORYBOOK",
+    "title": "Big Sister Anisha!",
+    "subtitle": "A sweet baby sister is coming — and Anisha is ready to help!",
+    "footer_note": "10 gentle pages about loving, helping, and caring for Baby Sister.",
+    "image": "images/cover.png",
+    "image_prompt": "3D Pixar-style toddler girl Anisha (twin wavy pigtails with pink ties, rose floral dress) smiling proudly beside a cozy wooden nursery bassinet holding a soft folded pastel baby blanket with warm golden stars glowing gently in the nursery. Full-bleed art, no text.",
+    "theme": "keepsake_plum"
+  },
+  "pages": [
+    {
+      "number": 1,
+      "badge": "PAGE 1 • BIG NEWS!",
+      "title": "A Baby Sister Is Coming!",
+      "text": "Tap, tap! A tiny baby sister is growing inside Mama’s tummy.\nAnisha listens gently — thump, thump!",
+      "read_together": "Put your hand gently on a tummy and say \"Hello, Baby!\"",
+      "image": "images/page_01.png",
+      "image_prompt": "TWO separate people in a sunlit cozy living room: warm smiling Indian mother (Mama) sitting on a soft sofa with a rounded pregnant belly wearing a pastel cardigan, and toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress) gently resting her ear and hands on Mama's tummy with a joyful smile. Full-bleed 3D Pixar scene, no text.",
+      "theme": "keepsake_wine"
+    },
+    {
+      "number": 2,
+      "badge": "PAGE 2 • GETTING READY",
+      "title": "Tiny Booties & Blankets",
+      "text": "Anisha helps pick a soft pink blanket and tiny socks.\nOne, two tiny booties — so little!",
+      "read_together": "Count 1, 2 tiny socks with your fingers!",
+      "image": "images/page_02.png",
+      "image_prompt": "3D Pixar-style toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress) standing beside a pastel wooden crib happily holding up two tiny knitted baby booties beside a folded pink blanket in a sunny nursery. Full-bleed scene, no text.",
+      "theme": "keepsake_amber"
+    },
+    {
+      "number": 3,
+      "badge": "PAGE 3 • WELCOME HOME!",
+      "title": "Hello, Baby Sister!",
+      "text": "Baby Sister is home wrapped snug in a cozy blanket!\nAnisha peeks softly — “Hi, little Sister!”",
+      "read_together": "Whisper \"Hi, Baby Sister!\" and give a gentle wave!",
+      "image": "images/page_03.png",
+      "image_prompt": "TWO distinct figures in a warm sunlit nursery: smiling Indian Mama sitting in an armchair cradling a tiny newborn baby girl wrapped in a soft mint swaddle blanket, while toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress) stands beside the chair peeking joyfully at the newborn baby's face. Full-bleed scene, no text.",
+      "theme": "keepsake_teal"
+    },
+    {
+      "number": 4,
+      "badge": "PAGE 4 • GENTLE HANDS",
+      "title": "Gentle Touches",
+      "text": "Soft, soft! Anisha strokes Baby Sister’s tiny toes.\nGentle hands show big sister love!",
+      "read_together": "Stroke your arm softly and say \"Gentle, gentle!\"",
+      "image": "images/page_04.png",
+      "image_prompt": "Close-up 3D Pixar-style scene of toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress) leaning softly beside a cozy pastel bassinet, gently touching the tiny toes of her sleeping newborn baby sister wrapped in a soft cream blanket. Warm golden light, no text.",
+      "theme": "keepsake_rosewood"
+    },
+    {
+      "number": 5,
+      "badge": "PAGE 5 • QUIET TIME",
+      "title": "Shhh... Baby Naps",
+      "text": "Shhh... Baby Sister closes her sleepy eyes.\nAnisha tiptoes quietly — tip-toe, tip-toe!",
+      "read_together": "Put a finger to your lips and say \"Shhh!\"",
+      "image": "images/page_05.png",
+      "image_prompt": "3D Pixar-style toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress) tiptoeing quietly across a soft nursery rug with one finger held sweetly to her lips saying shhh, while her newborn baby sister sleeps peacefully in a crib behind her. Soft afternoon light, no text.",
+      "theme": "keepsake_navy"
+    },
+    {
+      "number": 6,
+      "badge": "PAGE 6 • BIG HELPER",
+      "title": "Mama’s Big Helper",
+      "text": "Anisha brings a soft clean diaper and cozy cloth.\n“Thank you, Big Sister!” smiles Mama.",
+      "read_together": "Give a proud thumbs-up and say \"Big helper!\"",
+      "image": "images/page_06.png",
+      "image_prompt": "TWO distinct people in a sunny nursery: toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress) smiling proudly holding out a folded soft white cloth and clean baby diaper to smiling Indian Mama who stands beside a pastel changing table with the newborn baby. Warm nursery lighting, no text.",
+      "theme": "keepsake_pine"
+    },
+    {
+      "number": 7,
+      "badge": "PAGE 7 • PEEK-A-BOO!",
+      "title": "Making Baby Giggle",
+      "text": "Waaah! Baby Sister fusses a tiny bit.\nAnisha plays peek-a-boo — giggle, giggle!",
+      "read_together": "Play peek-a-boo with your hands to make Baby laugh!",
+      "image": "images/page_07.png",
+      "image_prompt": "3D Pixar-style toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress) smiling playfully with her hands beside her cheeks playing peek-a-boo to cheer up her cute newborn baby sister lying happily on a soft rainbow playmat. Warm cheerful lighting, no text.",
+      "theme": "keepsake_berry"
+    },
+    {
+      "number": 8,
+      "badge": "PAGE 8 • SHARING LOVE",
+      "title": "Sharing a Toy",
+      "text": "Look! Anisha shows Baby Sister her soft yellow ducky.\n“Quack, quack!” smiles Anisha.",
+      "read_together": "Hold up a favorite toy and say \"Quack, quack!\"",
+      "image": "images/page_08.png",
+      "image_prompt": "3D Pixar-style toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress) sitting beside her tiny newborn baby sister on a soft nursery blanket, gently holding out a cute plush yellow duck toy while Baby Sister looks at it with wide happy eyes. No text.",
+      "theme": "keepsake_chestnut"
+    },
+    {
+      "number": 9,
+      "badge": "PAGE 9 • STORYTIME",
+      "title": "Singing & Stories",
+      "text": "Anisha sits close and turns the picture book pages.\nBaby Sister loves listening to Anisha’s sweet voice!",
+      "read_together": "Hum a soft, happy lullaby together!",
+      "image": "images/page_09.png",
+      "image_prompt": "3D Pixar-style toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress) sitting cozily on a soft floor cushion holding open a colorful picture book while her newborn baby sister rests safely beside her in a cushioned bouncer under warm lamp light. No text.",
+      "theme": "keepsake_sapphire"
+    },
+    {
+      "number": 10,
+      "badge": "PAGE 10 • SWEET DREAMS",
+      "title": "Best Sisters Forever",
+      "text": "Shhh... Goodnight, Baby Sister. Goodnight, Moon.\nAnisha is the very best big sister!",
+      "read_together": "Blow a soft sleepy kiss and give a big hug!",
+      "image": "images/page_10.png",
+      "image_prompt": "3D Pixar-style toddler Anisha (twin high wavy pigtails with pink ties, cozy pink starry pajamas) smiling softly beside a glowing crescent moon window, gently blowing a goodnight kiss toward her sleeping newborn baby sister in a cozy pastel bassinet nearby. No text.",
+      "theme": "keepsake_indigo"
+    }
+  ]
+}

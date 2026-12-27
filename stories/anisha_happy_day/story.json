@@ -1,0 +1,126 @@
+{
+  "slug": "anisha_happy_day",
+  "title": "Anisha's Happy Day of Good Habits",
+  "child_name": "Anisha",
+  "age_group": "2-3",
+  "layout": "keepsake",
+  "status": "published",
+  "art_style": "Warm 3D Pixar-style children's picture book illustration of Anisha (toddler girl with dark wavy shoulder-length hair, pink ribbon bow clip, tiny gold stud earrings, rosy cheeks, expressive big brown eyes), soft cinematic lighting, painterly textures.",
+  "characters": [
+    {
+      "name": "Anisha",
+      "description": "Adorable 2-year-old toddler girl with dark wavy shoulder-length hair, pink bow hair clip, tiny gold stud earrings, big warm brown eyes, and sweet smile."
+    }
+  ],
+  "cover": {
+    "kicker": "ANISHA'S GOOD-HABITS STORYBOOK",
+    "title": "Anisha's Happy Day of Good Habits",
+    "subtitle": "Morning prayers, sparkly smiles, daycare fun, and sweet starry dreams.",
+    "footer_note": "Specially made with love for sweet Anisha",
+    "image": "images/cover.png",
+    "image_prompt": "Cute 3D Pixar-style Anisha sitting smiling in a cozy armchair wearing a rose-pink floral dress with a pink bow clip in her wavy dark hair.",
+    "theme": "keepsake_plum"
+  },
+  "pages": [
+    {
+      "number": 1,
+      "badge": "HABIT 1 • WAKE UP & PRAY",
+      "title": "Good Morning, Anisha!",
+      "text": "Golden sunshine peeks inside — a brand-new day is here!\nAnisha folds her hands and says a sweet morning prayer.",
+      "read_together": "Fold your hands together and say \"Thank You!\"",
+      "image": "images/page_01.png",
+      "image_prompt": "Anisha in pink starry pajamas sitting on her bed with folded hands saying a morning prayer beside her teddy bear in warm morning sunlight.",
+      "theme": "keepsake_wine"
+    },
+    {
+      "number": 2,
+      "badge": "HABIT 2 • SPARKLY TEETH",
+      "title": "Brush, Brush, Sparkle!",
+      "text": "Minty bubbles swish and swirl — brush, brush, brush!\nLook in the mirror at Anisha’s bright, shiny smile.",
+      "read_together": "Pretend to brush top and bottom: \"Brush, brush!\"",
+      "image": "images/page_02.png",
+      "image_prompt": "Anisha standing on a mint step-stool brushing her teeth with a pink toothbrush and smiling in the round bathroom mirror.",
+      "theme": "keepsake_teal"
+    },
+    {
+      "number": 3,
+      "badge": "HABIT 3 • POTTY TIME",
+      "title": "Big-Girl Potty Time!",
+      "text": "Anisha trots right to her rainbow potty chair.\nHooray for Anisha — she earns a shiny gold star!",
+      "read_together": "Clap your hands and cheer \"Hooray, Anisha!\"",
+      "image": "images/page_03.png",
+      "image_prompt": "Anisha sitting proudly on her purple rainbow-and-star potty chair holding up a shiny golden star sticker.",
+      "theme": "keepsake_amber"
+    },
+    {
+      "number": 4,
+      "badge": "HABIT 4 • CLEAN HANDS",
+      "title": "Soapy Bubbles!",
+      "text": "Splash, scrub, scrub! Foamy rainbow bubbles wash clean.\nThen Anisha dries her hands on a soft cozy towel.",
+      "read_together": "Rub your hands together: \"Scrub, scrub, scrub!\"",
+      "image": "images/page_04.png",
+      "image_prompt": "Anisha giggling at the bathroom sink washing her hands with colorful glowing soap bubbles.",
+      "theme": "keepsake_navy"
+    },
+    {
+      "number": 5,
+      "badge": "HABIT 5 • BATH TIME",
+      "title": "Splish-Splash Bubble Bath!",
+      "text": "Splish, splash, giggle! Fluffy rainbow bubbles grow.\nAnisha’s yellow ducky floats and says a bright hello!",
+      "read_together": "Point to the yellow ducky and say \"Quack, quack!\"",
+      "image": "images/page_05.png",
+      "image_prompt": "Anisha smiling in a warm bubble bath holding her bright yellow rubber duck surrounded by iridescent floating bubbles.",
+      "theme": "keepsake_sapphire"
+    },
+    {
+      "number": 6,
+      "badge": "HABIT 6 • GETTING READY",
+      "title": "Comfy Dress & Pretty Bow!",
+      "text": "Fresh and clean, Anisha picks a pretty floral dress.\nOne pink ribbon bow in her hair — ready to twirl!",
+      "read_together": "Stretch your arms wide and do a happy twirl!",
+      "image": "images/page_06.png",
+      "image_prompt": "Anisha standing with arms wide open smiling joyfully in her floral pink dress and pink shoes in her sunny bedroom.",
+      "theme": "keepsake_berry"
+    },
+    {
+      "number": 7,
+      "badge": "HABIT 7 • HEALTHY BREAKFAST",
+      "title": "Yummy Breakfast Fuel!",
+      "text": "Sweet strawberries, blueberries, bananas, and warm milk.\nYum, yum! Healthy breakfast makes Anisha strong.",
+      "read_together": "Point to the strawberries and bananas: \"Yum, yum!\"",
+      "image": "images/page_07.png",
+      "image_prompt": "Anisha sitting at a sunny wooden table smiling before a colorful bowl of oatmeal topped with berries and banana slices.",
+      "theme": "keepsake_chestnut"
+    },
+    {
+      "number": 8,
+      "badge": "HABIT 8 • OFF TO DAYCARE",
+      "title": "Off to Daycare!",
+      "text": "Backpack zipped and favorite water bottle packed.\nBye-bye, home! Hello, daycare friends and teachers!",
+      "read_together": "Wave bye-bye and say \"Hello, friends!\"",
+      "image": "images/page_08.png",
+      "image_prompt": "Anisha wearing a lavender backpack and holding a pink-and-teal water bottle, waving happily outside a colorful rainbow daycare.",
+      "theme": "keepsake_pine"
+    },
+    {
+      "number": 9,
+      "badge": "HABIT 9 • KINDNESS & TIDY-UP",
+      "title": "Sharing & Tidy-Up!",
+      "text": "“Please!” and “Thank you!” when playing with friends.\nToys and teddy bears go neatly back in the basket.",
+      "read_together": "Say \"Please!\" and \"Thank you!\" with a gentle wave.",
+      "image": "images/page_09.png",
+      "image_prompt": "Anisha sitting on a rainbow rug sharing a cute brown teddy bear and putting colorful blocks neatly into a woven basket.",
+      "theme": "keepsake_rosewood"
+    },
+    {
+      "number": 10,
+      "badge": "HABIT 10 • BEDTIME",
+      "title": "Sweet Dreams, Anisha!",
+      "text": "Starry pajamas and a cozy quilt beneath the glowing moon.\nAnisha closes her sleepy eyes — sweet dreams!",
+      "read_together": "Whisper \"Sweet dreams!\" and blow a sleepy kiss.",
+      "image": "images/page_10.png",
+      "image_prompt": "Anisha in pink starry pajamas tucked under a pastel star quilt reading a bedtime book beside a glowing crescent moon lamp.",
+      "theme": "keepsake_indigo"
+    }
+  ]
+}

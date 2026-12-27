@@ -1,0 +1,90 @@
+{
+  "slug": "anisha_cozy_bedtime",
+  "title": "Night-Night, Little Anisha",
+  "child_name": "Anisha",
+  "age_group": "2-3",
+  "layout": "keepsake",
+  "status": "published",
+  "art_style": "Warm 3D Pixar-style toddler picture book illustration featuring Anisha (toddler girl with dark wavy shoulder-length hair, pink ribbon bow clip, tiny gold stud earrings, rosy cheeks, big brown eyes), cozy golden nursery lighting, no text or watermarks.",
+  "characters": [
+    {
+      "name": "Anisha",
+      "description": "Adorable 2-year-old toddler girl with dark wavy shoulder-length hair, pink ribbon bow clip, tiny gold stud earrings, rosy cheeks, big warm brown eyes, and cozy pink starry pajamas."
+    },
+    {
+      "name": "Bobo",
+      "description": "Soft golden-brown teddy bear with a sky-blue bow."
+    }
+  ],
+  "cover": {
+    "kicker": "BEDTIME ROUTINE • FOR ANISHA",
+    "title": "Night-Night, Little Anisha",
+    "subtitle": "Splashy bubbles, cozy pajamas, and sleepy kisses before bed.",
+    "footer_note": "Point, pop bubbles, and wave night-night together!",
+    "image": "images/cover.png",
+    "image_prompt": "3D Pixar-style toddler Anisha in pink starry pajamas smiling warmly while hugging her teddy bear Bobo beneath glowing golden bedtime stars.",
+    "theme": "keepsake_plum"
+  },
+  "pages": [
+    {
+      "number": 1,
+      "badge": "STEP 1 • BUBBLE BATH",
+      "title": "Splash, Splash, Pop!",
+      "text": "Splash, splash! Warm bubbles tickle Anisha’s toes.\nOne, two, three shiny bubbles — POP!",
+      "read_together": "Tap the 3 shiny bubbles and say \"POP, POP, POP!\"",
+      "image": "images/page_01.png",
+      "image_prompt": "3D Pixar-style Anisha giggling in a warm bubble bath with a cute yellow rubber duck and three big iridescent floating soap bubbles.",
+      "theme": "keepsake_teal"
+    },
+    {
+      "number": 2,
+      "badge": "STEP 2 • FLUFFY TOWEL",
+      "title": "Fluffy Yellow Towel",
+      "text": "Whoosh! Mama wraps Anisha in a soft yellow towel.\nPeek-a-boo! Where did Anisha’s nose go?",
+      "read_together": "Point to Anisha's nose and say \"Peek-a-boo!\"",
+      "image": "images/page_02.png",
+      "image_prompt": "3D Pixar-style Anisha giggling wrapped cozily in a fluffy hooded yellow duck towel with rosy cheeks.",
+      "theme": "keepsake_amber"
+    },
+    {
+      "number": 3,
+      "badge": "STEP 3 • STARRY PAJAMAS",
+      "title": "Starry Pajamas",
+      "text": "Up go the arms! On go Anisha’s cozy starry pajamas.\nBrush, brush go her teeth — sparkle clean!",
+      "read_together": "Raise both arms up high: \"Brush, brush!\"",
+      "image": "images/page_03.png",
+      "image_prompt": "3D Pixar-style Anisha smiling proudly in pink star-patterned pajamas holding up both happy hands.",
+      "theme": "keepsake_berry"
+    },
+    {
+      "number": 4,
+      "badge": "STEP 4 • WARM MILK",
+      "title": "Warm Milk & Cuddles",
+      "text": "Sip, sip! Time for warm milk in the big comfy chair.\nBobo Bear sits right beside Anisha!",
+      "read_together": "Give Bobo Bear a gentle pat: \"Yum!\"",
+      "image": "images/page_04.png",
+      "image_prompt": "3D Pixar-style Anisha sitting cozily in an armchair sipping warm milk beside Bobo Bear and a soft glowing nursery lamp.",
+      "theme": "keepsake_rosewood"
+    },
+    {
+      "number": 5,
+      "badge": "STEP 5 • 1, 2, 3 STARS",
+      "title": "1, 2, 3 Bright Stars",
+      "text": "Look out the window! Three golden stars twinkle hello.\nA big smiling moon waves down at Anisha.",
+      "read_together": "Count \"1, 2, 3!\" and wave bye-bye to Moon!",
+      "image": "images/page_05.png",
+      "image_prompt": "3D Pixar-style Anisha and Bobo Bear looking out a cozy bedroom window at a big smiling moon and three bright golden stars.",
+      "theme": "keepsake_navy"
+    },
+    {
+      "number": 6,
+      "badge": "STEP 6 • NIGHT-NIGHT",
+      "title": "Night-Night, Anisha",
+      "text": "Shhh... Pull the soft blanket up to your chin.\nGoodnight, Bobo. Sweet dreams, little Anisha.",
+      "read_together": "Whisper \"Night-night!\" and blow a sleepy kiss.",
+      "image": "images/page_06.png",
+      "image_prompt": "3D Pixar-style Anisha sleeping peacefully under a soft starry quilt hugging Bobo Bear while the moon glows outside her window.",
+      "theme": "keepsake_indigo"
+    }
+  ]
+}
