@@ -1770,6 +1770,184 @@
       }
     },
     {
+      "id": "anisha_zoo_safari",
+      "scope": "stories",
+      "slug": "anisha_zoo_safari",
+      "title": "Anisha's Zoo Safari!",
+      "child_name": "Anisha",
+      "layout": "keepsake",
+      "page_count": 10,
+      "cover_url": "stories/anisha_zoo_safari/images/cover.png",
+      "pdf_url": null,
+      "story": {
+        "slug": "anisha_zoo_safari",
+        "title": "Anisha's Zoo Safari!",
+        "child_name": "Anisha",
+        "age_group": "2-3",
+        "layout": "keepsake",
+        "status": "published",
+        "art_style": "Warm 3D Pixar-style children's picture book illustration featuring Anisha (2-year-old Indian toddler girl with dark wavy hair in two cute high wavy pigtails with pink hair ties and a small pastel blue hair clip, bright warm light-wheatish golden-peach Indian complexion, tiny gold stud earrings, soft natural cheeks with only a gentle touch of warmth, bright dark-brown eyes), warm sunlit storybook lighting, full-bleed edge-to-edge scene, no text, no words, no speech bubbles, no borders.",
+        "characters": [
+          {
+            "name": "Anisha",
+            "description": "Adorable 2-year-old Indian toddler girl with dark wavy hair in two high wavy pigtails with pink ties and a small pastel blue hair clip, bright warm light-wheatish golden-peach complexion, tiny gold stud earrings, soft natural cheeks with a gentle touch of warmth, bright dark-brown eyes, wearing a cute dusty-rose floral dress with a cozy tan toddler safari vest."
+          },
+          {
+            "name": "Mumma",
+            "description": "Warm smiling Indian mother with dark wavy hair, gentle loving eyes, wearing a cozy pastel cardigan."
+          },
+          {
+            "name": "Baba",
+            "description": "Warm smiling Indian father with short dark hair, glasses, gentle smile, wearing a soft blue sweater."
+          }
+        ],
+        "cover": {
+          "title": "Anisha's Zoo Safari!",
+          "subtitle": "Tall giraffes, splashy elephants, bouncy joeys, and friendly animal roars!",
+          "image": "images/cover.png",
+          "image_prompt": "3D Pixar-style toddler girl Anisha (twin high wavy pigtails with pink ties, rose floral dress with cute tan safari vest, holding toy binoculars) waving joyfully beside an open sunny yellow safari jeep at a lush sunlit zoo archway while a friendly smiling giraffe and cute baby elephant peek gently in the background. Full-bleed art, no text.",
+          "theme": "keepsake_plum",
+          "kicker": "SAFARI ADVENTURE • FOR ANISHA",
+          "footer_note": "10 playful pages to spot animals, make sounds, and count together.",
+          "image_exists": true,
+          "image_url": "stories/anisha_zoo_safari/images/cover.png",
+          "full_prompt": "3D Pixar-style toddler girl Anisha (twin high wavy pigtails with pink ties, rose floral dress with cute tan safari vest, holding toy binoculars) waving joyfully beside an open sunny yellow safari jeep at a lush sunlit zoo archway while a friendly smiling giraffe and cute baby elephant peek gently in the background. Full-bleed art, no text.\n\nConsistent Character Designs:\n- Anisha: Adorable 2-year-old Indian toddler girl with dark wavy hair in two high wavy pigtails with pink ties and a small pastel blue hair clip, bright warm light-wheatish golden-peach complexion, tiny gold stud earrings, soft natural cheeks with a gentle touch of warmth, bright dark-brown eyes, wearing a cute dusty-rose floral dress with a cozy tan toddler safari vest.\n- Mumma: Warm smiling Indian mother with dark wavy hair, gentle loving eyes, wearing a cozy pastel cardigan.\n- Baba: Warm smiling Indian father with short dark hair, glasses, gentle smile, wearing a soft blue sweater.\n\nArt Style: Warm 3D Pixar-style children's picture book illustration featuring Anisha (2-year-old Indian toddler girl with dark wavy hair in two cute high wavy pigtails with pink hair ties and a small pastel blue hair clip, bright warm light-wheatish golden-peach Indian complexion, tiny gold stud earrings, soft natural cheeks with only a gentle touch of warmth, bright dark-brown eyes), warm sunlit storybook lighting, full-bleed edge-to-edge scene, no text, no words, no speech bubbles, no borders.\n\nComposition: 5:4 horizontal-square framing (542x465 aspect), centered focal subject, generous safe margin around edges, no text or words in image."
+        },
+        "pages": [
+          {
+            "number": 1,
+            "title": "Beep-Beep! All Aboard!",
+            "text": "Mumma, Baba, and Anisha hop into the bright yellow jeep.\n“Beep-beep! Off on a zoo safari we go!”",
+            "image": "images/page_01.png",
+            "image_prompt": "THREE separate people inside an open-air bright yellow safari jeep on a sunlit zoo path: smiling Indian Baba in the front seat holding the steering wheel, smiling Indian Mumma beside him, and joyful toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress with tan safari vest) sitting happily in the middle waving excitedly. Full-bleed 3D Pixar scene, no text.",
+            "theme": "keepsake_amber",
+            "read_together": "What color is the safari jeep? Say \"Beep-beep!\" and pretend to steer!",
+            "badge": "PAGE 1 • SAFARI JEEP!",
+            "image_exists": true,
+            "image_url": "stories/anisha_zoo_safari/images/page_01.png",
+            "full_prompt": "THREE separate people inside an open-air bright yellow safari jeep on a sunlit zoo path: smiling Indian Baba in the front seat holding the steering wheel, smiling Indian Mumma beside him, and joyful toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress with tan safari vest) sitting happily in the middle waving excitedly. Full-bleed 3D Pixar scene, no text.\n\nConsistent Character Designs:\n- Anisha: Adorable 2-year-old Indian toddler girl with dark wavy hair in two high wavy pigtails with pink ties and a small pastel blue hair clip, bright warm light-wheatish golden-peach complexion, tiny gold stud earrings, soft natural cheeks with a gentle touch of warmth, bright dark-brown eyes, wearing a cute dusty-rose floral dress with a cozy tan toddler safari vest.\n- Mumma: Warm smiling Indian mother with dark wavy hair, gentle loving eyes, wearing a cozy pastel cardigan.\n- Baba: Warm smiling Indian father with short dark hair, glasses, gentle smile, wearing a soft blue sweater.\n\nArt Style: Warm 3D Pixar-style children's picture book illustration featuring Anisha (2-year-old Indian toddler girl with dark wavy hair in two cute high wavy pigtails with pink hair ties and a small pastel blue hair clip, bright warm light-wheatish golden-peach Indian complexion, tiny gold stud earrings, soft natural cheeks with only a gentle touch of warmth, bright dark-brown eyes), warm sunlit storybook lighting, full-bleed edge-to-edge scene, no text, no words, no speech bubbles, no borders.\n\nComposition: 5:4 landscape framing (542x440 aspect), centered focal subject, generous safe margin around edges, no text or words in image."
+          },
+          {
+            "number": 2,
+            "title": "Peek-a-Boo, Tall Giraffe!",
+            "text": "Look way up high! A spotted giraffe stretches its long neck.\nIt bends down softly — “Hello, little Anisha!”",
+            "image": "images/page_02.png",
+            "image_prompt": "3D Pixar-style toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress with tan safari vest) standing safely by a low wooden safari fence gazing up with wide joyful eyes as a gentle friendly spotted giraffe bends its long neck down smiling warmly near green acacia leaves. Full-bleed scene, no text.",
+            "theme": "keepsake_teal",
+            "read_together": "Can you stretch your arms up tall like the giraffe? Point to its brown spots!",
+            "badge": "PAGE 2 • TALL GIRAFFE!",
+            "image_exists": true,
+            "image_url": "stories/anisha_zoo_safari/images/page_02.png",
+            "full_prompt": "3D Pixar-style toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress with tan safari vest) standing safely by a low wooden safari fence gazing up with wide joyful eyes as a gentle friendly spotted giraffe bends its long neck down smiling warmly near green acacia leaves. Full-bleed scene, no text.\n\nConsistent Character Designs:\n- Anisha: Adorable 2-year-old Indian toddler girl with dark wavy hair in two high wavy pigtails with pink ties and a small pastel blue hair clip, bright warm light-wheatish golden-peach complexion, tiny gold stud earrings, soft natural cheeks with a gentle touch of warmth, bright dark-brown eyes, wearing a cute dusty-rose floral dress with a cozy tan toddler safari vest.\n- Mumma: Warm smiling Indian mother with dark wavy hair, gentle loving eyes, wearing a cozy pastel cardigan.\n- Baba: Warm smiling Indian father with short dark hair, glasses, gentle smile, wearing a soft blue sweater.\n\nArt Style: Warm 3D Pixar-style children's picture book illustration featuring Anisha (2-year-old Indian toddler girl with dark wavy hair in two cute high wavy pigtails with pink hair ties and a small pastel blue hair clip, bright warm light-wheatish golden-peach Indian complexion, tiny gold stud earrings, soft natural cheeks with only a gentle touch of warmth, bright dark-brown eyes), warm sunlit storybook lighting, full-bleed edge-to-edge scene, no text, no words, no speech bubbles, no borders.\n\nComposition: 5:4 landscape framing (542x440 aspect), centered focal subject, generous safe margin around edges, no text or words in image."
+          },
+          {
+            "number": 3,
+            "title": "Toot-Toot! Baby Elephant!",
+            "text": "Toot-toot! A cute gray baby elephant lifts its trunk.\nSplash, splash — sparkling water droplets twinkle in the sun!",
+            "image": "images/page_03.png",
+            "image_prompt": "3D Pixar-style toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress with tan safari vest) clapping joyfully beside a sunny watering hole as an adorable chubby gray baby elephant lifts its curved trunk spraying a gentle sparkling arc of water droplets into the air. Full-bleed scene, no text.",
+            "theme": "keepsake_sapphire",
+            "read_together": "Where is the elephant's long trunk? Make a happy \"Toot-toot!\" sound!",
+            "badge": "PAGE 3 • SPLASHY ELEPHANT!",
+            "image_exists": true,
+            "image_url": "stories/anisha_zoo_safari/images/page_03.png",
+            "full_prompt": "3D Pixar-style toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress with tan safari vest) clapping joyfully beside a sunny watering hole as an adorable chubby gray baby elephant lifts its curved trunk spraying a gentle sparkling arc of water droplets into the air. Full-bleed scene, no text.\n\nConsistent Character Designs:\n- Anisha: Adorable 2-year-old Indian toddler girl with dark wavy hair in two high wavy pigtails with pink ties and a small pastel blue hair clip, bright warm light-wheatish golden-peach complexion, tiny gold stud earrings, soft natural cheeks with a gentle touch of warmth, bright dark-brown eyes, wearing a cute dusty-rose floral dress with a cozy tan toddler safari vest.\n- Mumma: Warm smiling Indian mother with dark wavy hair, gentle loving eyes, wearing a cozy pastel cardigan.\n- Baba: Warm smiling Indian father with short dark hair, glasses, gentle smile, wearing a soft blue sweater.\n\nArt Style: Warm 3D Pixar-style children's picture book illustration featuring Anisha (2-year-old Indian toddler girl with dark wavy hair in two cute high wavy pigtails with pink hair ties and a small pastel blue hair clip, bright warm light-wheatish golden-peach Indian complexion, tiny gold stud earrings, soft natural cheeks with only a gentle touch of warmth, bright dark-brown eyes), warm sunlit storybook lighting, full-bleed edge-to-edge scene, no text, no words, no speech bubbles, no borders.\n\nComposition: 5:4 landscape framing (542x440 aspect), centered focal subject, generous safe margin around edges, no text or words in image."
+          },
+          {
+            "number": 4,
+            "title": "Roar, Little Lion!",
+            "text": "A fluffy golden lion cub wakes up on a warm rock.\nAnisha giggles softly and gives a tiny, sweet “Roar!”",
+            "image": "images/page_04.png",
+            "image_prompt": "3D Pixar-style toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress with tan safari vest) smiling playfully holding both tiny hands up like paws as an adorable fluffy golden baby lion cub with big bright eyes sits happily on a sunlit mossy rock nearby. Full-bleed scene, no text.",
+            "theme": "keepsake_wine",
+            "read_together": "Show your cutest little lion \"Roar!\" What color is the lion cub?",
+            "badge": "PAGE 4 • LION CUB!",
+            "image_exists": true,
+            "image_url": "stories/anisha_zoo_safari/images/page_04.png",
+            "full_prompt": "3D Pixar-style toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress with tan safari vest) smiling playfully holding both tiny hands up like paws as an adorable fluffy golden baby lion cub with big bright eyes sits happily on a sunlit mossy rock nearby. Full-bleed scene, no text.\n\nConsistent Character Designs:\n- Anisha: Adorable 2-year-old Indian toddler girl with dark wavy hair in two high wavy pigtails with pink ties and a small pastel blue hair clip, bright warm light-wheatish golden-peach complexion, tiny gold stud earrings, soft natural cheeks with a gentle touch of warmth, bright dark-brown eyes, wearing a cute dusty-rose floral dress with a cozy tan toddler safari vest.\n- Mumma: Warm smiling Indian mother with dark wavy hair, gentle loving eyes, wearing a cozy pastel cardigan.\n- Baba: Warm smiling Indian father with short dark hair, glasses, gentle smile, wearing a soft blue sweater.\n\nArt Style: Warm 3D Pixar-style children's picture book illustration featuring Anisha (2-year-old Indian toddler girl with dark wavy hair in two cute high wavy pigtails with pink hair ties and a small pastel blue hair clip, bright warm light-wheatish golden-peach Indian complexion, tiny gold stud earrings, soft natural cheeks with only a gentle touch of warmth, bright dark-brown eyes), warm sunlit storybook lighting, full-bleed edge-to-edge scene, no text, no words, no speech bubbles, no borders.\n\nComposition: 5:4 landscape framing (542x440 aspect), centered focal subject, generous safe margin around edges, no text or words in image."
+          },
+          {
+            "number": 5,
+            "title": "1, 2, 3 Striped Zebras!",
+            "text": "Clip-clop! Three striped zebras trot across the green grass.\nAnisha points her tiny finger — “One, two, three!”",
+            "image": "images/page_05.png",
+            "image_prompt": "3D Pixar-style toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress with tan safari vest) standing in the left foreground smiling and pointing happily toward EXACTLY THREE black-and-white striped zebras (count 1, 2, 3 — no other zebras anywhere in the scene) standing on sunny green grass on the right. Full-bleed scene, no text.",
+            "theme": "keepsake_pine",
+            "read_together": "Point and count the zebras — 1, 2, 3! What colors are their stripes?",
+            "badge": "PAGE 5 • COUNTING ZEBRAS!",
+            "image_exists": true,
+            "image_url": "stories/anisha_zoo_safari/images/page_05.png",
+            "full_prompt": "3D Pixar-style toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress with tan safari vest) standing in the left foreground smiling and pointing happily toward EXACTLY THREE black-and-white striped zebras (count 1, 2, 3 — no other zebras anywhere in the scene) standing on sunny green grass on the right. Full-bleed scene, no text.\n\nConsistent Character Designs:\n- Anisha: Adorable 2-year-old Indian toddler girl with dark wavy hair in two high wavy pigtails with pink ties and a small pastel blue hair clip, bright warm light-wheatish golden-peach complexion, tiny gold stud earrings, soft natural cheeks with a gentle touch of warmth, bright dark-brown eyes, wearing a cute dusty-rose floral dress with a cozy tan toddler safari vest.\n- Mumma: Warm smiling Indian mother with dark wavy hair, gentle loving eyes, wearing a cozy pastel cardigan.\n- Baba: Warm smiling Indian father with short dark hair, glasses, gentle smile, wearing a soft blue sweater.\n\nArt Style: Warm 3D Pixar-style children's picture book illustration featuring Anisha (2-year-old Indian toddler girl with dark wavy hair in two cute high wavy pigtails with pink hair ties and a small pastel blue hair clip, bright warm light-wheatish golden-peach Indian complexion, tiny gold stud earrings, soft natural cheeks with only a gentle touch of warmth, bright dark-brown eyes), warm sunlit storybook lighting, full-bleed edge-to-edge scene, no text, no words, no speech bubbles, no borders.\n\nComposition: 5:4 landscape framing (542x440 aspect), centered focal subject, generous safe margin around edges, no text or words in image."
+          },
+          {
+            "number": 6,
+            "title": "Swinging Monkey Friends!",
+            "text": "Oo-oo, ah-ah! Two cheeky monkeys swing on leafy vines.\nOne peels a bright yellow banana — munch, munch!",
+            "image": "images/page_06.png",
+            "image_prompt": "3D Pixar-style toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress with tan safari vest) laughing in delight beneath lush green jungle trees as TWO cute friendly brown monkeys swing playfully from leafy vines, one happily holding a bright yellow banana. Full-bleed scene, no text.",
+            "theme": "keepsake_berry",
+            "read_together": "What yellow fruit is the monkey holding? Say \"Oo-oo, ah-ah!\"",
+            "badge": "PAGE 6 • SILLY MONKEYS!",
+            "image_exists": true,
+            "image_url": "stories/anisha_zoo_safari/images/page_06.png",
+            "full_prompt": "3D Pixar-style toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress with tan safari vest) laughing in delight beneath lush green jungle trees as TWO cute friendly brown monkeys swing playfully from leafy vines, one happily holding a bright yellow banana. Full-bleed scene, no text.\n\nConsistent Character Designs:\n- Anisha: Adorable 2-year-old Indian toddler girl with dark wavy hair in two high wavy pigtails with pink ties and a small pastel blue hair clip, bright warm light-wheatish golden-peach complexion, tiny gold stud earrings, soft natural cheeks with a gentle touch of warmth, bright dark-brown eyes, wearing a cute dusty-rose floral dress with a cozy tan toddler safari vest.\n- Mumma: Warm smiling Indian mother with dark wavy hair, gentle loving eyes, wearing a cozy pastel cardigan.\n- Baba: Warm smiling Indian father with short dark hair, glasses, gentle smile, wearing a soft blue sweater.\n\nArt Style: Warm 3D Pixar-style children's picture book illustration featuring Anisha (2-year-old Indian toddler girl with dark wavy hair in two cute high wavy pigtails with pink hair ties and a small pastel blue hair clip, bright warm light-wheatish golden-peach Indian complexion, tiny gold stud earrings, soft natural cheeks with only a gentle touch of warmth, bright dark-brown eyes), warm sunlit storybook lighting, full-bleed edge-to-edge scene, no text, no words, no speech bubbles, no borders.\n\nComposition: 5:4 landscape framing (542x440 aspect), centered focal subject, generous safe margin around edges, no text or words in image."
+          },
+          {
+            "number": 7,
+            "title": "One-Leg Flamingo Dance!",
+            "text": "Look at the sparkling pond! Two bright pink flamingos\nbalance neatly on one slender leg — wiggle, wiggle!",
+            "image": "images/page_07.png",
+            "image_prompt": "3D Pixar-style toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress with tan safari vest) standing happily beside a sunlit blue lagoon pond playfully trying to lift one tiny foot while TWO graceful smiling bright-pink flamingos balance on one leg in the shallow water. Full-bleed scene, no text.",
+            "theme": "keepsake_rosewood",
+            "read_together": "What color are the flamingos? Try balancing on one foot like a flamingo!",
+            "badge": "PAGE 7 • PINK FLAMINGOS!",
+            "image_exists": true,
+            "image_url": "stories/anisha_zoo_safari/images/page_07.png",
+            "full_prompt": "3D Pixar-style toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress with tan safari vest) standing happily beside a sunlit blue lagoon pond playfully trying to lift one tiny foot while TWO graceful smiling bright-pink flamingos balance on one leg in the shallow water. Full-bleed scene, no text.\n\nConsistent Character Designs:\n- Anisha: Adorable 2-year-old Indian toddler girl with dark wavy hair in two high wavy pigtails with pink ties and a small pastel blue hair clip, bright warm light-wheatish golden-peach complexion, tiny gold stud earrings, soft natural cheeks with a gentle touch of warmth, bright dark-brown eyes, wearing a cute dusty-rose floral dress with a cozy tan toddler safari vest.\n- Mumma: Warm smiling Indian mother with dark wavy hair, gentle loving eyes, wearing a cozy pastel cardigan.\n- Baba: Warm smiling Indian father with short dark hair, glasses, gentle smile, wearing a soft blue sweater.\n\nArt Style: Warm 3D Pixar-style children's picture book illustration featuring Anisha (2-year-old Indian toddler girl with dark wavy hair in two cute high wavy pigtails with pink hair ties and a small pastel blue hair clip, bright warm light-wheatish golden-peach Indian complexion, tiny gold stud earrings, soft natural cheeks with only a gentle touch of warmth, bright dark-brown eyes), warm sunlit storybook lighting, full-bleed edge-to-edge scene, no text, no words, no speech bubbles, no borders.\n\nComposition: 5:4 landscape framing (542x440 aspect), centered focal subject, generous safe margin around edges, no text or words in image."
+          },
+          {
+            "number": 8,
+            "title": "Hop, Hop, Peek-a-Boo Joey!",
+            "text": "Hop, hop! A gentle mother kangaroo bounces softly by.\nPeek-a-boo! A tiny baby joey waves from her cozy pouch!",
+            "image": "images/page_08.png",
+            "image_prompt": "3D Pixar-style toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress with tan safari vest) smiling in wonder on sunny meadow grass as a friendly smiling mother kangaroo stands nearby with an adorable tiny baby joey peeking happily out of her front pouch. Full-bleed scene, no text.",
+            "theme": "keepsake_chestnut",
+            "read_together": "Where is the baby joey hiding? Do two bouncy hops — hop, hop!",
+            "badge": "PAGE 8 • BABY JOEY!",
+            "image_exists": true,
+            "image_url": "stories/anisha_zoo_safari/images/page_08.png",
+            "full_prompt": "3D Pixar-style toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress with tan safari vest) smiling in wonder on sunny meadow grass as a friendly smiling mother kangaroo stands nearby with an adorable tiny baby joey peeking happily out of her front pouch. Full-bleed scene, no text.\n\nConsistent Character Designs:\n- Anisha: Adorable 2-year-old Indian toddler girl with dark wavy hair in two high wavy pigtails with pink ties and a small pastel blue hair clip, bright warm light-wheatish golden-peach complexion, tiny gold stud earrings, soft natural cheeks with a gentle touch of warmth, bright dark-brown eyes, wearing a cute dusty-rose floral dress with a cozy tan toddler safari vest.\n- Mumma: Warm smiling Indian mother with dark wavy hair, gentle loving eyes, wearing a cozy pastel cardigan.\n- Baba: Warm smiling Indian father with short dark hair, glasses, gentle smile, wearing a soft blue sweater.\n\nArt Style: Warm 3D Pixar-style children's picture book illustration featuring Anisha (2-year-old Indian toddler girl with dark wavy hair in two cute high wavy pigtails with pink hair ties and a small pastel blue hair clip, bright warm light-wheatish golden-peach Indian complexion, tiny gold stud earrings, soft natural cheeks with only a gentle touch of warmth, bright dark-brown eyes), warm sunlit storybook lighting, full-bleed edge-to-edge scene, no text, no words, no speech bubbles, no borders.\n\nComposition: 5:4 landscape framing (542x440 aspect), centered focal subject, generous safe margin around edges, no text or words in image."
+          },
+          {
+            "number": 9,
+            "title": "Crunch, Crunch, Bamboo!",
+            "text": "A roly-poly black-and-white panda sits under shady trees.\nCrunch, crunch! It munches fresh green bamboo sticks!",
+            "image": "images/page_09.png",
+            "image_prompt": "3D Pixar-style toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress with tan safari vest) sitting happily near a sunlit bamboo grove smiling sweetly at a cute chubby black-and-white baby panda sitting up nibbling a fresh green bamboo stalk. Full-bleed scene, no text.",
+            "theme": "keepsake_navy",
+            "read_together": "What yummy green snack is the panda eating? Say \"Crunch, crunch!\"",
+            "badge": "PAGE 9 • CHUBBY PANDA!",
+            "image_exists": true,
+            "image_url": "stories/anisha_zoo_safari/images/page_09.png",
+            "full_prompt": "3D Pixar-style toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress with tan safari vest) sitting happily near a sunlit bamboo grove smiling sweetly at a cute chubby black-and-white baby panda sitting up nibbling a fresh green bamboo stalk. Full-bleed scene, no text.\n\nConsistent Character Designs:\n- Anisha: Adorable 2-year-old Indian toddler girl with dark wavy hair in two high wavy pigtails with pink ties and a small pastel blue hair clip, bright warm light-wheatish golden-peach complexion, tiny gold stud earrings, soft natural cheeks with a gentle touch of warmth, bright dark-brown eyes, wearing a cute dusty-rose floral dress with a cozy tan toddler safari vest.\n- Mumma: Warm smiling Indian mother with dark wavy hair, gentle loving eyes, wearing a cozy pastel cardigan.\n- Baba: Warm smiling Indian father with short dark hair, glasses, gentle smile, wearing a soft blue sweater.\n\nArt Style: Warm 3D Pixar-style children's picture book illustration featuring Anisha (2-year-old Indian toddler girl with dark wavy hair in two cute high wavy pigtails with pink hair ties and a small pastel blue hair clip, bright warm light-wheatish golden-peach Indian complexion, tiny gold stud earrings, soft natural cheeks with only a gentle touch of warmth, bright dark-brown eyes), warm sunlit storybook lighting, full-bleed edge-to-edge scene, no text, no words, no speech bubbles, no borders.\n\nComposition: 5:4 landscape framing (542x440 aspect), centered focal subject, generous safe margin around edges, no text or words in image."
+          },
+          {
+            "number": 10,
+            "title": "Bye-Bye, Zoo Friends!",
+            "text": "Golden sunset glows! Anisha hugs her plush lion cub\nand waves bye-bye — “Sweet dreams, zoo friends!”",
+            "image": "images/page_10.png",
+            "image_prompt": "THREE separate people in the open yellow safari jeep driving gently along a peaceful sunlit path under a warm golden-purple sunset sky: smiling Indian Baba driving, smiling Indian Mumma beside him, and happy sleepy toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress with tan safari vest) sitting in the back seat hugging a cute plush lion cub and waving goodbye toward open green safari trees and a distant giraffe silhouette (no cages, no bars). Full-bleed scene, no text.",
+            "theme": "keepsake_indigo",
+            "read_together": "Wave bye-bye to all the safari animals! Which animal did you like best?",
+            "badge": "PAGE 10 • SUNSET GOODBYE",
+            "image_exists": true,
+            "image_url": "stories/anisha_zoo_safari/images/page_10.png",
+            "full_prompt": "THREE separate people in the open yellow safari jeep driving gently along a peaceful sunlit path under a warm golden-purple sunset sky: smiling Indian Baba driving, smiling Indian Mumma beside him, and happy sleepy toddler Anisha (twin high wavy pigtails with pink ties, rose floral dress with tan safari vest) sitting in the back seat hugging a cute plush lion cub and waving goodbye toward open green safari trees and a distant giraffe silhouette (no cages, no bars). Full-bleed scene, no text.\n\nConsistent Character Designs:\n- Anisha: Adorable 2-year-old Indian toddler girl with dark wavy hair in two high wavy pigtails with pink ties and a small pastel blue hair clip, bright warm light-wheatish golden-peach complexion, tiny gold stud earrings, soft natural cheeks with a gentle touch of warmth, bright dark-brown eyes, wearing a cute dusty-rose floral dress with a cozy tan toddler safari vest.\n- Mumma: Warm smiling Indian mother with dark wavy hair, gentle loving eyes, wearing a cozy pastel cardigan.\n- Baba: Warm smiling Indian father with short dark hair, glasses, gentle smile, wearing a soft blue sweater.\n\nArt Style: Warm 3D Pixar-style children's picture book illustration featuring Anisha (2-year-old Indian toddler girl with dark wavy hair in two cute high wavy pigtails with pink hair ties and a small pastel blue hair clip, bright warm light-wheatish golden-peach Indian complexion, tiny gold stud earrings, soft natural cheeks with only a gentle touch of warmth, bright dark-brown eyes), warm sunlit storybook lighting, full-bleed edge-to-edge scene, no text, no words, no speech bubbles, no borders.\n\nComposition: 5:4 landscape framing (542x440 aspect), centered focal subject, generous safe margin around edges, no text or words in image."
+          }
+        ]
+      }
+    },
+    {
       "id": "anisha_and_the_starlight_train",
       "scope": "examples",
       "slug": "anisha_and_the_starlight_train",
